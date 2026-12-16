@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>교육입찰 데일리</title>
-<meta name="claude:search" content="전국 공공기관·지자체의 교육·연수·조직활성화 용역 입찰 공고를 매일 확인하는 개인용 대시보드입니다. 요약 카드, 검색·필터·정렬이 되는 공고 표, 관심 공고 별표 기능이 있으며 가상 샘플 데이터를 씁니다. 흰 배경에 파란 포인트의 깔끔한 업무 화면으로, 입찰 공고 모니터링 도구나 BID 워치 화면과 비슷합니다.">
+<title>교육 입찰 공고</title>
+<meta name="claude:search" content="나라장터와 알리오의 공공기관·지자체 교육·연수·조직활성화 용역 입찰 공고를 매일 모아 보여 주는 교육 입찰 공고 화면입니다. 요약 카드, 검색·필터·정렬이 되는 공고 표, 관심 공고 별표 기능이 있으며 가상 샘플 데이터를 씁니다. 흰 배경에 청록 포인트의 깔끔한 업무 화면으로, 입찰 공고 모니터링 도구와 비슷합니다.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <style>
-:root{--navy:#0f1b33;--blue:#2563eb;--blue-soft:#eaf1ff;--ink:#111827;--mute:#6b7280;--faint:#9ca3af;--line:#e5e7eb;--bg:#f6f7f9;--card:#fff;--red:#dc2626;--red-soft:#fef2f2;--amber:#b45309;--amber-soft:#fffbeb;--green:#047857;--green-soft:#ecfdf5;--star:#f59e0b}
+:root{--navy:#10302f;--blue:#0f766e;--blue-soft:#e6f6f3;--ink:#111827;--mute:#6b7280;--faint:#9ca3af;--line:#e5e7eb;--bg:#f6f7f9;--card:#fff;--red:#dc2626;--red-soft:#fef2f2;--amber:#b45309;--amber-soft:#fffbeb;--green:#047857;--green-soft:#ecfdf5;--star:#f59e0b}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -18,8 +18,8 @@ button,input,select{font:inherit;color:inherit}
 <style>
 .app{display:flex;min-height:100vh}
 .side{width:68px;flex:none;background:var(--navy);display:flex;flex-direction:column;align-items:center;padding:16px 0;gap:8px;position:sticky;top:0;height:100vh}
-.logo{width:36px;height:36px;border-radius:10px;background:#1c2b4d;color:#9db4e8;display:grid;place-items:center;font-weight:800;font-size:13px;margin-bottom:12px}
-.nav{display:flex;flex-direction:column;align-items:center;gap:4px;color:#8fa0c4;font-size:11px;font-weight:600;padding:6px 0;width:100%}
+.logo{width:36px;height:36px;border-radius:10px;letter-spacing:-.02em;background:#1b4a47;color:#9fe0d7;display:grid;place-items:center;font-weight:800;font-size:13px;margin-bottom:12px}
+.nav{display:flex;flex-direction:column;align-items:center;gap:4px;color:#8fbdb7;font-size:11px;font-weight:600;padding:6px 0;width:100%}
 .nav .ic{width:38px;height:38px;border-radius:50%;background:var(--blue);display:grid;place-items:center;color:#fff}
 .nav span{color:#fff}
 .main{flex:1;min-width:0}
@@ -32,12 +32,12 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:12p
 </style>
 <div class="app">
   <aside class="side" aria-label="메뉴">
-    <div class="logo">BW</div>
-    <div class="nav"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></div><span>입찰</span></div>
+    <div class="logo">교입</div>
+    <div class="nav"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></div><span>공고</span></div>
   </aside>
   <div class="main">
     <header class="top">
-      <div class="ttl">교육입찰 데일리<small>개인 업무 공간</small></div>
+      <div class="ttl">교육 입찰 공고<small>공공기관·지자체 교육 용역 모음</small></div>
       <button class="link" id="guideBtn" type="button">수집 안내</button>
     </header>
     <div class="wrap">
@@ -47,8 +47,8 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:12p
 .hero h1{margin:10px 0 4px;font-size:30px;line-height:1.25;letter-spacing:-.02em;font-weight:800}
 .hero p{margin:0;color:var(--mute)}
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;border:0;border-radius:12px;padding:10px 18px;font-weight:700;cursor:pointer}
-.btn:hover{background:#1d4fd8}
-.btn.ghost{background:#fff;color:var(--blue);border:1px solid #bcd2ff}
+.btn:hover{background:#115e59}
+.btn.ghost{background:#fff;color:var(--blue);border:1px solid #99ddd2}
 .btn.ghost:hover{background:var(--blue-soft)}
 .acts{display:flex;gap:10px;flex-wrap:wrap}
 .src{color:var(--faint);font-size:12px;margin-top:14px;text-align:center}
@@ -60,8 +60,8 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:12p
       <div class="stale" id="stale" role="alert" hidden></div>
       <section class="hero">
         <div>
-          <span class="eyebrow">BID WATCH / 전국 공공기관 · 지자체</span>
-          <h1>오늘의 교육 기회를 먼저 확인하세요.</h1>
+          <span class="eyebrow">EDU BID NOTICE / 나라장터 · 알리오</span>
+          <h1>오늘 올라온 교육 입찰 공고를 확인하세요.</h1>
           <p>교육 · 연수 · 조직활성화 용역</p>
         </div>
         <div class="acts">
@@ -97,7 +97,7 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:12p
 .search input:focus,select:focus{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-soft)}
 select{height:38px;border:1px solid var(--line);border-radius:10px;padding:0 10px;background:#fff;outline:none;max-width:100%}
 .chip{height:38px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:0 14px;font-weight:600;cursor:pointer;color:var(--mute);display:inline-flex;align-items:center;gap:6px}
-.chip[aria-pressed=true]{background:var(--blue-soft);border-color:#bcd2ff;color:var(--blue)}
+.chip[aria-pressed=true]{background:var(--blue-soft);border-color:#99ddd2;color:var(--blue)}
 .meta{display:flex;justify-content:space-between;padding:10px 16px;color:var(--mute);font-size:12.5px;background:#fafbfc;border-bottom:1px solid var(--line)}
 .meta b{color:var(--ink)}
 .tw{overflow-x:auto}
@@ -105,7 +105,7 @@ table{width:100%;border-collapse:collapse;min-width:960px}
 th{position:sticky;top:0;text-align:left;font-size:12px;color:var(--mute);font-weight:600;padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap;background:#fff}
 td{padding:12px;border-bottom:1px solid #f0f1f3;vertical-align:middle}
 tr:last-child td{border-bottom:0}
-tbody tr:hover{background:#fafcff}
+tbody tr:hover{background:#f7fcfb}
 tr.urgent{background:var(--red-soft)}
 tr.urgent:hover{background:#fee9e9}
 tr.urgent td:first-child{box-shadow:inset 3px 0 0 var(--red)}
@@ -181,7 +181,7 @@ tbody tr[data-id]:focus-visible{outline:2px solid var(--blue);outline-offset:-2p
 .dm{background:#fff;border-radius:18px;max-width:780px;width:100%;padding:26px 28px;box-shadow:0 24px 70px rgba(0,0,0,.28);position:relative;margin:auto}
 .dm h2{margin:0 40px 4px 0;font-size:22px;line-height:1.35;letter-spacing:-.01em}
 .dm .dsub{color:var(--mute);font-size:14px}
-.dx{position:absolute;top:16px;right:16px;width:34px;height:34px;border:2px solid #7b8fe6;border-radius:8px;background:#fff;cursor:pointer;font-size:18px;line-height:1;color:#374151}
+.dx{position:absolute;top:16px;right:16px;width:34px;height:34px;border:2px solid #5eb8ac;border-radius:8px;background:#fff;cursor:pointer;font-size:18px;line-height:1;color:#374151}
 .stbox{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:18px 0 22px;padding:16px 18px;border-radius:12px;border:1px solid}
 .stbox span{font-size:14px}.stbox b{font-size:17px;white-space:nowrap}
 .stbox.run{background:var(--green-soft);border-color:#a7f3d0;color:var(--green)}
@@ -212,7 +212,7 @@ tbody tr[data-id]:focus-visible{outline:2px solid var(--blue);outline-offset:-2p
 .cats{display:flex;flex-wrap:wrap;gap:8px;padding:14px 16px 0}
 .cat{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-weight:600;cursor:pointer;color:var(--mute)}
 .cat small{margin-left:5px;font-weight:600;opacity:.65}
-.cat:hover{border-color:#bcd2ff}
+.cat:hover{border-color:#99ddd2}
 .cat[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
 .cat.zero:not([aria-pressed=true]){opacity:.5}
 .chg{display:inline-block;background:var(--amber-soft);color:var(--amber);border:1px solid #fde68a;font-size:10.5px;font-weight:700;padding:0 6px;border-radius:6px;margin-right:6px;vertical-align:1px}
@@ -1099,12 +1099,12 @@ $("#csvBtn").addEventListener("click", () => {
   const r = list(); if (!r.length) return toast("저장할 공고가 없습니다");
   const lines = [["출처","공고명","발주기관","기관유형","분야","공고일","마감일","마감시각","추정가격(원)","상태","일치키워드","원문링크","확인","메모"].map(csvCell).join(",")];
   for (const b of r) { const n = note(b.id); lines.push([b.source || "", b.title, b.org, b.type, catsOf(b).join(" / "), b.posted, b.deadline || "미정", b.time || "", b.price ?? "", STL[status(b)], (b.kw || []).join(" / "), b.url, n.checked ? "확인" : "", n.memo || ""].map(csvCell).join(",")); }
-  dl(`교육입찰_${TODAY.replace(/-/g, "")}.csv`, "text/csv;charset=utf-8", "\uFEFF" + lines.join("\r\n"));
+  dl(`교육입찰공고_${TODAY.replace(/-/g, "")}.csv`, "text/csv;charset=utf-8", "\uFEFF" + lines.join("\r\n"));
   toast(`${r.length.toLocaleString()}건을 CSV로 저장했습니다`);
 });
 $("#bkOut").addEventListener("click", () => {
   const n = Object.keys(notes).length;
-  dl(`교육입찰_메모백업_${kst().slice(0, 10).replace(/-/g, "")}.json`, "application/json", JSON.stringify({ app: "bid-watch", v: 1, at: kst(), favs: [...favs], notes }, null, 1));
+  dl(`교육입찰공고_메모백업_${kst().slice(0, 10).replace(/-/g, "")}.json`, "application/json", JSON.stringify({ app: "bid-watch", v: 1, at: kst(), favs: [...favs], notes }, null, 1));
   toast(`관심 ${favs.size}건 · 메모/확인 ${n}건을 내보냈습니다`);
 });
 $("#bkIn").addEventListener("click", () => $("#bkFile").click());
