@@ -152,6 +152,7 @@ tr.urgent .dd{background:var(--red);color:#fff}
             <option value="price">추정가격 높은순</option>
             <option value="name">공고명 가나다순</option>
           </select>
+          <button class="chip" id="hideEx" type="button" aria-pressed="true">🚫 제외 단어 숨김</button>
           <button class="chip" id="urgent" type="button" aria-pressed="false">⏰ 마감 임박순</button>
           <button class="chip" id="onlyFav" type="button" aria-pressed="false">★ 관심 공고만</button>
         </div>
@@ -168,6 +169,52 @@ tr.urgent .dd{background:var(--red);color:#fff}
     </div>
   </div>
 </div>
+<style>
+tbody tr[data-id]{cursor:pointer}
+tbody tr[data-id]:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.mk{margin-left:6px;font-size:12px}.mk.ok{color:var(--green);font-weight:800}
+.dov{position:fixed;inset:0;background:rgba(15,27,51,.5);display:none;justify-content:center;padding:24px 16px;z-index:55;overflow:auto}
+.dov.on{display:flex}
+.dm{background:#fff;border-radius:18px;max-width:780px;width:100%;padding:26px 28px;box-shadow:0 24px 70px rgba(0,0,0,.28);position:relative;margin:auto}
+.dm h2{margin:0 40px 4px 0;font-size:22px;line-height:1.35;letter-spacing:-.01em}
+.dm .dsub{color:var(--mute);font-size:14px}
+.dx{position:absolute;top:16px;right:16px;width:34px;height:34px;border:2px solid #7b8fe6;border-radius:8px;background:#fff;cursor:pointer;font-size:18px;line-height:1;color:#374151}
+.stbox{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:18px 0 22px;padding:16px 18px;border-radius:12px;border:1px solid}
+.stbox span{font-size:14px}.stbox b{font-size:17px;white-space:nowrap}
+.stbox.run{background:var(--green-soft);border-color:#a7f3d0;color:var(--green)}
+.stbox.soon{background:var(--red-soft);border-color:#fecaca;color:var(--red)}
+.stbox.end{background:#f3f4f6;border-color:var(--line);color:var(--mute)}
+.stbox.unk{background:var(--amber-soft);border-color:#fde68a;color:var(--amber)}
+.sec{font-weight:700;font-size:17px;margin:8px 0 2px}
+.sech{color:var(--mute);font-size:13px;margin:0}
+.dg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:12px}
+.dg>div{padding:12px 16px;border-bottom:1px solid var(--line)}
+.dg>div:nth-child(odd){border-right:1px solid var(--line)}
+.dg>div:nth-last-child(-n+2){border-bottom:0}
+.dg label{display:block;color:var(--mute);font-size:12.5px}
+.dg b{display:block;font-weight:600;margin-top:2px;word-break:keep-all}
+.dg small{display:block;color:var(--faint);font-size:12px}
+.dfoot{display:flex;justify-content:space-between;gap:10px;margin:10px 2px 20px;color:var(--mute);font-size:13px}
+.dfoot a{color:var(--blue);font-weight:600;text-decoration:none}
+.chk{display:flex;align-items:center;gap:8px;font-weight:600;margin:12px 0 10px}
+.chk input{width:18px;height:18px}
+.dm textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;resize:vertical;font:inherit;outline:none}
+.dm textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-soft)}
+.dnote{color:var(--faint);font-size:12px;margin-top:6px}
+@media(max-width:760px){.dov{padding:0}.dm{border-radius:0;min-height:100%;padding:22px 16px}.dg{grid-template-columns:1fr}.dg>div{border-right:0!important;border-bottom:1px solid var(--line)!important}.dg>div:last-child{border-bottom:0!important}.dm h2{font-size:19px}}
+</style>
+<div class="dov" id="dov" role="dialog" aria-modal="true" aria-labelledby="dT"><div class="dm">
+  <button class="dx" id="dx" type="button" aria-label="닫기">✕</button>
+  <h2 id="dT"></h2><div class="dsub" id="dS"></div>
+  <div class="stbox" id="dSt"></div>
+  <div class="sec">목록에서 수집한 근거</div><p class="sech">목록에 표시된 값이며, 원문·첨부파일 검토 결과는 아닙니다.</p>
+  <div class="dg" id="dG"></div>
+  <div class="dfoot"><span id="dF"></span><a id="dL" target="_blank" rel="noopener">목록의 공고 원문 ↗</a></div>
+  <div class="sec">확인과 메모</div><p class="sech">직접 기록한 내용은 이 브라우저에만 저장됩니다.</p>
+  <label class="chk"><input type="checkbox" id="dC"> 확인함</label>
+  <textarea id="dM" maxlength="1000" placeholder="메모를 남기세요 (예: 담당자 문의, 제안서 준비 여부)"></textarea>
+  <div class="dnote" id="dN"></div>
+</div></div>
 <style>
 .ov{position:fixed;inset:0;background:rgba(15,27,51,.45);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
 .ov.on{display:flex}
@@ -744,20 +791,24 @@ let BIDS = SAMPLE;
 let TODAY = "2026-12-16";
 const SAMPLE_TODAY = "2026-12-16";
 const AUTO_FETCH = true; /* true: 같은 폴더의 bids.json을 자동으로 읽음 (GitHub Pages용) */
+/* 제목에 아래 단어가 들어가면 기본으로 숨깁니다 (화면의 '제외 단어 숨김' 버튼으로 켜고 끔). 필요하면 이 목록을 고치세요. */
+const EXCLUDE = ["취소공고", "전기공사", "통신공사", "소방공사", "철거공사", "신축공사", "설치공사", "건립", "철거", "신축", "증축", "폐기물", "단체보험"];
 const INITIAL_COLLECTED = "2026-12-16 08:30:00";
 let source = "sample"; /* sample | upload | auto */
 /* ===== 이하 화면 로직 ===== */
 const $ = s => document.querySelector(s);
 const DAY = 864e5;
 const d2n = s => Date.parse(s + "T00:00:00Z");
+const isEx = b => EXCLUDE.some(w => b.title.includes(w));
+const vis = b => !st.hide || !isEx(b);
 const dleft = b => b.deadline ? Math.round((d2n(b.deadline) - d2n(TODAY)) / DAY) : 999;
 const dtime = b => b.deadline ? d2n(b.deadline) : 4e12;
 const status = b => { const d = dleft(b); return d < 0 ? "end" : d <= 3 ? "soon" : "run"; };
 const STL = {run:"진행중", soon:"마감임박", end:"마감"};
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const won = n => n == null ? "미공개" : n >= 1e8 ? (n/1e8).toFixed(n % 1e8 ? 2 : 0).replace(/\.?0+$/,"") + "억원" : Math.round(n/1e4).toLocaleString("ko-KR") + "만원";
+const won = n => n == null ? "-" : n >= 1e8 ? (n/1e8).toFixed(n % 1e8 ? 2 : 0).replace(/\.?0+$/,"") + "억원" : Math.round(n/1e4).toLocaleString("ko-KR") + "만원";
 const PER = 20;
-let st = {q:"", type:"", srcf:"", stf:"", sort:"posted", urgent:false, onlyFav:false, page:1};
+let st = {hide:true, q:"", type:"", srcf:"", stf:"", sort:"posted", urgent:false, onlyFav:false, page:1};
 let favs = new Set();
 try { favs = new Set(JSON.parse(localStorage.getItem("bidFavs") || "[]").map(String)); } catch(e) {}
 const saveFavs = () => { try { localStorage.setItem("bidFavs", JSON.stringify([...favs])); } catch(e) {} };
@@ -769,13 +820,15 @@ function buildTypes() {
 }
 
 function summary() {
-  $("#cToday").textContent = BIDS.filter(b => b.posted === TODAY && dleft(b) >= 0).length;
-  $("#cOpen").textContent = BIDS.filter(b => dleft(b) >= 0).length;
+  $("#cToday").textContent = BIDS.filter(b => vis(b) && b.posted === TODAY && dleft(b) >= 0).length;
+  $("#cOpen").textContent = BIDS.filter(b => vis(b) && dleft(b) >= 0).length;
+  const hc = BIDS.filter(isEx).length; $("#hideEx").textContent = `🚫 제외 단어 숨김 (${hc}건)`; $("#hideEx").setAttribute("aria-pressed", st.hide);
   $("#cFav").textContent = BIDS.filter(b => favs.has(String(b.id))).length;
 }
 function list() {
   const q = st.q.trim().toLowerCase();
   let r = BIDS.filter(b =>
+    vis(b) &&
     (!q || (b.title + " " + b.org).toLowerCase().includes(q)) &&
     (!st.type || b.type === st.type) &&
     (!st.srcf || b.source === st.srcf) &&
@@ -798,8 +851,9 @@ function render() {
   $("#rows").innerHTML = cur.length ? cur.map(b => {
     const s = status(b), d = dleft(b), on = favs.has(String(b.id));
     const dd = d < 0 || d > 900 ? "" : `<span class="dd">${d === 0 ? "오늘 마감" : "D-" + d}</span>`;
-    return `<tr class="${s === "soon" ? "urgent" : ""} ${s === "end" ? "closed" : ""}">
-      <td class="nm">${b.posted === TODAY ? '<span class="nw">NEW</span>' : ""}${b.source ? `<span class="sb ${b.source === "알리오" ? "al" : "na"}">${esc(b.source)}</span>` : ""}${esc(b.title)}</td>
+    const nt = note(b.id);
+    return `<tr data-id="${esc(b.id)}" tabindex="0" class="${s === "soon" ? "urgent" : ""} ${s === "end" ? "closed" : ""}">
+      <td class="nm">${b.posted === TODAY ? '<span class="nw">NEW</span>' : ""}${b.source ? `<span class="sb ${b.source === "알리오" ? "al" : "na"}">${esc(b.source)}</span>` : ""}${esc(b.title)}${nt.memo ? '<span class="mk" title="메모 있음">📝</span>' : ""}${nt.checked ? '<span class="mk ok" title="확인함">✓ 확인</span>' : ""}</td>
       <td class="org" data-l="발주기관">${esc(b.org)}<small>${esc(b.type)}</small></td>
       <td class="dt" data-l="공고일">${b.posted}</td>
       <td class="dt" data-l="마감일">${b.deadline || "미정"}${dd}</td>
@@ -828,7 +882,7 @@ $("#rows").addEventListener("click", e => {
 $("#pager").addEventListener("click", e => { const b = e.target.closest("button[data-p]"); if (!b || b.disabled) return; st.page = +b.dataset.p; render(); $(".panel").scrollIntoView({block:"start"}); });
 $("#q").addEventListener("input", e => { st.q = e.target.value; st.page = 1; render(); });
 for (const [id, k] of [["#type","type"],["#srcf","srcf"],["#stf","stf"],["#sort","sort"]]) $(id).addEventListener("change", e => { st[k] = e.target.value; st.page = 1; render(); });
-for (const [id, k] of [["#urgent","urgent"],["#onlyFav","onlyFav"]]) $(id).addEventListener("click", e => { st[k] = !st[k]; e.currentTarget.setAttribute("aria-pressed", st[k]); st.page = 1; render(); });
+for (const [id, k] of [["#hideEx","hide"],["#urgent","urgent"],["#onlyFav","onlyFav"]]) $(id).addEventListener("click", e => { st[k] = !st[k]; e.currentTarget.setAttribute("aria-pressed", st[k]); st.page = 1; render(); });
 $("#refreshBtn").addEventListener("click", async e => {
   const b = e.currentTarget; b.disabled = true; $("#refIc").classList.add("spin");
   const done = m => { b.disabled = false; $("#refIc").classList.remove("spin"); render(); toast(m); };
@@ -836,6 +890,55 @@ $("#refreshBtn").addEventListener("click", async e => {
   if (source === "upload") return setTimeout(() => done("업로드한 파일 기준입니다. 새 bids.json을 올려 주세요"), 400);
   setTimeout(() => { $("#cLast").textContent = kst(); done("목록을 새로고침했습니다"); }, 800);
 });
+
+/* ===== 공고 상세 · 확인 · 메모 ===== */
+let notes = {};
+try { notes = JSON.parse(localStorage.getItem("bidNotes") || "{}") || {}; } catch (e) {}
+const note = id => notes[String(id)] || {};
+const saveNotes = () => { try { localStorage.setItem("bidNotes", JSON.stringify(notes)); } catch (e) {} };
+const kindOf = t => /취소/.test(t) ? "취소공고" : /재공고/.test(t) ? "재공고" : /변경|정정/.test(t) ? "변경·정정공고" : /긴급/.test(t) ? "긴급공고" : "공고";
+let curId = null, lastFocus = null, memoTimer = null;
+function openD(id) {
+  const b = BIDS.find(x => String(x.id) === String(id)); if (!b) return;
+  curId = String(b.id); lastFocus = document.activeElement;
+  const known = !!b.deadline, d = dleft(b), s = status(b), n = note(b.id);
+  const tone = !known ? "unk" : s, lab = !known ? "마감일 미확인" : STL[s];
+  const sub = !known ? "원문 확인 필요" : d < 0 ? `마감 후 ${-d}일 지남` : d === 0 ? "오늘 마감" : `마감까지 D-${d}`;
+  $("#dT").textContent = b.title;
+  $("#dS").textContent = `${b.org}${b.source ? " · " + b.source : ""}`;
+  $("#dSt").className = "stbox " + tone;
+  $("#dSt").innerHTML = `<div><span>현재 공고 상태</span><br><span>${esc(sub)}</span></div><b>${esc(lab)}</b>`;
+  const tm = b.source !== "알리오" && b.time ? b.time : null;
+  const cell = (l, v, sm) => `<div><label>${l}</label><b>${v}</b>${sm ? `<small>${sm}</small>` : ""}</div>`;
+  $("#dG").innerHTML =
+    cell("발주 기관", esc(b.org)) + cell("공고 등록일", esc(b.posted)) +
+    cell("마감일 · 시각", known ? `${esc(b.deadline)} · ${tm || "시각 미확인"}` : "미확인 · 시각 미확인") +
+    cell("목록의 예산", b.price != null ? won(b.price) : "미확인", b.price != null ? "부가세 기준은 원문에서 확인" : b.source === "알리오" ? "알리오 목록에는 금액이 없습니다" : "원문에서 확인") +
+    cell("처음 발견", b.seen ? esc(b.seen) : "-", b.seen ? "이 수집기가 처음 본 날짜" : "") +
+    cell("공고 구분", kindOf(b.title), "제목을 기준으로 분류") +
+    cell("일치 키워드", b.kw && b.kw.length ? b.kw.map(esc).join(", ") : "-", "") +
+    cell("출처", esc(b.source || "-"), "");
+  $("#dF").textContent = "출처: " + (b.source || "-");
+  $("#dL").href = b.url;
+  $("#dC").checked = !!n.checked; $("#dM").value = n.memo || "";
+  $("#dN").textContent = n.at ? "마지막 저장 " + n.at : "";
+  $("#dov").classList.add("on"); $("#dx").focus();
+}
+function closeD() { if (!$("#dov").classList.contains("on")) return; $("#dov").classList.remove("on"); curId = null; if (lastFocus && lastFocus.focus) lastFocus.focus(); }
+function saveNote() {
+  if (curId == null) return;
+  const memo = $("#dM").value.trim(), checked = $("#dC").checked;
+  if (!memo && !checked) delete notes[curId]; else notes[curId] = { memo, checked, at: kst() };
+  saveNotes(); $("#dN").textContent = notes[curId] ? "저장됨 " + notes[curId].at : "";
+  render();
+}
+$("#dx").addEventListener("click", closeD);
+$("#dov").addEventListener("click", e => { if (e.target.id === "dov") closeD(); });
+$("#dC").addEventListener("change", saveNote);
+$("#dM").addEventListener("input", () => { clearTimeout(memoTimer); memoTimer = setTimeout(saveNote, 500); });
+$("#dM").addEventListener("blur", () => { clearTimeout(memoTimer); saveNote(); });
+$("#rows").addEventListener("click", e => { if (e.target.closest("a,button")) return; const tr = e.target.closest("tr[data-id]"); if (tr) openD(tr.dataset.id); });
+$("#rows").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches("tr[data-id]")) openD(e.target.dataset.id); });
 
 /* ===== 실제 데이터 불러오기 (bids.json 업로드 / 자동 읽기) ===== */
 const pick = (o, ...k) => { for (const x of k) if (o[x] != null && o[x] !== "") return o[x]; return null; };
@@ -863,7 +966,7 @@ function normalize(raw) {
     const posted = ymd(pick(o, "posted", "bidNtceDt", "first_seen", "공고일")), deadline = ymd(pick(o, "deadline", "close", "bidClseDt", "마감일"));
     if (!title) { skip++; return; }
     const pr = Number(String(pick(o, "price", "presmptPrce", "budget", "asignBdgtAmt", "bdgtAmt", "추정가격") ?? "").replace(/,/g, ""));
-    out.push({ id: sid, source: pick(o, "source") || (sid.startsWith("ALIO") ? "알리오" : "나라장터"), title: String(title), org: String(org), type: pick(o, "type") || guessType(String(org)),
+    out.push({ id: sid, seen: ymd(pick(o, "first_seen", "seen")), kw: Array.isArray(o.keywords) ? o.keywords : [], time: (String(pick(o, "deadline", "close", "bidClseDt", "마감일") ?? "").match(/(\d{1,2}):(\d{2})/) || []).slice(1).map(x => x.padStart(2, "0")).join(":") || null, source: pick(o, "source") || (sid.startsWith("ALIO") ? "알리오" : "나라장터"), title: String(title), org: String(org), type: pick(o, "type") || guessType(String(org)),
       posted: posted || deadline || TODAY, deadline, price: pr > 0 ? pr : null, url: /^https?:\/\//.test(pick(o, "url", "bidNtceDtlUrl", "bidNtceUrl", "원문") || "") ? pick(o, "url", "bidNtceDtlUrl", "bidNtceUrl", "원문") : "https://www.g2b.go.kr/" });
   });
   const seen = new Set(); const uniq = out.filter(b => !seen.has(b.id) && seen.add(b.id));
@@ -906,7 +1009,7 @@ $("#guideBtn").addEventListener("click", () => { $("#ov").classList.add("on"); $
 const closeG = () => $("#ov").classList.remove("on");
 $("#ovClose").addEventListener("click", closeG);
 $("#ov").addEventListener("click", e => { if (e.target.id === "ov") closeG(); });
-document.addEventListener("keydown", e => { if (e.key === "Escape") closeG(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") { closeD(); closeG(); } });
 
 $("#cLast").textContent = INITIAL_COLLECTED;
 buildTypes(); render(); srcLine();
