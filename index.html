@@ -140,11 +140,11 @@ tr.urgent .dd{background:var(--red);color:#fff}
 .note{color:var(--faint);font-size:12px;margin-top:14px;text-align:center}
 </style>
       <section class="panel" aria-label="공고 목록">
+        <div class="cats" id="cats" role="group" aria-label="분야"></div>
         <div class="tools">
           <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="공고명 · 발주기관 검색" aria-label="검색"></label>
           <select id="type" aria-label="발주기관 유형"></select>
           <select id="srcf" aria-label="출처"><option value="">출처 전체</option><option>나라장터</option><option>알리오</option></select>
-          <select id="kwf" aria-label="일치 키워드"><option value="">키워드 전체</option></select>
           <select id="stf" aria-label="상태">
             <option value="">상태 전체</option><option value="run">진행중</option><option value="soon">마감임박</option><option value="end">마감</option>
           </select>
@@ -208,6 +208,13 @@ tbody tr[data-id]:focus-visible{outline:2px solid var(--blue);outline-offset:-2p
 .stale[hidden]{display:none}
 .kt{display:inline-block;font-size:11px;font-weight:600;padding:1px 7px;border-radius:999px;background:#f3f4f6;color:#4b5563;margin:2px 4px 0 0;white-space:nowrap}
 .kts{display:block;margin-top:3px}
+.ct{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;background:var(--blue-soft);color:var(--blue);margin:2px 4px 0 0;white-space:nowrap}
+.cats{display:flex;flex-wrap:wrap;gap:8px;padding:14px 16px 0}
+.cat{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-weight:600;cursor:pointer;color:var(--mute)}
+.cat small{margin-left:5px;font-weight:600;opacity:.65}
+.cat:hover{border-color:#bcd2ff}
+.cat[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.cat.zero:not([aria-pressed=true]){opacity:.5}
 .chg{display:inline-block;background:var(--amber-soft);color:var(--amber);border:1px solid #fde68a;font-size:10.5px;font-weight:700;padding:0 6px;border-radius:6px;margin-right:6px;vertical-align:1px}
 .dwarn{margin-top:8px;color:var(--amber);font-weight:600;font-size:13px}
 .meta{align-items:center;gap:8px 16px;flex-wrap:wrap}
@@ -262,9 +269,10 @@ tbody tr[data-id]:focus-visible{outline:2px solid var(--blue);outline-offset:-2p
   <ul>
     <li>매일 오전 09:10(한국시간)에 나라장터·알리오 공고를 수집합니다. 화면의 ‘최근 수집 일시’가 실제 마지막 수집 시각입니다.</li>
     <li>대상: 전국 공공기관·지자체의 교육 · 연수 · 조직활성화 용역.</li>
+    <li>분야 버튼은 공고 제목의 단어로 자동 분류한 것입니다 (한 공고가 여러 분야에 들어갈 수 있고, 어디에도 안 맞으면 기타).</li>
     <li>마감 전 공고는 모두 확인 대상에 포함되며, 마감 3일 이내는 붉게 표시됩니다.</li>
     <li>관심 별표·확인·메모는 이 브라우저에만 저장됩니다. 화면 아래 ‘내보내기’로 백업해 두세요.</li>
-    <li>알리오 공고는 공고별 직접 링크가 없어, 알리오 목록으로 연결하고 제목을 복사해 드립니다. 검색창에 붙여 넣어 찾으세요.</li>
+    <li>알리오 공고는 공고별 원문으로 바로 연결됩니다. 번호가 없는 예전 공고만 알리오 목록으로 연결하고 제목을 복사해 드리니, 검색창에 붙여 넣어 찾으세요.</li>
     <li>bids.json을 올리기 전에는 가상 샘플 데이터가 표시됩니다.</li>
   </ul>
   <button class="btn" id="ovClose" type="button">닫기</button>
@@ -807,6 +815,16 @@ const SAMPLE_TODAY = "2026-12-16";
 const AUTO_FETCH = true; /* true: 같은 폴더의 bids.json을 자동으로 읽음 (GitHub Pages용) */
 /* 제목에 아래 단어가 들어가면 기본으로 숨깁니다 (화면의 '제외 단어 숨김' 버튼으로 켜고 끔). 필요하면 이 목록을 고치세요. */
 const EXCLUDE = ["취소공고", "전기공사", "통신공사", "소방공사", "철거공사", "신축공사", "설치공사", "건립", "철거", "신축", "증축", "폐기물", "단체보험"];
+/* 분야 분류: 공고 제목에 아래 단어가 들어 있으면 그 분야로 분류합니다 (한 공고가 여러 분야에 들어갈 수 있음). 단어는 자유롭게 고치세요. */
+const CATS = [
+  ["신입·온보딩", ["신입", "신규직원", "입문", "온보딩", "신규임용"]],
+  ["리더십", ["리더십", "관리자", "팀장", "승진", "코칭"]],
+  ["조직활성화", ["조직활성화", "조직문화", "팀빌딩", "소통", "갈등", "협업"]],
+  ["직무·역량", ["직무교육", "역량강화", "역량 향상", "전문교육"]],
+  ["AI·디지털", ["AI", "인공지능", "디지털", "데이터", "생성형", "스마트"]],
+  ["연수·워크숍", ["연수", "워크숍", "세미나", "특강"]],
+];
+const OTHER = "기타";
 const INITIAL_COLLECTED = "2026-12-16 09:10:00";
 const ALIO_LIST = "https://www.alio.go.kr/occasional/bidList.do";
 const STALE_HOURS = 48; /* 마지막 수집이 이 시간보다 오래되면 경고 배너 */
@@ -823,8 +841,12 @@ const status = b => { const d = dleft(b); return d < 0 ? "end" : d <= 3 ? "soon"
 const STL = {run:"진행중", soon:"마감임박", end:"마감"};
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const won = n => n == null ? "-" : n >= 1e8 ? (n/1e8).toFixed(n % 1e8 ? 2 : 0).replace(/\.?0+$/,"") + "억원" : Math.round(n/1e4).toLocaleString("ko-KR") + "만원";
+const nz = x => String(x).toLowerCase().replace(/\s+/g, "");
+const needCopy = b => b.source === "알리오" && b.url === ALIO_LIST; /* 공고별 링크가 없는 알리오 공고 */
+const hit = (t, w) => /^[a-z]+$/i.test(w) ? new RegExp("(^|[^a-z])" + w.toLowerCase() + "([^a-z]|$)").test(String(t).toLowerCase()) : nz(t).includes(nz(w));
+const catsOf = b => b._c || (b._c = (() => { const c = CATS.filter(([, ws]) => ws.some(w => hit(b.title, w))).map(x => x[0]); return c.length ? c : [OTHER]; })());
 const PER = 20;
-let st = {hide:true, q:"", type:"", srcf:"", stf:"", sort:"posted", urgent:false, onlyFav:false, kw:"", page:1};
+let st = {hide:true, q:"", type:"", srcf:"", stf:"", sort:"posted", urgent:false, onlyFav:false, cat:"", page:1};
 let favs = new Set();
 try { favs = new Set(JSON.parse(localStorage.getItem("bidFavs") || "[]").map(String)); } catch(e) {}
 const saveFavs = () => { try { localStorage.setItem("bidFavs", JSON.stringify([...favs])); } catch(e) {} };
@@ -833,11 +855,7 @@ function buildTypes() {
   const types = [...new Set(BIDS.map(b => b.type))];
   $("#type").innerHTML = '<option value="">기관 유형 전체</option>' + types.map(t => `<option>${esc(t)}</option>`).join("");
   st.type = "";
-  const kc = {}; BIDS.forEach(b => (b.kw || []).forEach(k => kc[k] = (kc[k] || 0) + 1));
-  const ks = Object.keys(kc).sort((a, b) => kc[b] - kc[a] || a.localeCompare(b, "ko"));
-  $("#kwf").innerHTML = '<option value="">키워드 전체</option>' + ks.map(k => `<option value="${esc(k)}">${esc(k)} (${kc[k]})</option>`).join("");
-  $("#kwf").style.display = ks.length ? "" : "none";
-  st.kw = "";
+  st.cat = "";
 }
 
 function summary() {
@@ -846,14 +864,14 @@ function summary() {
   const hc = BIDS.filter(isEx).length; $("#hideEx").textContent = `🚫 제외 단어 숨김 (${hc}건)`; $("#hideEx").setAttribute("aria-pressed", st.hide);
   $("#cFav").textContent = BIDS.filter(b => favs.has(String(b.id))).length;
 }
-function list() {
+function list(skipCat) {
   const q = st.q.trim().toLowerCase();
   let r = BIDS.filter(b =>
     vis(b) &&
     (!q || (b.title + " " + b.org).toLowerCase().includes(q)) &&
     (!st.type || b.type === st.type) &&
     (!st.srcf || b.source === st.srcf) &&
-    (!st.kw || (b.kw || []).includes(st.kw)) &&
+    (skipCat || !st.cat || catsOf(b).includes(st.cat)) &&
     (!st.stf || status(b) === st.stf) &&
     (!st.onlyFav || favs.has(String(b.id))) &&
     (!st.urgent || dleft(b) >= 0));
@@ -865,7 +883,14 @@ function list() {
     d2n(b.posted) - d2n(a.posted) || String(a.id).localeCompare(String(b.id)));
   return r;
 }
+function renderCats() {
+  const base = list(true), cnt = {}; base.forEach(b => catsOf(b).forEach(c => cnt[c] = (cnt[c] || 0) + 1));
+  const chip = (v, n) => `<button type="button" class="cat${n ? "" : " zero"}" data-c="${esc(v)}" aria-pressed="${st.cat === v}">${v || "전체"}<small>${n}</small></button>`;
+  $("#cats").innerHTML = chip("", base.length) + [...CATS.map(c => c[0]), OTHER].map(c => chip(c, cnt[c] || 0)).join("");
+}
+$("#cats").addEventListener("click", e => { const b = e.target.closest(".cat"); if (!b) return; st.cat = b.dataset.c; st.page = 1; render(); });
 function render() {
+  renderCats();
   const r = list(), pages = Math.max(1, Math.ceil(r.length / PER));
   if (st.page > pages) st.page = pages;
   const cur = r.slice((st.page - 1) * PER, st.page * PER);
@@ -875,14 +900,14 @@ function render() {
     const dd = d < 0 || d > 900 ? "" : `<span class="dd">${d === 0 ? "오늘 마감" : "D-" + d}</span>`;
     const nt = note(b.id);
     return `<tr data-id="${esc(b.id)}" tabindex="0" class="${s === "soon" ? "urgent" : ""} ${s === "end" ? "closed" : ""}">
-      <td class="nm">${b.posted === TODAY ? '<span class="nw">NEW</span>' : ""}${b.source ? `<span class="sb ${b.source === "알리오" ? "al" : "na"}">${esc(b.source)}</span>` : ""}${isChg(b) ? '<span class="chg" title="이전에 본 내용과 달라졌습니다">변경됨</span>' : ""}${esc(b.title)}${b.kw && b.kw.length ? `<span class="kts">${b.kw.map(k => `<span class="kt">${esc(k)}</span>`).join("")}</span>` : ""}${nt.memo ? '<span class="mk" title="메모 있음">📝</span>' : ""}${nt.checked ? '<span class="mk ok" title="확인함">✓ 확인</span>' : ""}</td>
+      <td class="nm">${b.posted === TODAY ? '<span class="nw">NEW</span>' : ""}${b.source ? `<span class="sb ${b.source === "알리오" ? "al" : "na"}">${esc(b.source)}</span>` : ""}${isChg(b) ? '<span class="chg" title="이전에 본 내용과 달라졌습니다">변경됨</span>' : ""}${esc(b.title)}${(() => { const cs = catsOf(b).filter(c => c !== OTHER), ks = b.kw || []; return cs.length || ks.length ? `<span class="kts">${cs.map(c => `<span class="ct">${esc(c)}</span>`).join("")}${ks.map(k => `<span class="kt">${esc(k)}</span>`).join("")}</span>` : ""; })()}${nt.memo ? '<span class="mk" title="메모 있음">📝</span>' : ""}${nt.checked ? '<span class="mk ok" title="확인함">✓ 확인</span>' : ""}</td>
       <td class="org" data-l="발주기관">${esc(b.org)}<small>${esc(b.type)}</small></td>
       <td class="dt" data-l="공고일">${b.posted}</td>
       <td class="dt" data-l="마감일">${b.deadline || "미정"}${dd}</td>
       <td class="pr" data-l="추정가격">${won(b.price)}</td>
       <td data-l="상태"><span class="st ${s}">${STL[s]}</span></td>
       <td class="fv"><button class="star" type="button" data-id="${esc(b.id)}" aria-pressed="${on}" aria-label="${on ? "관심 해제" : "관심 공고로 추가"}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button></td>
-      <td data-l="원문">${b.source === "알리오" ? `<a class="ext" href="${ALIO_LIST}" target="_blank" rel="noopener" data-copy="${esc(b.id)}" title="제목을 복사하고 알리오 목록을 엽니다">알리오 목록 ↗</a>` : `<a class="ext" href="${esc(b.url)}" target="_blank" rel="noopener">원문 보기 ↗</a>`}</td></tr>`;
+      <td data-l="원문">${needCopy(b) ? `<a class="ext" href="${ALIO_LIST}" target="_blank" rel="noopener" data-copy="${esc(b.id)}" title="제목을 복사하고 알리오 목록을 엽니다">알리오 목록 ↗</a>` : `<a class="ext" href="${esc(b.url)}" target="_blank" rel="noopener">원문 보기 ↗</a>`}</td></tr>`;
   }).join("") : `<tr><td colspan="8" class="empty">조건에 맞는 공고가 없습니다.</td></tr>`;
   let p = `<button data-p="${st.page - 1}" ${st.page === 1 ? "disabled" : ""} aria-label="이전">‹</button>`;
   const from = Math.max(1, Math.min(st.page - 2, pages - 4)), to = Math.min(pages, from + 4);
@@ -903,7 +928,7 @@ $("#rows").addEventListener("click", e => {
 });
 $("#pager").addEventListener("click", e => { const b = e.target.closest("button[data-p]"); if (!b || b.disabled) return; st.page = +b.dataset.p; render(); $(".panel").scrollIntoView({block:"start"}); });
 $("#q").addEventListener("input", e => { st.q = e.target.value; st.page = 1; render(); });
-for (const [id, k] of [["#type","type"],["#srcf","srcf"],["#kwf","kw"],["#stf","stf"],["#sort","sort"]]) $(id).addEventListener("change", e => { st[k] = e.target.value; st.page = 1; render(); });
+for (const [id, k] of [["#type","type"],["#srcf","srcf"],["#stf","stf"],["#sort","sort"]]) $(id).addEventListener("change", e => { st[k] = e.target.value; st.page = 1; render(); });
 for (const [id, k] of [["#hideEx","hide"],["#urgent","urgent"],["#onlyFav","onlyFav"]]) $(id).addEventListener("click", e => { st[k] = !st[k]; e.currentTarget.setAttribute("aria-pressed", st[k]); st.page = 1; render(); });
 $("#refreshBtn").addEventListener("click", async e => {
   const b = e.currentTarget; b.disabled = true; $("#refIc").classList.add("spin");
@@ -939,10 +964,10 @@ function openD(id) {
     cell("목록의 예산", b.price != null ? won(b.price) : "미확인", b.price != null ? "부가세 기준은 원문에서 확인" : b.source === "알리오" ? "알리오 목록에는 금액이 없습니다" : "원문에서 확인") +
     cell("처음 발견", b.seen ? esc(b.seen) : "-", b.seen ? "이 수집기가 처음 본 날짜" : "") +
     cell("공고 구분", kindOf(b.title), "제목을 기준으로 분류") +
-    cell("일치 키워드", b.kw && b.kw.length ? b.kw.map(esc).join(", ") : "-", "") +
+    cell("일치 키워드", b.kw && b.kw.length ? b.kw.map(esc).join(", ") : "-", "분야: " + esc(catsOf(b).join(", "))) +
     cell("출처", esc(b.source || "-"), "");
   $("#dF").textContent = "출처: " + (b.source || "-");
-  const al = b.source === "알리오", L = $("#dL");
+  const al = needCopy(b), L = $("#dL");
   L.href = al ? ALIO_LIST : b.url; L.textContent = al ? "알리오 목록 열기 ↗" : "목록의 공고 원문 ↗";
   if (al) L.dataset.copy = String(b.id); else delete L.dataset.copy;
   $("#dCopy").hidden = !al;
@@ -996,7 +1021,7 @@ function normalize(raw) {
       posted: posted || deadline || TODAY, deadline, price: pr > 0 ? pr : null, url: /^https?:\/\//.test(pick(o, "url", "bidNtceDtlUrl", "bidNtceUrl", "원문") || "") ? pick(o, "url", "bidNtceDtlUrl", "bidNtceUrl", "원문") : "https://www.g2b.go.kr/" });
   });
   const seen = new Set(); const uniq = out.filter(b => !seen.has(b.id) && seen.add(b.id));
-  uniq.forEach(b => { if (b.source === "알리오") b.url = ALIO_LIST; });
+  uniq.forEach(b => { if (b.source === "알리오" && !/^https:\/\/www\.alio\.go\.kr\/occasional\/bidDtl\.do\?seq=\d+/.test(b.url)) b.url = ALIO_LIST; });
   return { items: uniq, skip, at };
 }
 const loadJ = k => { try { return JSON.parse(localStorage.getItem(k) || "{}") || {}; } catch (e) { return {}; } };
@@ -1072,8 +1097,8 @@ function dl(name, mime, text) { const a = document.createElement("a"); a.href = 
 const csvCell = v => { v = v == null ? "" : String(v); if (/^([=+@\t\r]|-.)/.test(v)) v = "'" + v; return /[",\r\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
 $("#csvBtn").addEventListener("click", () => {
   const r = list(); if (!r.length) return toast("저장할 공고가 없습니다");
-  const lines = [["출처","공고명","발주기관","기관유형","공고일","마감일","마감시각","추정가격(원)","상태","일치키워드","원문링크","확인","메모"].map(csvCell).join(",")];
-  for (const b of r) { const n = note(b.id); lines.push([b.source || "", b.title, b.org, b.type, b.posted, b.deadline || "미정", b.time || "", b.price ?? "", STL[status(b)], (b.kw || []).join(" / "), b.url, n.checked ? "확인" : "", n.memo || ""].map(csvCell).join(",")); }
+  const lines = [["출처","공고명","발주기관","기관유형","분야","공고일","마감일","마감시각","추정가격(원)","상태","일치키워드","원문링크","확인","메모"].map(csvCell).join(",")];
+  for (const b of r) { const n = note(b.id); lines.push([b.source || "", b.title, b.org, b.type, catsOf(b).join(" / "), b.posted, b.deadline || "미정", b.time || "", b.price ?? "", STL[status(b)], (b.kw || []).join(" / "), b.url, n.checked ? "확인" : "", n.memo || ""].map(csvCell).join(",")); }
   dl(`교육입찰_${TODAY.replace(/-/g, "")}.csv`, "text/csv;charset=utf-8", "\uFEFF" + lines.join("\r\n"));
   toast(`${r.length.toLocaleString()}건을 CSV로 저장했습니다`);
 });
