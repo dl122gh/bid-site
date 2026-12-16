@@ -3611,7 +3611,8 @@
   "close": "2027-01-12 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%ED%94%BC%EC%A7%80%20%EA%B5%AD%EB%A6%BD%20%EC%95%8C%EC%BD%94%EC%98%AC%20%EB%B0%8F%20%EC%95%BD%EB%AC%BC%20%ED%9A%8C%EB%B3%B5%EC%84%BC%ED%84%B0%20%EA%B1%B4%EB%A6%BD%20%EB%B0%8F%20%EC%A7%80%EC%97%AD%EC%82%AC%ED%9A%8C%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%82%AC%EC%97%85%20PMC%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3606375",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3606375&type=title&pageNo=1",
   "hash": "672366995f",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3627,7 +3628,8 @@
   "close": "2026-12-22 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EA%B3%A0%EB%93%B1%EA%B5%90%EC%9C%A1%ED%86%B5%EA%B3%84%EC%A1%B0%EC%82%AC%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%9A%B4%EC%98%81%20%EB%B0%8F%20%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC%20%EC%82%AC%EC%97%85&targetList=bid",
+  "seq": "3606469",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3606469&type=title&pageNo=1",
   "hash": "cb94663238",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3643,7 +3645,8 @@
   "close": "2026-12-16 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%9E%84%EC%83%81%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EC%84%BC%ED%84%B0%20%EA%B1%B4%EB%A6%BD%EA%B3%B5%EC%82%AC%20%EA%B4%80%EA%B8%89%EC%9E%90%EC%9E%AC%28%EB%83%89%EB%82%9C%EB%B0%A9%EA%B8%B0%29%20%EC%A0%9C%EC%9E%91_%EA%B5%AC%EB%A7%A4_%EC%84%A4%EC%B9%98&targetList=bid",
+  "seq": "",
+  "url": "https://www.alio.go.kr/occasional/bidList.do",
   "hash": "92e2a0cebd",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3659,7 +3662,8 @@
   "close": "2026-12-22 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EB%B0%9C%EB%AA%85%EA%B5%90%EC%9C%A1%ED%8F%AC%ED%84%B8%EC%82%AC%EC%9D%B4%ED%8A%B8%20%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC%20%EB%B0%8F%20%EA%B8%B0%EB%8A%A5%EA%B0%9C%EC%84%A0%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3606516",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3606516&type=title&pageNo=1",
   "hash": "32b5dba65f",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3675,7 +3679,8 @@
   "close": "2026-12-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5BH26S125000-1%5D%28%EA%B8%B0%EC%88%A0%EC%A0%9C%EC%95%88%EC%84%9C%20%ED%8F%89%EA%B0%80%EA%B2%B0%EA%B3%BC%20%EA%B3%B5%EA%B3%A0%292027%EB%85%84%20%ED%95%9C%EC%88%98%EC%9B%90%20%EC%A0%84%ED%99%94%C2%B7%ED%99%94%EC%83%81%20%EC%99%B8%EA%B5%AD%EC%96%B4%20%EC%9C%84%ED%83%81%EA%B5%90%EC%9C%A1%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3606610",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3606610&type=title&pageNo=1",
   "hash": "c7ce84fa53",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3691,7 +3696,8 @@
   "close": "2026-12-22 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EA%B5%AD%EC%A0%9C%ED%99%98%EA%B2%BD%EC%A0%84%EB%AC%B8%EA%B0%80%20%EC%96%91%EC%84%B1%EA%B3%BC%EC%A0%95%20%EA%B5%AD%EB%82%B4%EA%B5%90%EC%9C%A1%20%EC%9A%B4%EC%98%81%20%EC%9C%84%ED%83%81&targetList=bid",
+  "seq": "3606625",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3606625&type=title&pageNo=1",
   "hash": "544cfdfaf5",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3707,7 +3713,8 @@
   "close": "2026-12-18 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%82%B0%EB%A6%BC%EB%B3%B5%EC%A7%80%EC%A2%85%ED%95%A9%EA%B5%90%EC%9C%A1%EC%84%BC%ED%84%B0%20%EC%8B%9C%EC%84%A4%20%EC%A2%85%ED%95%A9%20%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC&targetList=bid",
+  "seq": "3607394",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607394&type=title&pageNo=1",
   "hash": "20daa8db0e",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3723,7 +3730,8 @@
   "close": "",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%9D%B8%EA%B3%B5%ED%98%B8%ED%9D%A1%EA%B8%B0%20%EA%B5%90%EC%9C%A1%EC%9A%A9%20%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0%20%EA%B5%AC%EB%A7%A4&targetList=bid",
+  "seq": "3607956",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607956&type=title&pageNo=1",
   "hash": "8fb0a45ee0",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3739,7 +3747,8 @@
   "close": "2026-12-23 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%A2%85%ED%95%A9%EA%B5%90%EC%9C%A1%EC%97%B0%EC%88%98%EC%9B%90%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC%20%EB%B0%8F%20%EC%9A%B4%EC%98%81%20%EC%A7%80%EC%9B%90&targetList=bid",
+  "seq": "3607961",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607961&type=title&pageNo=1",
   "hash": "d540b646d0",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3756,7 +3765,8 @@
   "close": "2026-12-16 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EA%B5%90%EC%9C%A1%ED%96%89%EC%A0%95%EB%8D%B0%EC%9D%B4%ED%84%B0%ED%86%B5%ED%95%A9%EA%B4%80%EB%A6%AC%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EC%A6%9D%EC%84%A4&targetList=bid",
+  "seq": "3609042",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3609042&type=title&pageNo=1",
   "hash": "58000c31c4",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3772,7 +3782,8 @@
   "close": "2026-12-01 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EA%B2%8C%EC%9E%84%EB%AC%BC%EA%B4%80%EB%A6%AC%EC%9C%84%EC%9B%90%ED%9A%8C%20%EA%B5%90%EC%9C%A1%ED%8F%AC%ED%84%B8%20%EC%9A%B4%EC%98%81%20%EB%B0%8F%20%EC%9C%A0%EC%A7%80%EB%B3%B4%EC%88%98&targetList=bid",
+  "seq": "3597836",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3597836&type=title&pageNo=1",
   "hash": "70b602726d",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3788,7 +3799,8 @@
   "close": "2026-11-27 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%AF%B8%EA%B5%AD%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%B8%8C%EB%A6%BF%EC%A7%80%20%EC%97%B0%EC%88%98%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%EC%9A%B4%EC%98%81%20%EC%A7%80%EC%9B%90%281%EC%B0%A8%29_%EC%9E%90%EC%B2%B4&targetList=bid",
+  "seq": "3597952",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3597952&type=title&pageNo=1",
   "hash": "e3000f6794",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3804,7 +3816,8 @@
   "close": "2026-11-25 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%8B%A8%EC%B2%B4%EB%B3%B4%ED%97%98%20%ED%86%B5%ED%95%A9%EC%9A%A9%EC%97%AD%28%EA%B5%90%EC%9C%A1%EB%B6%80%EC%82%B0%ED%95%98%29&targetList=bid",
+  "seq": "3598600",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598600&type=title&pageNo=1",
   "hash": "84b50824d9",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3820,7 +3833,8 @@
   "close": "2026-12-29 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027~2028%EB%85%84%20%EC%A1%B0%EC%A7%81%EC%97%AD%EB%9F%89%20%EA%B0%95%ED%99%94%20%EC%9C%84%ED%83%81%EA%B5%90%EC%9C%A1%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3598670",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598670&type=title&pageNo=1",
   "hash": "d563af7839",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3836,7 +3850,8 @@
   "close": "2026-11-24 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2026%EB%85%84%20%EC%86%A1%EB%8F%84%EB%B0%94%EC%9D%B4%EC%98%A4%EA%B5%90%EC%9C%A1%EC%84%BC%ED%84%B0%20%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EC%9E%A5%EB%B9%84%28%EC%A7%84%ED%83%95%EB%B0%B0%EC%96%91%EA%B8%B0%29%20%EA%B5%AC%EB%A7%A4&targetList=bid",
+  "seq": "3599885",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599885&type=title&pageNo=1",
   "hash": "23a4be97cf",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3852,7 +3867,8 @@
   "close": "2026-11-24 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5BH26S121000-1%5D%5B%EA%B8%B0%EC%88%A0%EC%A0%9C%EC%95%88%EC%84%9C%20%ED%8F%89%EA%B0%80%EA%B2%B0%EA%B3%BC%5D%20%EC%A7%80%EC%97%AD%EC%86%8C%ED%86%B5%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%88%9C%ED%9A%8C%EA%B5%90%EC%9C%A1%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3600075",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600075&type=title&pageNo=1",
   "hash": "8f068db169",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3869,7 +3885,8 @@
   "close": "2026-12-01 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%8B%A8%EC%B2%B4%EB%B3%B4%ED%97%98%20%ED%86%B5%ED%95%A9%EC%9A%A9%EC%97%AD%28%EA%B5%90%EC%9C%A1%EB%B6%80%EC%82%B0%ED%95%98%29&targetList=bid",
+  "seq": "3601894",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601894&type=title&pageNo=1",
   "hash": "637295f121",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3885,7 +3902,8 @@
   "close": "2026-12-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%82%AC%EC%9D%B4%EB%B2%84%ED%8F%AD%EB%A0%A5%20%EC%98%88%EB%B0%A9%EA%B5%90%EC%9C%A1%20%EC%A2%85%ED%95%A9%EC%84%9C%EB%B9%84%EC%8A%A4%20%EB%8F%84%EB%9E%80%EB%8F%84%EB%9E%80%20%EC%9A%B4%EC%98%81%20%EB%B0%8F%20%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC&targetList=bid",
+  "seq": "3599881",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599881&type=title&pageNo=1",
   "hash": "0a04418c16",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3901,7 +3919,8 @@
   "close": "2026-12-14 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EA%B3%A0%ED%9D%A5%EA%B5%B0%20%EB%82%A8%EB%B6%80%EA%B6%8C%20%EC%B2%AD%EC%A0%95%EC%96%B4%EC%9E%A5%20%EC%9E%AC%EC%83%9D%EC%82%AC%EC%97%85%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3604064",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3604064&type=title&pageNo=1",
   "hash": "cd40cda617",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3917,7 +3936,8 @@
   "close": "2026-12-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%8B%9C%EB%8F%84%20%EB%B0%8F%20%EB%82%98%EC%9D%B4%EC%8A%A4%20%EA%B5%90%EC%9C%A1%ED%86%B5%EA%B3%84%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC%20%EC%82%AC%EC%97%85&targetList=bid",
+  "seq": "3604443",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3604443&type=title&pageNo=1",
   "hash": "47e18c6471",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3933,7 +3953,8 @@
   "close": "2027-01-12 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD%20%EC%95%88%EC%A0%84%EC%B2%B4%ED%97%98%EA%B5%90%EC%9C%A1%EC%9E%A5%20%EA%B5%AC%EC%B6%95%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3604493",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3604493&type=title&pageNo=1",
   "hash": "540514227f",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3949,7 +3970,8 @@
   "close": "2026-12-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%8B%A0%EC%9E%A5%20%EB%A7%88%EC%9D%84%EB%A7%8C%EB%93%A4%EA%B8%B0%EC%82%AC%EC%97%85%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3604933",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3604933&type=title&pageNo=1",
   "hash": "bb2c816e64",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3965,7 +3987,8 @@
   "close": "2026-12-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%9E%85%EC%96%91%EB%B6%80%EB%AA%A8%EA%B5%90%EC%9C%A1%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3605252",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605252&type=title&pageNo=1",
   "hash": "e671795440",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3981,7 +4004,8 @@
   "close": "",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%28%EC%88%98%EC%A0%95%29%202027%EB%85%84%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EA%B8%88%EC%97%B0%EA%B5%90%EC%9C%A1%EC%84%BC%ED%84%B0%28LMS%29%20%EC%9C%84%ED%83%81%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3608635",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608635&type=title&pageNo=1",
   "hash": "9ff979934d",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -3997,7 +4021,8 @@
   "close": "2026-11-27 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2026%EB%85%84%20%EA%B5%AD%EA%B0%80%EC%9E%90%EA%B2%A9%EA%B2%80%EC%A0%95%EC%82%AC%EC%97%85%20%EC%9A%B0%EC%88%98%EC%A7%81%EC%9B%90%20%ED%8F%AC%EC%83%81%20%ED%95%B4%EC%99%B8%EC%97%B0%EC%88%98%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3597921",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3597921&type=title&pageNo=1",
   "hash": "3ce3ff7ff1",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4013,7 +4038,8 @@
   "close": "2026-11-27 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%ED%95%9C%EA%B5%AD%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EA%B3%B5%EB%8B%A8%20%EC%98%A8%EB%9D%BC%EC%9D%B8%EA%B5%90%EC%9C%A1%20%EC%9C%84%ED%83%81%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3598007",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598007&type=title&pageNo=1",
   "hash": "15bd232358",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4029,7 +4055,8 @@
   "close": "2026-11-23 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%A0%9C61%ED%9A%8C%20%EC%A0%84%EA%B5%AD%EA%B8%B0%EB%8A%A5%EA%B2%BD%EA%B8%B0%EB%8C%80%ED%9A%8C%20%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%ED%86%B5%ED%95%A9%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%9C%A0%EA%B3%B5%EC%9E%90%20%ED%95%B4%EC%99%B8%EC%97%B0%EC%88%98%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3598308",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598308&type=title&pageNo=1",
   "hash": "220e83d22c",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4045,7 +4072,8 @@
   "close": "2026-11-25 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%8B%A8%EC%B2%B4%EB%B3%B4%ED%97%98%20%ED%86%B5%ED%95%A9%20%EC%9A%A9%EC%97%AD%28%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EB%93%B1%29&targetList=bid",
+  "seq": "3598595",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598595&type=title&pageNo=1",
   "hash": "2dc2ef9e6b",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4061,7 +4089,8 @@
   "close": "2026-11-30 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%83%81%EC%A3%BC%EA%B5%90%ED%86%B5%EC%95%88%EC%A0%84%EC%B2%B4%ED%97%98%EA%B5%90%EC%9C%A1%EC%84%BC%ED%84%B0%20%EA%B5%AC%EB%82%B4%EC%8B%9D%EB%8B%B9%20%EC%9C%84%ED%83%81%EC%9A%B4%EC%98%81%20%EC%84%A0%EC%A0%95&targetList=bid",
+  "seq": "3598704",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598704&type=title&pageNo=1",
   "hash": "ef8ab6e75d",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4077,7 +4106,8 @@
   "close": "2026-12-01 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84~2028%EB%85%84%20%EA%B5%90%EC%9C%A1%EC%A0%9C%EC%A6%9D%EB%AA%85%20%EB%AC%B4%EC%9D%B8%EB%AF%BC%EC%9B%90%EB%B0%9C%EA%B8%89%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%9D%91%EC%9A%A9SW%20%EC%9A%B4%EC%98%81%20%EB%B0%8F%20%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC&targetList=bid",
+  "seq": "3598992",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598992&type=title&pageNo=1",
   "hash": "acace561c3",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4093,7 +4123,8 @@
   "close": "2026-12-01 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5BE012608257%5D2027%EB%85%84%20%EC%82%AC%EC%9D%B4%EB%B2%84%20%EC%96%B4%ED%95%99%EA%B5%90%EC%9C%A1%20%EC%9A%B4%EC%98%81%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3600163",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600163&type=title&pageNo=1",
   "hash": "4eee10a641",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4109,7 +4140,8 @@
   "close": "2026-12-03 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%99%80%EC%B4%8C%EB%A9%B4%20%EA%B8%B0%EC%B4%88%EC%83%9D%ED%99%9C%EA%B1%B0%EC%A0%90%EC%A1%B0%EC%84%B1%EC%82%AC%EC%97%85%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3600240",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600240&type=title&pageNo=1",
   "hash": "a8d7873c88",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4125,7 +4157,8 @@
   "close": "2026-12-03 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%A7%84%EB%9F%89%EC%9D%8D%20%EA%B8%B0%EC%B4%88%EC%83%9D%ED%99%9C%EA%B1%B0%EC%A0%90%EC%A1%B0%EC%84%B1%EC%82%AC%EC%97%85%282%EB%8B%A8%EA%B3%84%29%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3600241",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600241&type=title&pageNo=1",
   "hash": "5be5b5c693",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4141,7 +4174,8 @@
   "close": "2026-12-03 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%9A%A9%EC%84%B1%EB%A9%B4%20%EA%B8%B0%EC%B4%88%EC%83%9D%ED%99%9C%EA%B1%B0%EC%A0%90%EC%A1%B0%EC%84%B1%EC%82%AC%EC%97%85%282%EB%8B%A8%EA%B3%84%29%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3600242",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600242&type=title&pageNo=1",
   "hash": "099fef246b",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4157,7 +4191,8 @@
   "close": "2026-12-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%95%84%EB%8F%99%ED%95%99%EB%8C%80%20%EC%98%88%EB%B0%A9%EA%B5%90%EC%9C%A1%20%EC%8B%A4%EC%A0%81%EA%B4%80%EB%A6%AC%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%9C%A0%EC%A7%80%EB%B3%B4%EC%88%98%20%EB%B0%8F%20%EC%9D%BC%EB%B6%80%20%EA%B8%B0%EB%8A%A5%EB%B3%80%EA%B2%BD&targetList=bid",
+  "seq": "3600409",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600409&type=title&pageNo=1",
   "hash": "e7b088e87b",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4173,7 +4208,8 @@
   "close": "2026-11-24 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EA%B0%80%EC%82%AC%EB%AC%B8%ED%95%99%EB%A9%B4%20%EA%B8%B0%EC%B4%88%EC%83%9D%ED%99%9C%EA%B1%B0%EC%A0%90%EC%A1%B0%EC%84%B1%EC%82%AC%EC%97%85%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3600999",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600999&type=title&pageNo=1",
   "hash": "68587f33db",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4189,7 +4225,8 @@
   "close": "2026-12-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EB%94%94%EC%A7%80%ED%84%B8%EA%B5%90%EC%9C%A1%EC%82%AC%EC%97%85%20%EB%AF%BC%EC%9B%90%20%EB%8C%80%EC%9D%91%20%EC%B2%B4%EA%B3%84%20%EB%B0%8F%20%EC%9A%B4%EC%98%81%20%ED%86%B5%ED%95%A9%20%EC%A7%80%EC%9B%90%20%EC%82%AC%EC%97%85%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3601019",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601019&type=title&pageNo=1",
   "hash": "d4f1764c17",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4205,7 +4242,8 @@
   "close": "2026-12-01 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=AI%EA%B8%B0%EB%B0%98%20%EA%B0%80%EC%83%81%ED%99%98%EC%9E%90%20%EA%B5%90%EC%9C%A1%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%99%B8%207%EC%A2%85%20%EA%B5%AC%EC%9E%85%28%EC%9E%AC%EA%B3%B5%EA%B3%A0%29&targetList=bid",
+  "seq": "3601931",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601931&type=title&pageNo=1",
   "hash": "585e2a7085",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4221,7 +4259,8 @@
   "close": "2026-12-08 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%9E%AC%EC%A0%95%EB%B6%84%EC%84%9D%EA%B5%90%EC%9C%A1%EC%84%BC%ED%84%B0%20%EC%A0%84%EC%82%B0%EC%9E%A5%EB%B9%84%20%EC%9C%A0%EC%A7%80%EB%B3%B4%EC%88%98%20%EC%82%AC%EC%97%85&targetList=bid",
+  "seq": "3602278",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602278&type=title&pageNo=1",
   "hash": "02bb08013a",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4237,7 +4276,8 @@
   "close": "2026-12-08 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%84%B1%EB%82%A8%EB%A9%B4%20%EA%B8%B0%EC%B4%88%EC%83%9D%ED%99%9C%EA%B1%B0%EC%A0%90%EC%A1%B0%EC%84%B1%EC%82%AC%EC%97%85%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%28S/W%29%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3602399",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602399&type=title&pageNo=1",
   "hash": "d32d35ffa4",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4253,7 +4293,8 @@
   "close": "2026-12-07 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%B9%98%EB%A7%A4%EA%B3%B5%ED%86%B5%EA%B5%90%EC%9C%A1%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EC%98%81%EC%83%81%20%EC%A0%9C%EC%9E%91%20%20%EC%9A%A9%EC%97%AD%20%EC%9E%85%EC%B0%B0%EA%B3%B5%EA%B3%A0&targetList=bid",
+  "seq": "3602538",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602538&type=title&pageNo=1",
   "hash": "4dbc50e8c6",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4269,7 +4310,8 @@
   "close": "2026-12-10 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%88%98%EC%8B%A0%EB%A9%B4%20%EA%B8%B0%EC%B4%88%EC%83%9D%ED%99%9C%EA%B1%B0%EC%A0%90%EC%A1%B0%EC%84%B1%EC%82%AC%EC%97%85%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%28S/W%29%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3602730",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602730&type=title&pageNo=1",
   "hash": "8164b51579",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4285,7 +4327,8 @@
   "close": "2027-01-07 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%ED%94%BC%EC%A7%80%20%EA%B5%AD%EB%A6%BD%20%EC%95%8C%EC%BD%94%EC%98%AC%20%EB%B0%8F%20%EC%95%BD%EB%AC%BC%20%ED%9A%8C%EB%B3%B5%EC%84%BC%ED%84%B0%20%EA%B1%B4%EB%A6%BD%20%EB%B0%8F%20%EC%A7%80%EC%97%AD%EC%82%AC%ED%9A%8C%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%82%AC%EC%97%85%20PMC%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3602848",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602848&type=title&pageNo=1",
   "hash": "a21f97a10a",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4301,7 +4344,8 @@
   "close": "2026-12-03 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%B3%B8%EC%82%AC%20%EC%82%AC%EC%98%A5%20%ED%9A%8C%EC%9D%98%EC%8B%A4%20%EB%B0%8F%20%EA%B5%90%EC%9C%A1%EC%9E%A5%20%EA%B0%9C%EB%B3%84%20%EB%83%89%EB%82%9C%EB%B0%A9%20%EC%84%A4%EB%B9%84%20%EC%A0%84%EA%B8%B0%20%EA%B3%B5%EC%82%AC%28%EB%B3%80%EA%B2%BD%EA%B3%B5%EA%B3%A0%29&targetList=bid",
+  "seq": "3602620",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602620&type=title&pageNo=1",
   "hash": "d621e31829",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4317,7 +4361,8 @@
   "close": "2026-12-11 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%A2%85%ED%95%A9%EA%B5%90%EC%9C%A1%EC%97%B0%EC%88%98%EC%9B%90%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC%20%EB%B0%8F%20%EC%9A%B4%EC%98%81%20%EC%A7%80%EC%9B%90&targetList=bid",
+  "seq": "3603128",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3603128&type=title&pageNo=1",
   "hash": "5de6059643",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4334,7 +4379,8 @@
   "close": "2026-12-14 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%AC%B4%EC%95%88%EA%B5%B0%20%ED%83%84%EB%8F%84%EB%A7%8C%20%EC%B2%AD%EC%A0%95%EC%96%B4%EC%9E%A5%20%EC%9E%AC%EC%83%9D%EC%82%AC%EC%97%85%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3603691",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3603691&type=title&pageNo=1",
   "hash": "3f4d8e6e1b",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4350,7 +4396,8 @@
   "close": "2026-12-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EA%B5%90%EC%9C%A1%EB%B6%80%20%ED%96%89%EC%A0%95%EC%A0%84%EC%9E%90%EC%84%9C%EB%AA%85%EC%9D%B8%EC%A6%9D%EC%84%BC%ED%84%B0%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3603866",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3603866&type=title&pageNo=1",
   "hash": "bb09ce946d",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4366,7 +4413,8 @@
   "close": "2026-12-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027~2028%EB%85%84%20%EA%B5%90%EC%9C%A1%ED%96%89%EC%9E%AC%EC%A0%95%20%ED%86%B5%ED%95%A9%20%EC%83%81%EB%8B%B4%EC%84%BC%ED%84%B0%20%EC%9C%84%ED%83%81%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3603867",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3603867&type=title&pageNo=1",
   "hash": "5e55ba3b99",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4382,7 +4430,8 @@
   "close": "2026-12-30 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=27%EB%85%84%20%EC%B4%88%EB%93%B1%EC%88%98%ED%95%99%EA%B5%90%EC%9C%A1%20%ED%99%9C%EC%84%B1%ED%99%94%20%EC%A7%80%EC%9B%90%20AI%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%9A%B4%EC%98%81%20%EB%B0%8F%20%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC&targetList=bid",
+  "seq": "3604469",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3604469&type=title&pageNo=1",
   "hash": "aae6b547f5",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4398,7 +4447,8 @@
   "close": "2026-12-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027~2028%EB%85%84%EB%8F%84%20%EC%8B%9C%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EB%B3%B4%EC%95%88%EA%B4%80%EC%A0%9C%20%EC%A2%85%ED%95%A9%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC&targetList=bid",
+  "seq": "3604470",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3604470&type=title&pageNo=1",
   "hash": "d06253a137",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4414,7 +4464,8 @@
   "close": "2026-12-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5B%EC%88%98%EC%9D%98%EC%8B%9C%EB%8B%B4%5D%20%EC%A0%9C16%EA%B8%B0%20IP%20%EB%A7%88%EC%9D%B4%EC%8A%A4%ED%84%B0%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EC%B0%BD%EC%9D%98%EC%9D%B8%EC%9E%AC%EC%96%91%EC%84%B1%20%EA%B5%90%EC%9C%A1&targetList=bid",
+  "seq": "3604963",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3604963&type=title&pageNo=1",
   "hash": "6b2378355b",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4430,7 +4481,8 @@
   "close": "2026-12-14 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EA%B0%9C%EB%B0%9C%EC%9B%90%20%EC%97%85%EB%AC%B4%EC%9A%A9%20%EC%B0%A8%EB%9F%89%20%EB%A7%A4%EA%B0%81%28%ED%98%84%EB%8C%80%20%EC%A4%91%ED%98%95%EC%B0%A8%20%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89%20%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C%201580cc_%2012%EB%A8%B87643%29&targetList=bid",
+  "seq": "",
+  "url": "https://www.alio.go.kr/occasional/bidList.do",
   "hash": "d7791888aa",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4446,7 +4498,8 @@
   "close": "2026-12-14 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EA%B0%9C%EB%B0%9C%EC%9B%90%20%EC%97%85%EB%AC%B4%EC%9A%A9%20%EC%B0%A8%EB%9F%89%20%EB%A7%A4%EA%B0%81%28%ED%98%84%EB%8C%80%20%EC%A4%91%ED%98%95%EC%B0%A8%20%EC%95%84%EC%9D%B4%EC%98%A4%EB%8B%89%20%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C%201580cc_%2011%EC%A1%B00374%29&targetList=bid",
+  "seq": "",
+  "url": "https://www.alio.go.kr/occasional/bidList.do",
   "hash": "f67452c91f",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4462,7 +4515,8 @@
   "close": "2026-12-22 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027~2028%EB%85%84%20%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90%EA%B3%B5%EB%8B%A8%20%EC%82%AC%EC%9D%B4%EB%B2%84%EC%97%B0%EC%88%98%EC%9B%90%20%EC%9C%84%ED%83%81%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3607821",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607821&type=title&pageNo=1",
   "hash": "1b53deaf21",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4478,7 +4532,8 @@
   "close": "2026-12-28 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%AA%BD%EA%B3%A8%20%EA%B0%80%EC%8A%A4%EC%95%88%EC%A0%84%20%EA%B5%90%EC%9C%A1%EC%8B%9C%EC%84%A4%20%EA%B5%AC%EC%B6%95%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3608337",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608337&type=title&pageNo=1",
   "hash": "39776fdb04",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4494,7 +4549,8 @@
   "close": "2026-12-29 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%A7%80%EC%8B%9D%EC%9E%AC%EC%82%B0%20%EB%94%94%EC%A7%80%ED%84%B8%20%EA%B5%90%EC%9C%A1%20%ED%86%B5%ED%95%A9%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC&targetList=bid",
+  "seq": "3606322",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3606322&type=title&pageNo=1",
   "hash": "4e4b0e4db7",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4510,7 +4566,8 @@
   "close": "2027-01-27 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5BE012608808%5D2027%EB%85%84%20%EB%B6%81%EB%9F%AC%EB%8B%9D%20%EA%B5%90%EC%9C%A1%EA%B3%BC%EC%A0%95%20%EC%9A%B4%EC%98%81%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3608874",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608874&type=title&pageNo=1",
   "hash": "1a823f5758",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4526,7 +4583,8 @@
   "close": "2026-12-18 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2026%ED%95%99%EB%85%84%EB%8F%84%20%ED%98%84%EC%9E%A5%EA%B8%B0%EC%88%A0%EC%97%B0%EC%88%98%20%EB%B0%98%EB%8F%84%EC%B2%B4_%20%EC%8B%A0%EC%9E%AC%EC%83%9D%EC%97%90%EB%84%88%EC%A7%80%20%EC%8B%A4%EC%8A%B5%EC%9E%AC%EB%A3%8C&targetList=bid",
+  "seq": "",
+  "url": "https://www.alio.go.kr/occasional/bidList.do",
   "hash": "d942813357",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4542,7 +4600,8 @@
   "close": "2026-12-11 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2026%EB%85%84%20%EA%B7%80%EC%96%B4%EA%B7%80%EC%B4%8C%20%EC%83%81%EC%8B%9C%EC%98%A8%EB%9D%BC%EC%9D%B8%EA%B5%90%EC%9C%A1%20%ED%98%84%ED%96%89%ED%99%94&targetList=bid",
+  "seq": "3607769",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607769&type=title&pageNo=1",
   "hash": "71ae32faca",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4558,7 +4617,8 @@
   "close": "2026-12-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84~2028%EB%85%84%20%EA%B5%90%EC%9C%A1%EC%A0%9C%EC%A6%9D%EB%AA%85%20%EB%AC%B4%EC%9D%B8%EB%AF%BC%EC%9B%90%EB%B0%9C%EA%B8%89%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%9D%91%EC%9A%A9SW%20%EC%9A%B4%EC%98%81%20%EB%B0%8F%20%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC&targetList=bid",
+  "seq": "3607959",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607959&type=title&pageNo=1",
   "hash": "638a7c927b",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4574,7 +4634,8 @@
   "close": "2027-01-05 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%ED%95%9C%EA%B5%AD%EC%9D%B8%ED%84%B0%EB%84%B7%EC%A7%84%ED%9D%A5%EC%9B%90%20%EC%A7%81%EC%9B%90%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EA%B5%90%EC%9C%A1%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3608030",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608030&type=title&pageNo=1",
   "hash": "53af419310",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4591,7 +4652,8 @@
   "close": "2027-01-05 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%A1%B0%EC%A2%85%EB%A9%B4%20%EA%B8%B0%EC%B4%88%EC%83%9D%ED%99%9C%EA%B1%B0%EC%A0%90%20%EC%A1%B0%EC%84%B1%EC%82%AC%EC%97%85%282%EB%8B%A8%EA%B3%84%29%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%9A%A9%EC%97%AD%28%EA%B8%B4%EA%B8%89%29&targetList=bid",
+  "seq": "3608211",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608211&type=title&pageNo=1",
   "hash": "2b7d165955",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4607,7 +4669,8 @@
   "close": "2026-12-28 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EA%B5%90%EC%9C%A1%EA%B8%B0%EA%B4%80%20%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EB%B3%B4%EC%95%88%20%EC%B7%A8%EC%95%BD%EC%A0%90%20%EC%A0%90%EA%B2%80%20%EC%BB%A8%EC%84%A4%ED%8C%85%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3608592",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608592&type=title&pageNo=1",
   "hash": "41cdf32ae8",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4623,7 +4686,8 @@
   "close": "2026-12-24 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EA%B3%A0%EC%9A%A9%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%EC%84%BC%ED%84%B0%20%EA%B1%B4%EB%A6%BD%20%EC%A0%84%EA%B8%B0%EA%B3%B5%EC%82%AC&targetList=bid",
+  "seq": "3608812",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608812&type=title&pageNo=1",
   "hash": "0b99c85291",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4639,7 +4703,8 @@
   "close": "2026-12-24 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EA%B3%A0%EC%9A%A9%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%EC%84%BC%ED%84%B0%20%EA%B1%B4%EB%A6%BD%20%ED%86%B5%EC%8B%A0%EA%B3%B5%EC%82%AC&targetList=bid",
+  "seq": "3608813",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608813&type=title&pageNo=1",
   "hash": "97cb968434",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4655,7 +4720,8 @@
   "close": "",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%9D%B8%EA%B3%B5%ED%98%B8%ED%9D%A1%EA%B8%B0%20%EA%B5%90%EC%9C%A1%EC%9A%A9%20%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0%20%EA%B5%AC%EB%A7%A4&targetList=bid",
+  "seq": "3598534",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598534&type=title&pageNo=1",
   "hash": "8fb0a45ee0",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4671,7 +4737,8 @@
   "close": "2026-12-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%ED%86%B5%EA%B3%84%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%9A%B4%EC%98%81%20%EB%B0%8F%20%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC%20%EC%82%AC%EC%97%85&targetList=bid",
+  "seq": "3599318",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599318&type=title&pageNo=1",
   "hash": "96196e2d98",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4687,7 +4754,8 @@
   "close": "2026-11-27 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5BE012608234%5D%EC%97%B0%EC%88%98%20%EA%B8%88%EA%B3%A1%EB%A7%88%EC%9D%84~%EC%9A%A9%ED%83%84%20%EC%99%B8%EC%B4%8C%EB%A7%88%EC%9D%84%20%EB%8F%84%EB%A1%9C%EA%B0%9C%EC%84%A4%20%EC%A7%80%EC%9E%A5%EC%A0%84%EC%A3%BC%20%EC%9D%B4%EC%84%A4%EA%B3%B5%EC%82%AC%20%EA%B0%90%EB%A6%AC&targetList=bid",
+  "seq": "3599591",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599591&type=title&pageNo=1",
   "hash": "696e5e495e",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4703,7 +4771,8 @@
   "close": "2026-11-27 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2026%ED%95%99%EB%85%84%EB%8F%84%20%EB%AF%B8%EB%9E%98%EA%B8%B0%EC%88%A0%EA%B5%90%EC%9C%A1%EC%84%BC%ED%84%B0%20%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EC%9E%A5%EB%B9%84%20%EA%B5%AC%EC%B6%95&targetList=bid",
+  "seq": "3599729",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599729&type=title&pageNo=1",
   "hash": "48dca3ab83",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4719,7 +4788,8 @@
   "close": "2027-01-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%ED%9A%A1%EC%84%B1%EA%B5%B0%20%EA%B0%91%EC%B2%9C%EB%A9%B4%20%EA%B8%B0%EC%B4%88%EC%83%9D%ED%99%9C%EA%B1%B0%EC%A0%90%EC%A1%B0%EC%84%B1%EC%82%AC%EC%97%85%282%EB%8B%A8%EA%B3%84%29%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3600430",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600430&type=title&pageNo=1",
   "hash": "f87de9eff8",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4735,7 +4805,8 @@
   "close": "2026-06-23 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=7%EA%B5%90%EC%9C%A1%EB%8F%99%20%EB%83%89%EB%82%9C%EB%B0%A9%EA%B8%B0%20%EA%B5%90%EC%B2%B4%EA%B3%B5%EC%82%AC&targetList=bid",
+  "seq": "",
+  "url": "https://www.alio.go.kr/occasional/bidList.do",
   "hash": "7941bf6688",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4751,7 +4822,8 @@
   "close": "2026-12-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EC%84%B8%EC%A2%85%EA%B5%90%EC%9C%A1%EC%9E%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%EB%85%B8%EB%8F%99%EC%9E%90%20%EC%88%98%EC%86%A1%28%EA%B2%BD%EB%B6%81%20%EA%B5%AC%EB%AF%B8_%20%EC%A0%84%EB%B6%81%20%EC%A0%84%EC%A3%BC%29%20%EC%9A%A9%EC%97%AD%EC%97%85%EC%B2%B4%20%EC%84%A0%EC%A0%95&targetList=bid",
+  "seq": "",
+  "url": "https://www.alio.go.kr/occasional/bidList.do",
   "hash": "cb7eff1de6",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4767,7 +4839,8 @@
   "close": "2026-11-30 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EA%B5%AD%EB%A6%BD%EA%B4%91%EC%A3%BC%EA%B3%BC%ED%95%99%EA%B4%80%20%EB%AA%A8%EB%91%90%EC%9D%98%20AI%EA%B5%90%EC%8B%A4%28AI%EC%A3%BC%EB%8B%88%EC%96%B4%29%20%EA%B5%90%EC%9C%A1%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%EA%B5%90%EA%B5%AC%EC%9E%AC%20%EA%B5%AC%EB%A7%A4&targetList=bid",
+  "seq": "3601115",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601115&type=title&pageNo=1",
   "hash": "759b1c4d3d",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4783,7 +4856,8 @@
   "close": "2027-01-06 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%9E%84%EC%A7%81%EC%9B%90%20%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%20%EB%B0%8F%20%EC%A1%B0%EC%A7%81%EB%AC%B8%ED%99%94%20%ED%86%B5%ED%95%A9%20%EC%9C%84%ED%83%81%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3601832",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601832&type=title&pageNo=1",
   "hash": "afd8383ea6",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4799,7 +4873,8 @@
   "close": "2026-12-03 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%8B%A8%EC%B2%B4%EB%B3%B4%ED%97%98%20%ED%86%B5%ED%95%A9%EC%9A%A9%EC%97%AD%28%EC%A0%84%EB%82%A8%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EB%93%B1%29&targetList=bid",
+  "seq": "3602949",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602949&type=title&pageNo=1",
   "hash": "e26e064858",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4815,7 +4890,8 @@
   "close": "2026-11-30 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%ED%86%B5%ED%95%A9%EA%B5%90%EC%9C%A1%EC%8B%9C%EC%8A%A4%ED%85%9C/%EC%95%88%EC%A0%84%EC%A0%95%EB%B3%B4%EB%A7%9D%20%EC%BD%98%ED%85%90%EC%B8%A0%20%EC%9E%84%EB%8C%80%20%EB%B0%8F%20%EC%9C%A0%EC%A7%80%EB%B3%B4%EC%88%98%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3602990",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602990&type=title&pageNo=1",
   "hash": "943f3b98bb",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4831,7 +4907,8 @@
   "close": "2026-12-11 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EA%B0%80%EB%82%98%20%EB%B3%B4%EA%B1%B4%EC%9D%B8%EB%A0%A5%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%82%AC%EC%97%85%28Q-DEEP%29%20%EC%A0%84%EB%AC%B8%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3603409",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3603409&type=title&pageNo=1",
   "hash": "1dd9599bb0",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4847,7 +4924,8 @@
   "close": "2026-12-11 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5BE012608463%5D%EA%B5%AC%EC%96%B5%EB%A6%AC%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%98%81%EC%96%B4%EA%B5%90%EC%9C%A1%EB%8F%84%EC%8B%9C%20%EC%A7%84%EC%9E%85%EB%A1%9C%EC%A7%80%EC%9E%A5%20%EC%A0%84%EC%A3%BC%EC%9D%B4%EC%84%A4%EA%B3%B5%EC%82%AC%283%EA%B5%AC%EA%B0%84%29&targetList=bid",
+  "seq": "3604388",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3604388&type=title&pageNo=1",
   "hash": "5009090765",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4863,7 +4941,8 @@
   "close": "2026-12-11 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5BE012608465%5D%EA%B5%AC%EC%96%B5%EB%A6%AC%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%98%81%EC%96%B4%EA%B5%90%EC%9C%A1%EB%8F%84%EC%8B%9C%20%EC%A7%84%EC%9E%85%EB%A1%9C%EC%A7%80%EC%9E%A5%20%EC%A0%84%EC%A3%BC%EC%9D%B4%EC%84%A4%EA%B3%B5%EC%82%AC%283%EA%B5%AC%EA%B0%84%29%20%EA%B0%90%EB%A6%AC%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3604390",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3604390&type=title&pageNo=1",
   "hash": "3345a9f196",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4879,7 +4958,8 @@
   "close": "2026-12-10 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%9E%84%EC%83%81%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EC%84%BC%ED%84%B0%20%EA%B1%B4%EB%A6%BD%EA%B3%B5%EC%82%AC%20%EA%B4%80%EA%B8%89%EC%9E%90%EC%9E%AC%28%EB%83%89%EB%82%9C%EB%B0%A9%EA%B8%B0%29%20%EC%A0%9C%EC%9E%91_%EA%B5%AC%EB%A7%A4_%EC%84%A4%EC%B9%98&targetList=bid",
+  "seq": "",
+  "url": "https://www.alio.go.kr/occasional/bidList.do",
   "hash": "650c4df47a",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4895,7 +4975,8 @@
   "close": "2026-12-14 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EA%B0%80%EB%82%98%20%EB%B3%B4%EA%B1%B4%EC%9D%B8%EB%A0%A5%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%82%AC%EC%97%85%28Q-DEEP%29%20%EC%A0%84%EB%AC%B8%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3605116",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605116&type=title&pageNo=1",
   "hash": "cf9093d4af",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4911,7 +4992,8 @@
   "close": "2026-12-17 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2026%EB%85%84%20%20%ED%95%98%EB%B0%98%EA%B8%B0%20%EC%A0%84%EC%82%B0%EC%A7%81%20%EC%8B%A0%EC%9E%85%EC%A7%81%EC%9B%90%20%EC%9C%84%ED%83%81%EA%B5%90%EC%9C%A1%20%EC%82%AC%EC%97%85&targetList=bid",
+  "seq": "3605232",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605232&type=title&pageNo=1",
   "hash": "85b9e49783",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4927,7 +5009,8 @@
   "close": "2026-12-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%AF%B8%EA%B5%AD%20%EA%B8%80%EB%A1%9C%EB%B2%8C%20%EB%B8%8C%EB%A6%BF%EC%A7%80%20%EC%97%B0%EC%88%98%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%EC%9A%B4%EC%98%81%20%EC%A7%80%EC%9B%90%282%EC%B0%A8%29_%EC%9E%90%EC%B2%B4&targetList=bid",
+  "seq": "3605496",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605496&type=title&pageNo=1",
   "hash": "4813fb48b7",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4943,7 +5026,8 @@
   "close": "2026-12-24 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027~2028%EB%85%84%EB%8F%84%20%EC%98%A8%EB%9D%BC%EC%9D%B8%EA%B5%90%EC%9C%A1%20%EC%9C%84%ED%83%81%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3607092",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607092&type=title&pageNo=1",
   "hash": "7a602285d8",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4959,7 +5043,8 @@
   "close": "2026-12-23 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EB%A7%9E%EC%B6%A4%ED%98%95%20%EA%B5%AD%EA%B0%80%EC%9C%A0%EC%82%B0%EA%B5%90%EC%9C%A1%20%EC%9A%B4%EC%98%81%20%EB%8C%80%ED%96%89&targetList=bid",
+  "seq": "3607237",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607237&type=title&pageNo=1",
   "hash": "b7bc5664ac",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4975,7 +5060,8 @@
   "close": "2026-12-30 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%95%84%EB%8F%99%EB%B3%B5%EC%A7%80%EC%A2%85%EC%82%AC%EC%9E%90%20%ED%86%B5%ED%95%A9%20%EA%B5%90%EC%9C%A1%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3607416",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607416&type=title&pageNo=1",
   "hash": "61ac5857e9",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -4991,7 +5077,8 @@
   "close": "2026-12-24 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EC%84%B8%EC%A2%85%ED%95%99%EB%8B%B9%20%EA%B5%90%EC%9C%A1%EA%B3%BC%EC%A0%95%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3607444",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607444&type=title&pageNo=1",
   "hash": "f6fb41c110",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5007,7 +5094,8 @@
   "close": "2026-12-10 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%A0%9C%EC%A3%BC%EC%8B%9C%20%ED%98%91%EC%9E%AC%EA%B6%8C%EC%97%AD%20%ED%96%89%EB%B3%B5%ED%95%9C%EC%82%B6%ED%84%B0%20%EC%A1%B0%EC%84%B1%EC%82%AC%EC%97%85%20%EB%B3%B5%ED%95%A9%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EC%84%BC%ED%84%B0%20%EC%A1%B0%EC%84%B1%EA%B3%B5%EC%82%AC%20%EA%B1%B4%EC%B6%95%EC%84%A4%EA%B3%84%20%EC%9A%A9%EC%97%AD%28%EC%A0%9C%EC%95%88%EA%B3%B5%EB%AA%A8%29&targetList=bid",
+  "seq": "3607539",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607539&type=title&pageNo=1",
   "hash": "5a8a8edf6d",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5023,7 +5111,8 @@
   "close": "2026-12-22 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%ED%95%9C%EA%B5%AD%EA%B8%B0%EC%83%81%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0%EC%9B%90%20%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%20%EC%9C%84%ED%83%81%20%EC%9A%B4%EC%98%81%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3607719",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607719&type=title&pageNo=1",
   "hash": "176b6bbcca",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5039,7 +5128,8 @@
   "close": "2026-12-28 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%B0%A9%ED%95%9C%20%EA%B5%90%EC%9C%A1%EC%97%AC%ED%96%89%EB%8B%A8%20%EB%8C%80%EC%83%81%20%ED%95%9C%EA%B5%AD%20%EB%8C%80%ED%95%99%EC%83%9D%20%EB%A7%A4%EC%B9%AD%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3608251",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608251&type=title&pageNo=1",
   "hash": "64d57b0761",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5055,7 +5145,8 @@
   "close": "",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%28%EC%88%98%EC%A0%95%29%20%EB%AA%BD%EA%B3%A8%20%EA%B0%80%EC%8A%A4%EC%95%88%EC%A0%84%20%EA%B5%90%EC%9C%A1%EC%8B%9C%EC%84%A4%20%EA%B5%AC%EC%B6%95%20%EC%9A%A9%EC%97%AD%28%EC%B7%A8%EC%86%8C%EA%B3%B5%EA%B3%A0%29&targetList=bid",
+  "seq": "3608335",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608335&type=title&pageNo=1",
   "hash": "8621cc32c5",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5071,7 +5162,8 @@
   "close": "2026-11-27 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EA%B5%AD%EC%A0%9C%ED%99%98%EA%B2%BD%EC%A0%84%EB%AC%B8%EA%B0%80%20%EC%96%91%EC%84%B1%EA%B3%BC%EC%A0%95%20%EA%B5%AD%EB%82%B4%EA%B5%90%EC%9C%A1%20%EC%9A%B4%EC%98%81%20%EC%9C%84%ED%83%81&targetList=bid",
+  "seq": "3597756",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3597756&type=title&pageNo=1",
   "hash": "d1c1a6fbe8",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5087,7 +5179,8 @@
   "close": "2026-11-27 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%96%91%EC%B4%8C%EC%A7%80%EA%B5%AC%20%EC%B7%A8%EC%95%BD%EC%A7%80%EC%97%AD%EC%83%9D%ED%99%9C%EC%97%AC%EA%B1%B4%EA%B0%9C%EC%A1%B0%EC%82%AC%EC%97%85%20%ED%9C%B4%EB%A8%BC%EC%BC%80%EC%96%B4%20%EB%B0%8F%20%EC%A3%BC%EB%AF%BC%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3598130",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598130&type=title&pageNo=1",
   "hash": "14b41f4e0a",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5103,7 +5196,8 @@
   "close": "2026-11-25 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%8B%A8%EC%B2%B4%EB%B3%B4%ED%97%98%20%ED%86%B5%ED%95%A9%EC%9A%A9%EC%97%AD%28%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD%29&targetList=bid",
+  "seq": "3598495",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598495&type=title&pageNo=1",
   "hash": "25cc0e1db6",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5119,7 +5213,8 @@
   "close": "2026-11-25 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%8B%A8%EC%B2%B4%EB%B3%B4%ED%97%98%20%ED%86%B5%ED%95%A9%EC%9A%A9%EC%97%AD%28%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EB%93%B1%29&targetList=bid",
+  "seq": "3598496",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598496&type=title&pageNo=1",
   "hash": "632373f3d7",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5135,7 +5230,8 @@
   "close": "2026-11-30 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%95%84%EB%8F%99%ED%95%99%EB%8C%80%20%EC%8B%A0%EA%B3%A0%EC%9D%98%EB%AC%B4%EC%9E%90%20%C2%B7%EA%B3%B5%EA%B3%B5%EB%B6%80%EB%AC%B8%20%EC%A2%85%EC%82%AC%EC%9E%90%20%EC%95%84%EB%8F%99%ED%95%99%EB%8C%80%20%EC%98%88%EB%B0%A9%EA%B5%90%EC%9C%A1%20%EC%8B%A4%EC%A0%81%EA%B4%80%EB%A6%AC%20%EB%B0%8F%20%EC%BD%9C%EC%84%BC%ED%84%B0%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3598348",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598348&type=title&pageNo=1",
   "hash": "d4614da254",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5151,7 +5247,8 @@
   "close": "2026-11-25 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%8B%A8%EC%B2%B4%EB%B3%B4%ED%97%98%20%ED%86%B5%ED%95%A9%20%EC%9A%A9%EC%97%AD%28%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EB%93%B1%29&targetList=bid",
+  "seq": "3598594",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598594&type=title&pageNo=1",
   "hash": "629fcf3192",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5167,7 +5264,8 @@
   "close": "2026-11-27 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2026%EB%85%84%20%EA%B5%AD%EA%B0%80%EC%9E%90%EA%B2%A9%EA%B2%80%EC%A0%95%EC%82%AC%EC%97%85%20%EC%9A%B0%EC%88%98%EC%A7%81%EC%9B%90%20%ED%8F%AC%EC%83%81%20%ED%95%B4%EC%99%B8%EC%97%B0%EC%88%98%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3598656",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598656&type=title&pageNo=1",
   "hash": "3ce3ff7ff1",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5183,7 +5281,8 @@
   "close": "2026-11-25 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%B0%A9%EA%B8%80%EB%9D%BC%EB%8D%B0%EC%8B%9C%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20%EA%B8%B0%EB%B0%98%EC%9D%98%20%ED%86%B5%EA%B3%84%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%82%AC%EC%97%85%20%ED%86%B5%EA%B3%84%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%9B%A8%EC%96%B4%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20%EA%B5%AC%EC%B6%95%20%EA%B8%B0%EC%9E%90%EC%9E%AC%20%EA%B3%B5%EA%B8%89%20%EB%B0%8F%20%EC%84%A4%EC%B9%98&targetList=bid",
+  "seq": "3598665",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598665&type=title&pageNo=1",
   "hash": "ca736a2990",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5199,7 +5298,8 @@
   "close": "2026-11-30 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2026%EB%85%84%20AI%3F%EC%9C%B5%ED%95%A9%EA%B5%90%EC%9C%A1%20%EC%84%B1%EA%B3%BC%ED%99%95%EC%82%B0%EC%9D%84%20%EC%9C%84%ED%95%9C%20%ED%96%89%EC%82%AC%20%EA%B8%B0%ED%9A%8D%20%EB%B0%8F%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3598700",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598700&type=title&pageNo=1",
   "hash": "530e2d5923",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5215,7 +5315,8 @@
   "close": "2026-12-03 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%B0%A9%EA%B3%BC%ED%9B%84%ED%95%99%EA%B5%90%20AI%20%EA%B0%95%EC%82%AC%20%EC%97%AD%EB%9F%89%20%EA%B0%95%ED%99%94%20%EC%9B%90%EA%B2%A9%EC%97%B0%EC%88%98%20%EC%BD%98%ED%85%90%EC%B8%A0%20%EA%B0%9C%EB%B0%9C&targetList=bid",
+  "seq": "3598701",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598701&type=title&pageNo=1",
   "hash": "2f80e5cb1d",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5231,7 +5332,8 @@
   "close": "2026-11-30 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%28%EA%B0%80%EC%B9%AD%29%20%EB%AF%BC%EC%A3%BC%EC%8B%9C%EB%AF%BC%EA%B5%90%EC%9C%A1%20%EC%BB%A8%ED%8D%BC%EB%9F%B0%EC%8A%A4%20%EA%B0%9C%EC%B5%9C%20%EC%9A%B4%EC%98%81%20%EB%8C%80%ED%96%89%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3598874",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598874&type=title&pageNo=1",
   "hash": "ad15a8d053",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5247,7 +5349,8 @@
   "close": "2026-12-23 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%B6%80%EC%82%B0%EB%AA%85%EC%A7%80%20%EC%99%B8%EA%B5%AD%EA%B5%90%EC%9C%A1%EA%B8%B0%EA%B4%80%20%EC%A0%84%EA%B8%B0%EA%B3%B5%EC%82%AC%20%EC%B1%85%EC%9E%84%EA%B0%90%EB%A6%AC%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3599057",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599057&type=title&pageNo=1",
   "hash": "2029ebd010",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5263,7 +5366,8 @@
   "close": "2026-11-26 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B5%90%EC%9C%A1%EC%83%9D%20%EC%9A%B4%EC%86%A1%EC%B0%A8%EB%9F%89%20%EC%9E%84%EC%B0%A8%20%EC%9A%A9%EC%97%AD_%EB%8C%80%EC%A0%84%EA%B6%8C&targetList=bid",
+  "seq": "3599153",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599153&type=title&pageNo=1",
   "hash": "8ea398e71d",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5279,7 +5383,8 @@
   "close": "2026-11-26 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B5%90%EC%9C%A1%EC%83%9D%20%EC%9A%B4%EC%86%A1%EC%B0%A8%EB%9F%89%20%EC%9E%84%EC%B0%A8%20%EC%9A%A9%EC%97%AD_%EC%84%9C%EC%9A%B8%EA%B6%8C&targetList=bid",
+  "seq": "3599154",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599154&type=title&pageNo=1",
   "hash": "ccd00afbf6",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5295,7 +5400,8 @@
   "close": "2026-11-26 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B5%90%EC%9C%A1%EC%83%9D%20%EC%9A%B4%EC%86%A1%EC%B0%A8%EB%9F%89%20%EC%9E%84%EC%B0%A8%20%EC%9A%A9%EC%97%AD_%EC%A7%80%EB%B0%A9%EA%B6%8C&targetList=bid",
+  "seq": "3599155",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599155&type=title&pageNo=1",
   "hash": "33b1563a5d",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5311,7 +5417,8 @@
   "close": "2026-12-29 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5B%EA%B2%BD%EC%9F%81%EC%9E%85%EC%B0%B0%5D2027%EB%85%84%20%EA%B0%80%EC%A1%B1%EC%97%B0%EC%88%98%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3599265",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599265&type=title&pageNo=1",
   "hash": "67565c12b1",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5327,7 +5434,8 @@
   "close": "2026-11-30 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%94%94%EC%A7%80%ED%84%B8%20%EB%8C%80%EC%9D%91%20%EB%8F%85%EC%84%9C%EA%B5%90%EC%9C%A1%20%ED%99%9C%EC%84%B1%ED%99%94%20%EC%A7%80%EC%9B%90%20%EC%9C%84%ED%83%81%EC%9A%B4%EC%98%81%20%EC%82%AC%EC%97%85-%E3%80%8C%EC%B0%BE%EC%95%84%EA%B0%80%EB%8A%94%20%EB%8F%85%EC%84%9C%C2%B7%EC%9D%B8%EB%AC%B8%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%E3%80%8D&targetList=bid",
+  "seq": "3599485",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599485&type=title&pageNo=1",
   "hash": "8b609b00c4",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5343,7 +5451,8 @@
   "close": "2026-06-30 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2026%EB%85%84%20%EB%A7%88%EC%9D%B4%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%BB%A8%EC%84%A4%ED%8C%85%20%EB%B0%8F%20%EA%B5%90%EC%9C%A1%20%EC%A7%80%EC%9B%90%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3600394",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600394&type=title&pageNo=1",
   "hash": "c1b7bdd7c2",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5359,7 +5468,8 @@
   "close": "2026-12-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EC%97%AC%EC%A3%BC%EA%B5%90%EC%9C%A1%EC%9E%A5%20%EC%99%B8%EA%B5%AD%EC%9D%B8%EB%85%B8%EB%8F%99%EC%9E%90%20%EC%88%98%EC%86%A1%28%EA%B2%BD%EB%B6%81%20%EA%B5%AC%EB%AF%B8_%20%EC%A0%84%EB%B6%81%20%EC%A0%84%EC%A3%BC%29%20%EC%9A%A9%EC%97%AD%EC%97%85%EC%B2%B4%20%EC%84%A0%EC%A0%95&targetList=bid",
+  "seq": "",
+  "url": "https://www.alio.go.kr/occasional/bidList.do",
   "hash": "36960d3294",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5375,7 +5485,8 @@
   "close": "2026-12-02 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2026%EB%85%84%20%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD%20%ED%95%99%EA%B5%90%20%EB%AC%B4%EC%84%A0%ED%86%B5%EC%8B%A0%EC%9E%A5%EB%B9%84%20%EB%8F%84%EC%9E%85%20%EB%B0%8F%20%EC%84%A4%EC%B9%98%20%EC%9C%84%ED%83%81%EA%B0%90%EB%A6%AC&targetList=bid",
+  "seq": "3601211",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601211&type=title&pageNo=1",
   "hash": "25455aacce",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5391,7 +5502,8 @@
   "close": "2026-12-03 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%B0%A9%EA%B8%80%EB%9D%BC%EB%8D%B0%EC%8B%9C%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20%EA%B8%B0%EB%B0%98%EC%9D%98%20%ED%86%B5%EA%B3%84%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%82%AC%EC%97%85%20%ED%86%B5%EA%B3%84%20%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%9B%A8%EC%96%B4%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20%EA%B5%AC%EC%B6%95%20%EA%B8%B0%EC%9E%90%EC%9E%AC%20%EA%B3%B5%EA%B8%89%20%EB%B0%8F%20%EC%84%A4%EC%B9%98&targetList=bid",
+  "seq": "3601396",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601396&type=title&pageNo=1",
   "hash": "140e786c1d",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5407,7 +5519,8 @@
   "close": "2026-12-17 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EA%B3%A0%EC%9A%A9%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%EC%84%BC%ED%84%B0%20%EA%B1%B4%EB%A6%BD%EA%B3%B5%EC%82%AC%20%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B4%80%EB%A6%AC%EC%9A%A9%EC%97%AD%28%EA%B0%90%EB%8F%85%EA%B6%8C%ED%95%9C%EB%8C%80%ED%96%89%29&targetList=bid",
+  "seq": "3601397",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601397&type=title&pageNo=1",
   "hash": "7dca2bf0f9",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5423,7 +5536,8 @@
   "close": "2026-12-03 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%A7%88%EC%9E%A5%EB%A6%AC%20%EC%B7%A8%EC%95%BD%EC%A7%80%EC%97%AD%EC%83%9D%ED%99%9C%EC%97%AC%EA%B1%B4%EA%B0%9C%EC%A1%B0%EC%82%AC%EC%97%85%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3601757",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601757&type=title&pageNo=1",
   "hash": "9e8a140f08",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5439,7 +5553,8 @@
   "close": "2026-11-25 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2026%EB%85%84%20%EB%8F%85%EC%84%9C%EA%B5%90%EC%9C%A1%C2%B7%ED%95%99%EA%B5%90%EB%8F%84%EC%84%9C%EA%B4%80%20%ED%95%9C%EB%A7%88%EB%8B%B9%20%ED%96%89%EC%82%AC%EC%9E%A5%20%EC%84%A4%EC%B9%98%EC%9A%A9%EC%97%AD%28%EC%88%98%EC%9D%98%EC%8B%9C%EB%8B%B4%29&targetList=bid",
+  "seq": "3601574",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601574&type=title&pageNo=1",
   "hash": "0cdfb1265f",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5455,7 +5570,8 @@
   "close": "2026-12-07 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%E3%80%8C%EB%9D%BC%EC%98%A4%EC%8A%A4%20%ED%99%94%ED%95%99%EB%AC%BC%EC%A7%88%20%EC%95%88%EC%A0%84%20%EC%97%AD%EB%9F%89%20%EA%B0%95%ED%99%94%20%EC%82%AC%EC%97%85%E3%80%8D%20%EA%B5%90%EC%9C%A1%EC%84%BC%ED%84%B0%20%EA%B1%B4%EC%84%A4%EC%82%AC%EC%97%85%EA%B4%80%EB%A6%AC%20PMC%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3601768",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601768&type=title&pageNo=1",
   "hash": "70f814430f",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5471,7 +5587,8 @@
   "close": "2026-12-07 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%ED%95%99%EA%B5%90%20%EB%8F%85%EC%84%9C%EA%B5%90%EC%9C%A1%20%ED%99%9C%EC%84%B1%ED%99%94%20%EB%B0%A9%EC%95%88%20%EC%A0%95%EC%B1%85%20%EC%A7%80%EC%9B%90%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EB%8F%85%EC%84%9C%EA%B5%90%EC%9C%A1%20%EC%A2%85%ED%95%A9%ED%94%8C%EB%9E%AB%ED%8F%BC%20%EC%A0%95%EB%B3%B4%ED%99%94%EC%A0%84%EB%9E%B5%EA%B3%84%ED%9A%8D%28ISP%29%20%EC%88%98%EB%A6%BD&targetList=bid",
+  "seq": "3602122",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602122&type=title&pageNo=1",
   "hash": "94839f02fe",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5487,7 +5604,8 @@
   "close": "2026-12-07 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%20%EC%9B%90%EC%82%B0%EC%A7%80%20%ED%91%9C%EC%8B%9C%20%EC%9C%84%EB%B0%98%EC%9E%90%20%EC%9D%98%EB%AC%B4%EA%B5%90%EC%9C%A1%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%9C%84%ED%83%81%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3602200",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602200&type=title&pageNo=1",
   "hash": "67a870bcdb",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5503,7 +5621,8 @@
   "close": "2027-01-06 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20IBK%EA%B8%B0%EC%97%85%EC%9D%80%ED%96%89%20%EA%B5%AD%EC%99%B8%EC%97%B0%EC%88%98%28%EC%8B%A0%EC%9E%84%EC%B1%85%EC%9E%84%EC%9E%90%29%20%EC%9C%84%ED%83%81%EC%9A%A9%EC%97%AD%EA%B8%B0%EC%97%85%20%EC%84%A0%EC%A0%95%28%ED%99%8D%EC%BD%A9%29&targetList=bid",
+  "seq": "3602254",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602254&type=title&pageNo=1",
   "hash": "67777daee9",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5519,7 +5638,8 @@
   "close": "2027-01-06 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20IBK%EA%B8%B0%EC%97%85%EC%9D%80%ED%96%89%20%EA%B5%AD%EC%99%B8%EC%97%B0%EC%88%98%28%EC%8B%A0%EC%9E%84%EA%B4%80%EB%A6%AC%EC%9E%90%29%20%EC%9C%84%ED%83%81%EC%9A%A9%EC%97%AD%EA%B8%B0%EC%97%85%20%EC%84%A0%EC%A0%95%28%EC%9D%BC%EB%B3%B8%20%EB%8F%84%EC%BF%84%29&targetList=bid",
+  "seq": "3602255",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602255&type=title&pageNo=1",
   "hash": "59f572911b",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5535,7 +5655,8 @@
   "close": "2026-12-08 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%ED%95%9C%EA%B5%AD%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EA%B3%B5%EB%8B%A8%20%EC%98%A8%EB%9D%BC%EC%9D%B8%EA%B5%90%EC%9C%A1%20%EC%9C%84%ED%83%81%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3602977",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602977&type=title&pageNo=1",
   "hash": "92c4a3f1d3",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5551,7 +5672,8 @@
   "close": "2026-12-11 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%ED%95%9C%EA%B5%AD%ED%98%95%20%EB%B3%91%EC%9B%90%20%EC%A0%84%20%EC%A4%91%EC%A6%9D%EB%8F%84%20%EB%B6%84%EB%A5%98%28Pre-KTAS%29%20AI%20%EC%98%81%EC%83%81%20%EA%B8%B0%EB%B0%98%20%EC%9D%B8%ED%84%B0%EB%9E%99%ED%8B%B0%EB%B8%8C%20%EA%B5%90%EC%9C%A1%20%EC%BD%98%ED%85%90%EC%B8%A0%20%EA%B0%9C%EB%B0%9C%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3603378",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3603378&type=title&pageNo=1",
   "hash": "3b1bd1d375",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5567,7 +5689,8 @@
   "close": "2027-01-19 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%B0%BE%EC%95%84%EA%B0%80%EB%8A%94%20%EA%B5%AD%EA%B0%80%EC%9C%A0%EC%82%B0%20%EA%B5%90%EC%9C%A1%20%EC%9D%B4%EC%96%B4%EC%A7%80%EA%B5%90%20%EB%B0%8F%20%EC%B6%95%EC%A0%9C%ED%98%95%20%EC%B2%B4%ED%97%98%EB%B6%80%EC%8A%A4%20%EC%9A%B4%EC%98%81%20%EB%8C%80%ED%96%89&targetList=bid",
+  "seq": "3606834",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3606834&type=title&pageNo=1",
   "hash": "e7e25f5fd6",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5580,11 +5703,12 @@
   "org": "한국도로공사",
   "demand_org": "한국도로공사",
   "posted": "2026-12-15 00:00:00",
-  "close": "",
+  "close": "2026-12-28 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5B%EA%B8%B4%EA%B8%89%5D2027%EB%85%84%20%EB%8F%84%EC%84%9C%EA%B5%90%EC%9C%A1%20%EC%9A%A9%EC%97%AD&targetList=bid",
-  "hash": "a76f5fe26c",
+  "seq": "3609018",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3609018&type=title&pageNo=1",
+  "hash": "ae8d7d218d",
   "first_seen": "2026-12-16",
   "keywords": [
    "교육"
@@ -5599,7 +5723,8 @@
   "close": "2026-12-28 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5B%EC%B7%A8%EC%86%8C%EA%B3%B5%EA%B3%A0%5D%5B%EA%B8%B4%EA%B8%89%5D2027%EB%85%84%20%EB%8F%84%EC%84%9C%EA%B5%90%EC%9C%A1%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3609039",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3609039&type=title&pageNo=1",
   "hash": "37b4cbc8db",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5615,7 +5740,8 @@
   "close": "2026-11-24 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%97%90%ED%8B%B0%EC%98%A4%ED%94%BC%EC%95%84%20%EB%82%99%EB%86%8D%EA%B0%80%EC%B9%98%EC%82%AC%EC%8A%AC%20%EB%B0%8F%20%EC%9D%B4%ED%95%B4%EA%B4%80%EA%B3%84%EC%9E%90%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%EB%A5%BC%20%ED%86%B5%ED%95%9C%20%EC%9C%A0%EC%A0%9C%ED%92%88%20%ED%92%88%EC%A7%88%EA%B0%9C%EC%84%A0%20%EC%82%AC%EC%97%85%20%EC%82%AC%EB%A3%8C%EB%B0%B0%ED%95%A9%EA%B8%B0%20%EC%A0%9C%EC%A1%B0%20%EB%B0%8F%20%EC%84%A4%EC%B9%98&targetList=bid",
+  "seq": "3597814",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3597814&type=title&pageNo=1",
   "hash": "8b53ba4cc7",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5631,7 +5757,8 @@
   "close": "2026-11-26 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%82%B0%EA%B3%841%EB%A6%AC%20%EC%B7%A8%EC%95%BD%EC%A7%80%EC%97%AD%20%EC%83%9D%ED%99%9C%EC%97%AC%EA%B1%B4%EA%B0%9C%EC%A1%B0%EC%82%AC%EC%97%85%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3598951",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598951&type=title&pageNo=1",
   "hash": "c5f4819bb5",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5647,7 +5774,8 @@
   "close": "2026-12-01 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%28%EC%9E%AC%EA%B3%B5%EA%B3%A0%29%20%EA%B0%80%EB%82%98%20%EB%94%94%EC%A7%80%ED%84%B8%20%EA%B8%B0%EC%B4%88%EA%B5%90%EC%9C%A1%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20PMC%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3599037",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599037&type=title&pageNo=1",
   "hash": "c5ef1b9f83",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5664,7 +5792,8 @@
   "close": "2026-12-01 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EA%B5%90%EC%9C%A1%ED%96%89%EC%A0%95%EB%8D%B0%EC%9D%B4%ED%84%B0%ED%86%B5%ED%95%A9%EA%B4%80%EB%A6%AC%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EC%A6%9D%EC%84%A4&targetList=bid",
+  "seq": "3599088",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599088&type=title&pageNo=1",
   "hash": "cd9b537c8d",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5680,7 +5809,8 @@
   "close": "2026-11-19 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5B%EB%82%98%EB%9D%BC%EC%9E%A5%ED%84%B0%20%EB%8B%A4%EC%88%98%EA%B3%B5%EA%B8%89%EC%9E%90%EA%B3%84%EC%95%BD%5D%202026%EB%85%84%20%ED%95%98%EB%B0%98%EA%B8%B0%20%EC%8B%A0%EC%9E%85%EC%82%AC%EC%9B%90%20%EC%97%85%EB%AC%B4%EC%9A%A9%20PC%20%EB%8F%84%EC%9E%85&targetList=bid",
+  "seq": "3599599",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599599&type=title&pageNo=1",
   "hash": "b637766736",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5696,7 +5826,8 @@
   "close": "2026-10-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5B%EC%B7%A8%EC%86%8C%EA%B3%B5%EA%B3%A0H26S105000%5D2026~2027%EB%85%84%EB%8F%84%20KHNP%20%EC%A7%80%EC%86%8D%EC%84%B1%EC%9E%A5%EA%B5%90%EC%9C%A1%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3599607",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599607&type=title&pageNo=1",
   "hash": "9cc6cc72b3",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5712,7 +5843,8 @@
   "close": "2026-11-27 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%8B%A8%EC%B2%B4%EB%B3%B4%ED%97%98%20%ED%86%B5%ED%95%A9%EC%9A%A9%EC%97%AD%28%EC%A0%84%EB%82%A8%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EB%93%B1%29&targetList=bid",
+  "seq": "3599717",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599717&type=title&pageNo=1",
   "hash": "89f2919668",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5728,7 +5860,8 @@
   "close": "2026-12-03 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=27%EB%85%84%20%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%20%EA%B3%B5%EC%8B%9C%20%EC%A0%9C%EB%8F%84%20%EA%B5%90%EC%9C%A1%20%EC%9A%B4%EC%98%81%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3600264",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600264&type=title&pageNo=1",
   "hash": "933c865290",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5744,7 +5877,8 @@
   "close": "2026-11-23 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%B9%9C%ED%99%98%EA%B2%BD%EC%96%91%EC%8B%9D%20%EA%B8%B0%EC%88%A0%EA%B5%90%EC%9C%A1%20%EC%88%98%EB%A3%8C%20%EC%B0%BD%EC%97%85%EC%9E%90%20%EB%A7%88%EC%8A%A4%ED%84%B0%EB%B8%8C%EB%9E%9C%EB%93%9C%20%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%EC%9A%B4%EC%98%81%C2%B7%ED%99%9C%EC%9A%A9%20%EC%A2%85%ED%95%A9%EA%B3%84%ED%9A%8D%20%EC%88%98%EB%A6%BD&targetList=bid",
+  "seq": "3600780",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600780&type=title&pageNo=1",
   "hash": "c7943e661c",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5760,7 +5894,8 @@
   "close": "2026-12-01 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2026%EB%85%84%20%EC%9E%84%EB%8C%80%EC%A3%BC%ED%83%9D%20%EB%85%B8%ED%9B%84%EC%8A%B9%EA%B0%95%EA%B8%B0%20%EA%B5%90%EC%B2%B4%EA%B3%B5%EC%82%AC%28%EC%B6%A9%EC%A3%BC%EC%97%B0%EC%88%982_%EC%A0%9C%EC%B2%9C%ED%95%98%EC%86%8C4_%EC%B2%AD%EC%A3%BC%EC%84%B1%ED%99%941%29&targetList=bid",
+  "seq": "",
+  "url": "https://www.alio.go.kr/occasional/bidList.do",
   "hash": "6c38535073",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5776,7 +5911,8 @@
   "close": "2026-11-27 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%B3%B8%EC%82%AC%20%EC%82%AC%EC%98%A5%20%ED%9A%8C%EC%9D%98%EC%8B%A4%20%EB%B0%8F%20%EA%B5%90%EC%9C%A1%EC%9E%A5%20%EA%B0%9C%EB%B3%84%20%EB%83%89%EB%82%9C%EB%B0%A9%20%EC%84%A4%EB%B9%84%20%EA%B3%B5%EC%82%AC&targetList=bid",
+  "seq": "3601003",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601003&type=title&pageNo=1",
   "hash": "d4feb65de5",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5792,7 +5928,8 @@
   "close": "2026-11-27 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%B3%B8%EC%82%AC%20%EC%82%AC%EC%98%A5%20%ED%9A%8C%EC%9D%98%EC%8B%A4%20%EB%B0%8F%20%EA%B5%90%EC%9C%A1%EC%9E%A5%20%EA%B0%9C%EB%B3%84%20%EB%83%89%EB%82%9C%EB%B0%A9%20%EC%84%A4%EB%B9%84%20%EC%A0%84%EA%B8%B0%20%EA%B3%B5%EC%82%AC&targetList=bid",
+  "seq": "3601004",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601004&type=title&pageNo=1",
   "hash": "647aba84d2",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5808,7 +5945,8 @@
   "close": "2027-01-06 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5BB5202604185%5D2027%EB%85%84%20K-water%20%EB%B6%81%EB%9F%AC%EB%8B%9D%20%EA%B5%90%EC%9C%A1%20%EC%9A%B4%EC%98%81%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3602419",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602419&type=title&pageNo=1",
   "hash": "ad95ed2dc5",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5824,7 +5962,8 @@
   "close": "2026-12-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%20%EC%9D%B8%EC%9E%AC%EA%B0%9C%EB%B0%9C%EC%9B%90%20%EC%A0%9C2%EA%B5%90%EC%9C%A1%EB%8F%99%20%ED%99%98%EA%B2%BD%EB%AF%B8%ED%99%94%C2%B7%EC%A1%B0%EA%B2%BD%EA%B4%80%EB%A6%AC%20%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3602523",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602523&type=title&pageNo=1",
   "hash": "abb914dc9b",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5840,7 +5979,8 @@
   "close": "2026-12-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%20%EC%9D%B8%EC%9E%AC%EA%B0%9C%EB%B0%9C%EC%9B%90%20%EC%A0%9C2%EA%B5%90%EC%9C%A1%EB%8F%99%20%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3602524",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602524&type=title&pageNo=1",
   "hash": "e5d1de0fc4",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5856,7 +5996,8 @@
   "close": "2026-12-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%20%EC%9D%B8%EC%9E%AC%EA%B0%9C%EB%B0%9C%EC%9B%90%20%EC%A0%9C2%EA%B5%90%EC%9C%A1%EB%8F%99%20%EB%B3%B4%EC%95%88%28%EA%B2%BD%EB%B9%84%C2%B7%EC%95%88%EB%82%B4%29%EA%B4%80%EB%A6%AC%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3602525",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602525&type=title&pageNo=1",
   "hash": "c86fa0d929",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5872,7 +6013,8 @@
   "close": "2026-12-07 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EB%B2%95%EC%A0%95%EA%B5%90%EC%9C%A1%28%EC%9D%B4%EB%9F%AC%EB%8B%9D%29%20%EC%9A%B4%EC%98%81%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3602569",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602569&type=title&pageNo=1",
   "hash": "c512929379",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5888,7 +6030,8 @@
   "close": "2026-12-07 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EC%8A%88%ED%8D%BC%EC%BB%B4%ED%93%A8%ED%8C%85AI%EA%B5%90%EC%9C%A1%EC%97%B0%EA%B5%AC%EC%84%BC%ED%84%B0%20%EC%A0%84%EC%B2%B4%20%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%20%EC%9C%A0%EC%A7%80%EB%B3%B4%EC%88%98%28%EC%9E%AC%EA%B3%B5%EA%B3%A0%29&targetList=bid",
+  "seq": "3602926",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602926&type=title&pageNo=1",
   "hash": "c213ebde17",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5904,7 +6047,8 @@
   "close": "2026-12-08 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%A0%84%EA%B3%B5%EB%B6%84%EC%95%BC%20%EB%B3%B4%EC%88%98%EA%B5%90%EC%9C%A1%20AI%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%82%AC%EC%9A%A9%EA%B6%8C%28Claude%29&targetList=bid",
+  "seq": "3603273",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3603273&type=title&pageNo=1",
   "hash": "262fa37970",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5920,7 +6064,8 @@
   "close": "2026-12-08 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%AF%B8%EB%9E%98%EA%B8%B0%EC%88%A0%EA%B5%90%EC%9C%A1%EC%84%BC%ED%84%B0%20%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EC%9E%A5%EB%B9%84&targetList=bid",
+  "seq": "3603275",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3603275&type=title&pageNo=1",
   "hash": "26c933abb8",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5936,7 +6081,8 @@
   "close": "",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%9D%B8%EA%B3%B5%ED%98%B8%ED%9D%A1%EA%B8%B0%20%EA%B5%90%EC%9C%A1%EC%9A%A9%20%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0%20%EA%B5%AC%EB%A7%A4&targetList=bid",
+  "seq": "3604911",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3604911&type=title&pageNo=1",
   "hash": "8fb0a45ee0",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5952,7 +6098,8 @@
   "close": "2026-12-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%95%84%EB%8F%99%ED%95%99%EB%8C%80%20%EC%98%88%EB%B0%A9%EA%B5%90%EC%9C%A1%20%EC%8B%A4%EC%A0%81%EA%B4%80%EB%A6%AC%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%9C%A0%EC%A7%80%EB%B3%B4%EC%88%98%20%EB%B0%8F%20%EC%9D%BC%EB%B6%80%20%EA%B8%B0%EB%8A%A5%EB%B3%80%EA%B2%BD&targetList=bid",
+  "seq": "3605348",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605348&type=title&pageNo=1",
   "hash": "dff8c6c99a",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5968,7 +6115,8 @@
   "close": "2026-12-22 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%83%81%EB%B0%98%EA%B8%B0%20%EA%B5%AD%EC%99%B8%20%ED%8C%8C%EA%B2%AC%20%ED%95%9C%EA%B5%AD%EC%96%B4%20%EA%B5%90%EC%9B%90%20%ED%8C%8C%EA%B2%AC%20%EC%A0%84%20%EA%B5%90%EC%9C%A1%20%EB%8C%80%ED%96%89%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3606767",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3606767&type=title&pageNo=1",
   "hash": "0eefe1c1d7",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -5984,7 +6132,8 @@
   "close": "2026-12-21 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%28%EC%88%98%EC%A0%95%29%20%EA%B8%B0%EC%88%A0%EB%B3%B4%EC%A6%9D%EA%B8%B0%EA%B8%88%202027~2029%EB%85%84%20%EC%A7%81%EB%8A%A5%20%EB%B0%8F%20%EC%99%B8%EA%B5%AD%EC%96%B4%EB%B6%84%EC%95%BC%20%EC%82%AC%EC%9D%B4%EB%B2%84%EC%97%B0%EC%88%98%20%ED%9B%88%EB%A0%A8%EC%9C%84%ED%83%81%20%EC%9E%85%EC%B0%B0%EA%B3%B5%EA%B3%A0&targetList=bid",
+  "seq": "3606848",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3606848&type=title&pageNo=1",
   "hash": "0375cdf932",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6000,7 +6149,8 @@
   "close": "2026-12-21 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%9E%A5%EC%95%A0%EC%9D%B8%EC%8B%9D%EA%B0%9C%EC%84%A0%EA%B5%90%EC%9C%A1%20%ED%86%B5%ED%95%A9%EC%BD%9C%EC%84%BC%ED%84%B0%28CS%EC%84%BC%ED%84%B0%29%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3607236",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607236&type=title&pageNo=1",
   "hash": "42b542dcfc",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6016,7 +6166,8 @@
   "close": "2026-12-22 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%ED%99%94%EC%83%81%EC%98%81%EC%96%B4%EA%B5%90%EC%9C%A1%20%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85%20%EC%9C%84%ED%83%81%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3607643",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607643&type=title&pageNo=1",
   "hash": "55a910047e",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6032,7 +6183,8 @@
   "close": "2027-01-12 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EA%B1%B4%EC%B2%9C%EC%9D%8D%20%EB%86%8D%EC%B4%8C%EC%A4%91%EC%8B%AC%EC%A7%80%ED%99%9C%EC%84%B1%ED%99%94%EC%82%AC%EC%97%85%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3607717",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607717&type=title&pageNo=1",
   "hash": "f0c240b09a",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6048,7 +6200,8 @@
   "close": "2026-12-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%9E%90%EC%82%B4%EC%98%88%EB%B0%A9%EA%B5%90%EC%9C%A1%20%EB%AF%BC%EC%9B%90%20%EC%BD%9C%EC%84%BC%ED%84%B0%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3605360",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605360&type=title&pageNo=1",
   "hash": "384f47ee28",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6064,7 +6217,8 @@
   "close": "2026-12-23 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%8B%A8%EC%B2%B4%EB%B3%B4%ED%97%98%20%ED%86%B5%ED%95%A9%EC%9A%A9%EC%97%AD%28%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EB%93%B1%29&targetList=bid",
+  "seq": "3608852",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608852&type=title&pageNo=1",
   "hash": "86626deadc",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6080,7 +6234,8 @@
   "close": "2026-12-21 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%A7%81%EB%AC%B4%EA%B5%90%EC%9C%A1%20%EC%BD%98%ED%85%90%EC%B8%A0%20%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%EB%B2%95%EC%A0%95%EA%B5%90%EC%9C%A1%20%EB%93%B1%20%EC%9C%84%ED%83%81%EC%9A%B4%EC%98%81%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3605769",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605769&type=title&pageNo=1",
   "hash": "0dee3ba99c",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6097,7 +6252,8 @@
   "close": "2027-01-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5BE012608751%5D2027%EB%85%84%20e-%EB%9F%AC%EB%8B%9D%20%EC%9C%84%ED%83%81%EA%B5%90%EC%9C%A1%20%EC%9A%B4%EC%98%81%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3608336",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608336&type=title&pageNo=1",
   "hash": "3f49ad3eba",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6113,7 +6269,8 @@
   "close": "2026-12-23 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%8B%A8%EC%B2%B4%EB%B3%B4%ED%97%98%20%ED%86%B5%ED%95%A9%EC%9A%A9%EC%97%AD%28%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EB%93%B1%29&targetList=bid",
+  "seq": "3608689",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608689&type=title&pageNo=1",
   "hash": "eaac83f629",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6129,7 +6286,8 @@
   "close": "2026-12-28 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%9A%B0%EC%A6%88%EB%B2%A1%20AI%ED%99%9C%EC%9A%A9%20%EB%86%8D%EA%B2%BD%EC%A7%80%20%ED%99%A9%ED%8F%90%ED%99%94%20%EA%B4%80%EB%A6%AC%20%EB%B0%8F%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%82%AC%EC%97%85%20%EC%98%88%EB%B9%84%ED%83%80%EB%8B%B9%EC%84%B1%20%EC%A1%B0%EC%82%AC&targetList=bid",
+  "seq": "3608907",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608907&type=title&pageNo=1",
   "hash": "727e23eb9c",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6145,7 +6303,8 @@
   "close": "2026-12-02 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027~2028%EB%85%84%EB%8F%84%20%EC%8B%9C%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EB%B3%B4%EC%95%88%EA%B4%80%EC%A0%9C%20%EC%A2%85%ED%95%A9%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC&targetList=bid",
+  "seq": "3598756",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598756&type=title&pageNo=1",
   "hash": "24e274a06d",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6161,7 +6320,8 @@
   "close": "2026-12-02 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2026%EB%85%84%20%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD%20%ED%95%99%EA%B5%90%20%EB%AC%B4%EC%84%A0%ED%86%B5%EC%8B%A0%EC%9E%A5%EB%B9%84%20%EB%8F%84%EC%9E%85%20%EB%B0%8F%20%EC%84%A4%EC%B9%98%20%EC%9C%84%ED%83%81%EA%B0%90%EB%A6%AC&targetList=bid",
+  "seq": "3601635",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601635&type=title&pageNo=1",
   "hash": "25455aacce",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6177,7 +6337,8 @@
   "close": "2026-12-01 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%8B%A8%EC%B2%B4%EB%B3%B4%ED%97%98%20%ED%86%B5%ED%95%A9%EC%9A%A9%EC%97%AD%28%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD%29&targetList=bid",
+  "seq": "3601852",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601852&type=title&pageNo=1",
   "hash": "119ed9fb80",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6193,7 +6354,8 @@
   "close": "2026-12-01 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%8B%A8%EC%B2%B4%EB%B3%B4%ED%97%98%20%ED%86%B5%ED%95%A9%EC%9A%A9%EC%97%AD%28%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EB%93%B1%29&targetList=bid",
+  "seq": "3601853",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601853&type=title&pageNo=1",
   "hash": "c8194048fc",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6209,7 +6371,8 @@
   "close": "2026-12-01 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%B6%A9%EB%B6%81%EC%A7%80%EC%82%AC%20%EC%97%B0%EC%88%982%20%EC%99%B8%2019%EA%B0%9C%20%EC%86%8C%EB%8F%85%20%EC%9A%A9%EC%97%AD%20%EC%97%85%EC%B2%B4%20%EC%84%A0%EC%A0%95%20%EC%9E%AC%EC%9E%85%EC%B0%B0%20%EA%B3%B5%EA%B3%A0&targetList=bid",
+  "seq": "3601964",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601964&type=title&pageNo=1",
   "hash": "ba3dc5df2b",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6225,7 +6388,8 @@
   "close": "2026-12-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%99%B8%EA%B5%AD%EC%9D%B8%EB%85%B8%EB%8F%99%EC%9E%90%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EA%B5%90%EC%9C%A1%20%ED%94%8C%EB%9E%AB%ED%8F%BC%28EPS-EDU%29%20%EC%9C%84%ED%83%81%EC%9A%B4%EC%98%81%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3603387",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3603387&type=title&pageNo=1",
   "hash": "ccf57e0a60",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6241,7 +6405,8 @@
   "close": "2026-12-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EA%B8%B0%ED%9A%8D%EA%B0%9C%EB%B0%9C%20%EC%A0%84%EB%AC%B8%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%20%EC%A7%80%EC%9B%90%EC%84%BC%ED%84%B0%20%EC%94%AC%EC%9B%90%20%EC%9A%B4%EC%98%81%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3603418",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3603418&type=title&pageNo=1",
   "hash": "ea98b8a9f9",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6257,7 +6422,8 @@
   "close": "2026-12-11 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027~2028%EB%85%84%20%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90%EA%B3%B5%EB%8B%A8%20%EC%82%AC%EC%9D%B4%EB%B2%84%EC%97%B0%EC%88%98%EC%9B%90%20%EC%9C%84%ED%83%81%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3603428",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3603428&type=title&pageNo=1",
   "hash": "451b964e0c",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6273,7 +6439,8 @@
   "close": "2026-12-09 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%86%8C%ED%99%94%EA%B8%B0%20%EC%A7%88%ED%99%98%20%EC%A7%84%EB%8B%A8%20%EB%B0%8F%20%EA%B2%80%EC%82%AC%EC%88%A0%EA%B8%B0%20%EA%B5%90%EC%9C%A1%EC%9E%A5%EB%B9%84%20%EA%B5%AC%EB%A7%A4&targetList=bid",
+  "seq": "3604777",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3604777&type=title&pageNo=1",
   "hash": "317a815bd2",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6289,7 +6456,8 @@
   "close": "2026-12-31 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%95%84%EC%A0%9C%EB%A5%B4%EB%B0%94%EC%9D%B4%EC%9E%94%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EA%B5%90%EC%9C%A1%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20%EA%B5%AC%EC%B6%95%EC%9D%84%20%ED%86%B5%ED%95%9C%20%EB%B3%B4%EA%B1%B4%20%EC%9D%B8%EB%A0%A5%20%EA%B5%90%EC%9C%A1%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%EC%82%AC%EC%97%85%20%EC%A0%95%EB%B3%B4%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EB%A7%88%EC%8A%A4%ED%84%B0%ED%94%8C%EB%9E%9C%28ISMP%29%20%EC%88%98%EB%A6%BD%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3604851",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3604851&type=title&pageNo=1",
   "hash": "9cceccec01",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6306,7 +6474,8 @@
   "close": "2026-11-26 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EA%B0%84%ED%98%B8%C2%B7%EA%B0%84%EB%B3%91%ED%86%B5%ED%95%A9%EC%84%9C%EB%B9%84%EC%8A%A4%20%EC%82%AC%EC%9D%B4%EB%B2%84%EC%97%B0%EC%88%98%EC%9B%90%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3599268",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599268&type=title&pageNo=1",
   "hash": "416325e071",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6322,7 +6491,8 @@
   "close": "2026-12-01 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EB%85%B8%EC%9D%B8%20%EC%9D%BC%EC%9E%90%EB%A6%AC%20%EB%B0%8F%20%EC%82%AC%ED%9A%8C%ED%99%9C%EB%8F%99%20%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85%20%EC%B0%B8%EC%97%AC%EC%9E%90%20%EA%B5%90%EC%9C%A1%20%EC%A0%84%EB%AC%B8%EA%B0%95%EC%82%AC%20%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85&targetList=bid",
+  "seq": "3600112",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600112&type=title&pageNo=1",
   "hash": "c1cc31dac8",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6338,7 +6508,8 @@
   "close": "2026-12-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%9E%90%EC%82%B4%EC%98%88%EB%B0%A9%EA%B5%90%EC%9C%A1%20%EB%AF%BC%EC%9B%90%20%EC%BD%9C%EC%84%BC%ED%84%B0%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3600474",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600474&type=title&pageNo=1",
   "hash": "23da897673",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6354,7 +6525,8 @@
   "close": "2026-12-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5BE102600500%5D%2727%EB%85%84%EB%8F%84%20%EA%B5%90%EC%9C%A1%EB%A7%88%EC%9D%BC%EB%A6%AC%EC%A7%80%20%EC%9A%B4%EC%98%81%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3600576",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600576&type=title&pageNo=1",
   "hash": "c8c46da459",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6370,7 +6542,8 @@
   "close": "2027-01-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%82%AC%EC%9D%B4%EB%B2%84%EA%B5%90%EC%9C%A1%20%EC%9A%B4%EC%98%81%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3600578",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600578&type=title&pageNo=1",
   "hash": "91ea7efdbf",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6386,7 +6559,8 @@
   "close": "2026-12-09 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%8C%80%EC%8B%A0%EB%A9%B4%20%EA%B8%B0%EC%B4%88%EC%83%9D%ED%99%9C%EA%B1%B0%EC%A0%90%20%EC%A1%B0%EC%84%B1%EC%82%AC%EC%97%85%282%EB%8B%A8%EA%B3%84%29%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3600867",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600867&type=title&pageNo=1",
   "hash": "0dc1572508",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6402,7 +6576,8 @@
   "close": "2026-12-09 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5B%ED%95%9C%EA%B5%AD%ED%8F%B4%EB%A6%AC%ED%85%8D%EB%8C%80%ED%95%99%20%EA%B4%91%EB%AA%85%5D%20%ED%95%99%EA%B3%BC%EA%B0%9C%ED%8E%B8%28AI%EC%9C%B5%ED%95%A9%EC%8B%9C%EC%8A%A4%ED%85%9C%EA%B3%BC%29%20%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EC%9E%A5%EB%B9%84%28%EC%9B%8C%ED%81%AC%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%85%98%29%20%EA%B5%AC%EB%A7%A4&targetList=bid",
+  "seq": "3601859",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601859&type=title&pageNo=1",
   "hash": "4e916a9ab1",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6418,7 +6593,8 @@
   "close": "2026-12-07 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%9D%B8%EC%B2%9C%EC%A7%80%EC%82%AC%20%EC%9D%B8%EC%B2%9C%EC%97%B0%EC%88%981%20%EC%9E%AC%ED%99%9C%EC%9A%A9%ED%92%88%28%ED%8F%90%EC%9D%98%EB%A5%98%EC%A0%9C%EC%99%B8%29%EC%88%98%EA%B1%B0%EC%97%85%EC%B2%B4%20%EC%84%A0%EC%A0%95%20%EC%9E%85%EC%B0%B0%EA%B3%B5%EA%B3%A0&targetList=bid",
+  "seq": "3602339",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602339&type=title&pageNo=1",
   "hash": "36f0f37505",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6434,7 +6610,8 @@
   "close": "2026-12-07 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%9D%B8%EC%B2%9C%EC%A7%80%EC%82%AC%20%EC%9D%B8%EC%B2%9C%EC%97%B0%EC%88%981%20%ED%8F%90%EC%9D%98%EB%A5%98%28%ED%97%8C%EC%98%B7%EB%93%B1%29%EC%88%98%EA%B1%B0%EC%97%85%EC%B2%B4%20%EC%84%A0%EC%A0%95%20%EC%9E%85%EC%B0%B0%EA%B3%B5%EA%B3%A0&targetList=bid",
+  "seq": "3602342",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602342&type=title&pageNo=1",
   "hash": "e19e28547d",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6450,7 +6627,8 @@
   "close": "2026-12-03 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%B3%B8%EC%82%AC%20%EC%82%AC%EC%98%A5%20%ED%9A%8C%EC%9D%98%EC%8B%A4%20%EB%B0%8F%20%EA%B5%90%EC%9C%A1%EC%9E%A5%20%EA%B0%9C%EB%B3%84%20%EB%83%89%EB%82%9C%EB%B0%A9%20%EC%84%A4%EB%B9%84%20%EA%B3%B5%EC%82%AC%28%EB%B3%80%EA%B2%BD%EA%B3%B5%EA%B3%A0%29&targetList=bid",
+  "seq": "3602619",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602619&type=title&pageNo=1",
   "hash": "f703b1abf4",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6466,7 +6644,8 @@
   "close": "2026-12-03 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%97%90%ED%8B%B0%EC%98%A4%ED%94%BC%EC%95%84%20%EB%82%99%EB%86%8D%EA%B0%80%EC%B9%98%EC%82%AC%EC%8A%AC%20%EB%B0%8F%20%EC%9D%B4%ED%95%B4%EA%B4%80%EA%B3%84%EC%9E%90%20%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%EB%A5%BC%20%ED%86%B5%ED%95%9C%20%EC%9C%A0%EC%A0%9C%ED%92%88%20%ED%92%88%EC%A7%88%EA%B0%9C%EC%84%A0%20%EC%82%AC%EC%97%85%20%EC%82%AC%EB%A3%8C%EB%B0%B0%ED%95%A9%EA%B8%B0%20%EC%A0%9C%EC%A1%B0%20%EB%B0%8F%20%EC%84%A4%EC%B9%98&targetList=bid",
+  "seq": "3602643",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602643&type=title&pageNo=1",
   "hash": "44dcc0a91d",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6482,7 +6661,8 @@
   "close": "2026-12-03 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%B2%AD%EC%86%8C%EB%85%84%EC%A7%80%EB%8F%84%EC%82%AC%20%EC%9E%90%EA%B2%A9%EC%97%B0%EC%88%98%20%EC%B0%A8%EB%9F%89%20%EC%9E%84%EC%B0%A8%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3602694",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602694&type=title&pageNo=1",
   "hash": "1b850a0456",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6498,7 +6678,8 @@
   "close": "2026-12-09 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%ED%95%99%EB%85%84%EB%8F%84%20%EC%A4%91%EB%93%B1%20SW%20AI%EA%B5%90%EC%9C%A1%20%EC%9D%B8%EC%A0%95%EA%B5%90%EA%B3%BC%EC%84%9C%20%EC%9D%B8%EC%87%84%20%EC%A0%9C%EC%9E%91%20%EB%82%A9%ED%92%88%20%EA%B4%80%EB%A6%AC&targetList=bid",
+  "seq": "3603767",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3603767&type=title&pageNo=1",
   "hash": "974abca9bb",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6514,7 +6695,8 @@
   "close": "2026-12-15 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5BE102600522%5D%2727%EB%85%84%EB%8F%84%20%EA%B5%90%EC%9C%A1%EB%A7%88%EC%9D%BC%EB%A6%AC%EC%A7%80%20%EC%9A%B4%EC%98%81%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3604993",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3604993&type=title&pageNo=1",
   "hash": "49e6a326e6",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6530,7 +6712,8 @@
   "close": "2026-12-22 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84~2028%EB%85%84%20HRDK%EB%AF%B8%EB%9E%98%EA%B5%90%EC%9C%A1%EC%9B%90%20%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%28%EA%B2%BD%EB%B9%84/%EC%B2%AD%EC%86%8C%29%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3606734",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3606734&type=title&pageNo=1",
   "hash": "9f0a527869",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6546,7 +6729,8 @@
   "close": "2026-12-22 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84~2028%EB%85%84%20HRDK%EB%AF%B8%EB%9E%98%EA%B5%90%EC%9C%A1%EC%9B%90%20%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%28%EC%B4%9D%EA%B4%84/%EC%A0%84%EA%B8%B0/%EA%B8%B0%EA%B3%84/%EC%A1%B0%EA%B2%BD%29%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3606735",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3606735&type=title&pageNo=1",
   "hash": "b30dca52d4",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6562,7 +6746,8 @@
   "close": "2026-12-21 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%97%B0%EB%AA%85%EC%9D%98%EB%A3%8C%EA%B2%B0%EC%A0%95%EC%A0%9C%EB%8F%84%20%EC%98%A8%ED%83%9D%ED%8A%B8%20%EA%B5%90%EC%9C%A1%20%EC%A0%9C%EC%9E%91%20%EB%B0%8F%20%EC%86%A1%EC%B6%9C%20%EC%82%AC%EC%97%85&targetList=bid",
+  "seq": "3606841",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3606841&type=title&pageNo=1",
   "hash": "520ecf44ad",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6578,7 +6763,8 @@
   "close": "",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%9D%B8%EA%B3%B5%ED%98%B8%ED%9D%A1%EA%B8%B0%20%EA%B5%90%EC%9C%A1%EC%9A%A9%20%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0%20%EA%B5%AC%EB%A7%A4&targetList=bid",
+  "seq": "3601731",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601731&type=title&pageNo=1",
   "hash": "8fb0a45ee0",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6594,7 +6780,8 @@
   "close": "2026-12-01 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%8B%A8%EC%B2%B4%EB%B3%B4%ED%97%98%20%ED%86%B5%ED%95%A9%20%EC%9A%A9%EC%97%AD%28%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EB%93%B1%29&targetList=bid",
+  "seq": "3601848",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601848&type=title&pageNo=1",
   "hash": "105136072a",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6610,7 +6797,8 @@
   "close": "2026-12-01 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%8B%A8%EC%B2%B4%EB%B3%B4%ED%97%98%20%ED%86%B5%ED%95%A9%20%EC%9A%A9%EC%97%AD%28%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EB%93%B1%29&targetList=bid",
+  "seq": "3601849",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601849&type=title&pageNo=1",
   "hash": "4f4bdead85",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6626,7 +6814,8 @@
   "close": "2026-12-30 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%EB%8F%84%20%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0%EC%8B%9C%ED%97%98%EC%9B%90%20%EC%82%AC%EC%9D%B4%EB%B2%84%EA%B5%90%EC%9C%A1%20%EC%9C%84%ED%83%81%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3604681",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3604681&type=title&pageNo=1",
   "hash": "3951ba5884",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6642,7 +6831,8 @@
   "close": "2026-12-08 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EA%B3%A0%EB%93%B1%EA%B5%90%EC%9C%A1%ED%86%B5%EA%B3%84%EC%A1%B0%EC%82%AC%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%9A%B4%EC%98%81%20%EB%B0%8F%20%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC%20%EC%82%AC%EC%97%85&targetList=bid",
+  "seq": "3597833",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3597833&type=title&pageNo=1",
   "hash": "138d9d98fe",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6655,11 +6845,12 @@
   "org": "한국철도공사",
   "demand_org": "한국철도공사",
   "posted": "2026-11-17 00:00:00",
-  "close": "",
+  "close": "2026-12-29 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%202028%EB%85%84%20%ED%95%9C%EA%B5%AD%EC%B2%A0%EB%8F%84%EA%B3%B5%EC%82%AC%20%EC%8B%A0%EC%9E%85%EC%82%AC%EC%9B%90%20%EC%B1%84%EC%9A%A9%20%EB%93%B1%20%EB%8C%80%ED%96%89&targetList=bid",
-  "hash": "fb1b0b1dd9",
+  "seq": "3598327",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598327&type=title&pageNo=1",
+  "hash": "a46d636a8e",
   "first_seen": "2026-12-16",
   "keywords": [
    "신입사원"
@@ -6674,7 +6865,8 @@
   "close": "2026-11-24 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=AI%EA%B8%B0%EB%B0%98%20%EA%B0%80%EC%83%81%ED%99%98%EC%9E%90%20%EA%B5%90%EC%9C%A1%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EC%99%B8%207%EC%A2%85%20%EA%B5%AC%EC%9E%85%28%EA%B8%B4%EA%B8%89%29&targetList=bid",
+  "seq": "3599080",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599080&type=title&pageNo=1",
   "hash": "bb61887da7",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6690,7 +6882,8 @@
   "close": "2026-12-01 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20ISMS-P%20%EC%9D%B8%EC%A6%9D%EC%A0%9C%EB%8F%84%20%EC%97%85%EB%AC%B4%20%EC%A7%80%EC%9B%90%20%EB%B0%8F%20%EA%B5%90%EC%9C%A1%20%EC%9A%B4%EC%98%81&targetList=bid",
+  "seq": "3599271",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599271&type=title&pageNo=1",
   "hash": "a3ba7695b2",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6706,7 +6899,8 @@
   "close": "2026-12-03 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027-28%EB%85%84%EB%8F%84%20%EA%B5%AD%EB%A6%BD%EB%B6%80%EC%82%B0%EA%B3%BC%ED%95%99%EA%B4%80%20%EC%A0%84%EC%8B%9C%C2%B7%EA%B3%BC%ED%95%99%EB%AC%B8%ED%99%94%C2%B7%EA%B5%90%EC%9C%A1%20%ED%95%B4%EC%84%A4%20%EB%B0%8F%20%EC%97%85%EB%AC%B4%EC%A7%80%EC%9B%90%20%EC%82%AC%EC%97%85&targetList=bid",
+  "seq": "3599510",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599510&type=title&pageNo=1",
   "hash": "c6d54dbe3f",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6722,7 +6916,8 @@
   "close": "2026-11-30 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%B0%BD%EC%86%8C1%EB%A6%AC%20%EB%B0%8F%20%EC%9A%A9%EB%8F%992%EB%A6%AC%20%EC%B7%A8%EC%95%BD%EC%A7%80%EC%97%AD%EC%83%9D%ED%99%9C%EC%97%AC%EA%B1%B4%EA%B0%9C%EC%A1%B0%EC%82%AC%EC%97%85%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3599606",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599606&type=title&pageNo=1",
   "hash": "aa134667b5",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6738,7 +6933,8 @@
   "close": "",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%28%EC%88%98%EC%A0%95%29%20%28%EC%B7%A8%EC%86%8C%EA%B3%B5%EA%B3%A0%292027%EB%85%84%EB%8F%84%20%EA%B3%B5%EB%AC%B4%EC%9B%90%20%EB%8B%A8%EC%B2%B4%EB%B3%B4%ED%97%98%20%ED%86%B5%ED%95%A9%EC%9A%A9%EC%97%AD%28%EC%A0%84%EB%82%A8%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EB%93%B1%29&targetList=bid",
+  "seq": "3599645",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599645&type=title&pageNo=1",
   "hash": "447b4feec4",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6754,7 +6950,8 @@
   "close": "2026-11-19 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5B%EB%82%98%EB%9D%BC%EC%9E%A5%ED%84%B0%20%EB%8B%A4%EC%88%98%EA%B3%B5%EA%B8%89%EC%9E%90%EA%B3%84%EC%95%BD%5D%202026%EB%85%84%20%ED%95%98%EB%B0%98%EA%B8%B0%20%EC%8B%A0%EC%9E%85%EC%82%AC%EC%9B%90%20%EC%9D%B8%ED%84%B0%EB%84%B7%EC%9A%A9%20PC%20%EB%8F%84%EC%9E%85&targetList=bid",
+  "seq": "3599655",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599655&type=title&pageNo=1",
   "hash": "7bea059cca",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6770,7 +6967,8 @@
   "close": "2026-11-30 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2026%EB%85%84%20%EB%B2%95%EC%A0%95%EA%B5%90%EC%9C%A1%20%EA%B4%80%EB%A6%AC%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8%20%EA%B8%B0%EB%8A%A5%EA%B0%9C%EC%84%A0%20%EB%B0%8F%20%EC%9C%A0%EC%A7%80%EB%B3%B4%EC%88%98%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3599908",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599908&type=title&pageNo=1",
   "hash": "6b4d926e74",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6786,7 +6984,8 @@
   "close": "2026-11-20 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EC%86%A1%EA%B3%A1%20%EB%A7%88%EC%9D%84%EB%A7%8C%EB%93%A4%EA%B8%B0%EC%82%AC%EC%97%85%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3599958",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3599958&type=title&pageNo=1",
   "hash": "165595a80f",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6802,7 +7001,8 @@
   "close": "2026-12-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%5BE102600498%5D%2727%EB%85%84%EB%8F%84%20%EC%82%AC%EC%9D%B4%EB%B2%84%EA%B5%90%EC%9C%A1%20%EC%9C%84%ED%83%81%EC%9A%B4%EC%98%81%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3600552",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600552&type=title&pageNo=1",
   "hash": "6fa3131b61",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6818,7 +7018,8 @@
   "close": "2026-08-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%28%EC%88%98%EC%A0%95%29%20%EA%B0%9C%ED%8E%B8%ED%95%99%EA%B3%BC%20%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EC%9E%A5%EB%B9%84%28%EC%9B%8C%ED%81%AC%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%85%98%2060%EB%8C%80%29%20%EA%B5%AC%EB%A7%A4&targetList=bid",
+  "seq": "",
+  "url": "https://www.alio.go.kr/occasional/bidList.do",
   "hash": "4d22cb7944",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6834,7 +7035,8 @@
   "close": "2026-12-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=2027%EB%85%84%20%EC%A7%81%EB%AC%B4%EA%B5%90%EC%9C%A1%20%EC%BD%98%ED%85%90%EC%B8%A0%20%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%EB%B2%95%EC%A0%95%EA%B5%90%EC%9C%A1%20%EB%93%B1%20%EC%9C%84%ED%83%81%EC%9A%B4%EC%98%81%20%EC%9A%A9%EC%97%AD&targetList=bid",
+  "seq": "3600734",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600734&type=title&pageNo=1",
   "hash": "8b0b2c6111",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6851,7 +7053,8 @@
   "close": "2026-12-07 23:59:59",
   "budget": "",
   "source": "알리오",
-  "url": "https://alio.go.kr/mobile/search/searchTotal.do?word=%EB%8F%84%EC%82%B0%EB%A9%B4%20%EA%B8%B0%EC%B4%88%EC%83%9D%ED%99%9C%EA%B1%B0%EC%A0%90%EC%A1%B0%EC%84%B1%EC%82%AC%EC%97%85%282%EB%8B%A8%EA%B3%84%29%20%EC%A7%80%EC%97%AD%EC%97%AD%EB%9F%89%EA%B0%95%ED%99%94&targetList=bid",
+  "seq": "3600988",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600988&type=title&pageNo=1",
   "hash": "af78a2199b",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -6871,6 +7074,2453 @@
   "first_seen": "2026-12-16",
   "keywords": [
    "교육"
+  ]
+ },
+ "ALIO-0881bb3e217e": {
+  "id": "ALIO-0881bb3e217e",
+  "title": "[재공고][협상][긴급][실적제한]2026년 한국철도공사 신입사원 입문교육 용역",
+  "org": "한국철도공사",
+  "demand_org": "한국철도공사",
+  "posted": "2026-11-12 00:00:00",
+  "close": "2026-11-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596996",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596996&type=title&pageNo=1",
+  "hash": "ae6cfc2daa",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원",
+   "교육"
+  ]
+ },
+ "ALIO-11198b32bcd5": {
+  "id": "ALIO-11198b32bcd5",
+  "title": "[협상][긴급][실적제한]2026년 한국철도공사 신입사원 입문교육 용역",
+  "org": "한국철도공사",
+  "demand_org": "한국철도공사",
+  "posted": "2026-10-30 00:00:00",
+  "close": "2026-11-11 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3591982",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3591982&type=title&pageNo=1",
+  "hash": "48abd4c5f7",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원",
+   "교육"
+  ]
+ },
+ "ALIO-c1812cedff03": {
+  "id": "ALIO-c1812cedff03",
+  "title": "[E092600138]2026년 한국전력기술 신입사원 사택 종합관리용역",
+  "org": "한국전력기술주식회사",
+  "demand_org": "한국전력기술주식회사",
+  "posted": "2026-10-27 00:00:00",
+  "close": "2026-11-13 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3590429",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3590429&type=title&pageNo=1",
+  "hash": "8c5bf0f1ea",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원"
+  ]
+ },
+ "ALIO-52fe24aa82c1": {
+  "id": "ALIO-52fe24aa82c1",
+  "title": "[E092600118]2026년 한국전력기술 신입사원 사택 종합관리용역",
+  "org": "한국전력기술주식회사",
+  "demand_org": "한국전력기술주식회사",
+  "posted": "2026-09-14 00:00:00",
+  "close": "2026-10-28 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3576971",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3576971&type=title&pageNo=1",
+  "hash": "cf0c2da7ff",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원"
+  ]
+ },
+ "ALIO-9435787f92f6": {
+  "id": "ALIO-9435787f92f6",
+  "title": "[G102600363]2026년도 상반기 신입사원 채용대상자 입사축하난 구매",
+  "org": "한전KPS(주)",
+  "demand_org": "한전KPS(주)",
+  "posted": "2026-07-06 00:00:00",
+  "close": "2026-07-14 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3552927",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3552927&type=title&pageNo=1",
+  "hash": "d5b43d183b",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원"
+  ]
+ },
+ "ALIO-1a312b52572c": {
+  "id": "ALIO-1a312b52572c",
+  "title": "[E082600267]E:ONBOARD 2026년 하반기 신입사원 교육 용역(협상에 의한 계약)",
+  "org": "한국동서발전(주)",
+  "demand_org": "한국동서발전(주)",
+  "posted": "2026-06-26 00:00:00",
+  "close": "2026-07-07 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3549685",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3549685&type=title&pageNo=1",
+  "hash": "b06f288c51",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원",
+   "교육"
+  ]
+ },
+ "ALIO-dfc92508a02c": {
+  "id": "ALIO-dfc92508a02c",
+  "title": "[나라장터 다수공급자계약] 2026년 상반기 신입사원 인터넷용 PC 도입",
+  "org": "한국전력기술주식회사",
+  "demand_org": "한국전력기술주식회사",
+  "posted": "2026-06-09 00:00:00",
+  "close": "2026-06-09 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3542750",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3542750&type=title&pageNo=1",
+  "hash": "2dfaf581c4",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원"
+  ]
+ },
+ "ALIO-e39e8d70f9a3": {
+  "id": "ALIO-e39e8d70f9a3",
+  "title": "[긴급] 2026년 신입사원 기초연수 티셔츠 구매",
+  "org": "한국가스공사",
+  "demand_org": "한국가스공사",
+  "posted": "2026-05-15 00:00:00",
+  "close": "2026-05-26 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3529379",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3529379&type=title&pageNo=1",
+  "hash": "cbc70f16a2",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원",
+   "연수"
+  ]
+ },
+ "ALIO-1beb0ae90dbc": {
+  "id": "ALIO-1beb0ae90dbc",
+  "title": "2026년 신입사원 기초연수 위탁 용역",
+  "org": "한국가스공사",
+  "demand_org": "한국가스공사",
+  "posted": "2026-04-14 00:00:00",
+  "close": "2026-04-30 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3515671",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3515671&type=title&pageNo=1",
+  "hash": "b0a4560c0c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원",
+   "연수"
+  ]
+ },
+ "ALIO-6df7e707d43e": {
+  "id": "ALIO-6df7e707d43e",
+  "title": "2026년 한국농어촌공사 신입사원 채용 등 대행 용역",
+  "org": "한국농어촌공사",
+  "demand_org": "한국농어촌공사",
+  "posted": "2026-03-13 00:00:00",
+  "close": "2026-04-03 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3500369",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3500369&type=title&pageNo=1",
+  "hash": "7d93891bf8",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원"
+  ]
+ },
+ "ALIO-0707c10b88fc": {
+  "id": "ALIO-0707c10b88fc",
+  "title": "(수정) [E092600031]2026년 한전기술 신입사원 교육 위탁운영용역",
+  "org": "한국전력기술주식회사",
+  "demand_org": "한국전력기술주식회사",
+  "posted": "2026-03-03 00:00:00",
+  "close": "",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3494540",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3494540&type=title&pageNo=1",
+  "hash": "111b43eed8",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원",
+   "교육"
+  ]
+ },
+ "ALIO-89ee29076a3d": {
+  "id": "ALIO-89ee29076a3d",
+  "title": "[E092600030]2026년 한전기술 신입사원 교육 위탁운영용역",
+  "org": "한국전력기술주식회사",
+  "demand_org": "한국전력기술주식회사",
+  "posted": "2026-02-27 00:00:00",
+  "close": "2026-03-18 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3493997",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3493997&type=title&pageNo=1",
+  "hash": "5955515c24",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원",
+   "교육"
+  ]
+ },
+ "ALIO-57074b0cb058": {
+  "id": "ALIO-57074b0cb058",
+  "title": "[H26S005000-1](기술제안서 평가결과 공고) 2026년 신입사원 선발 대행 용역",
+  "org": "한국수력원자력(주)",
+  "demand_org": "한국수력원자력(주)",
+  "posted": "2026-02-10 00:00:00",
+  "close": "2026-02-19 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3489000",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3489000&type=title&pageNo=1",
+  "hash": "9ec340e092",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원"
+  ]
+ },
+ "ALIO-d0ff8976d77c": {
+  "id": "ALIO-d0ff8976d77c",
+  "title": "[E082600037]2026년도 상반기 신입사원 입문공통교육 용역(협상에 의한 계약)",
+  "org": "한국동서발전(주)",
+  "demand_org": "한국동서발전(주)",
+  "posted": "2026-01-30 00:00:00",
+  "close": "2026-02-11 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3485633",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3485633&type=title&pageNo=1",
+  "hash": "d6a2a0b34a",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원",
+   "교육"
+  ]
+ },
+ "ALIO-ff2e108179bc": {
+  "id": "ALIO-ff2e108179bc",
+  "title": "[긴급][협상형]2025년 하반기 신입사원 교육 용역",
+  "org": "한국철도공사",
+  "demand_org": "한국철도공사",
+  "posted": "2026-01-28 00:00:00",
+  "close": "2026-02-11 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3484621",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3484621&type=title&pageNo=1",
+  "hash": "200e6e59b6",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원",
+   "교육"
+  ]
+ },
+ "ALIO-c7987bbb3801": {
+  "id": "ALIO-c7987bbb3801",
+  "title": "[취소공고][긴급][협상형]2025년 하반기 신입사원 교육 용역",
+  "org": "한국철도공사",
+  "demand_org": "한국철도공사",
+  "posted": "2026-01-27 00:00:00",
+  "close": "2026-02-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3484394",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3484394&type=title&pageNo=1",
+  "hash": "2a168670aa",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원",
+   "교육"
+  ]
+ },
+ "ALIO-4d4bd0cf3aaf": {
+  "id": "ALIO-4d4bd0cf3aaf",
+  "title": "[긴급][협상형]2025년 하반기 신입사원 교육 용역",
+  "org": "한국철도공사",
+  "demand_org": "한국철도공사",
+  "posted": "2026-01-27 00:00:00",
+  "close": "2026-02-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3484389",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3484389&type=title&pageNo=1",
+  "hash": "5a68d72fce",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원",
+   "교육"
+  ]
+ },
+ "ALIO-12f1d6637225": {
+  "id": "ALIO-12f1d6637225",
+  "title": "감염관리 교육체계 고도화 및 전문 리더십 과정 개발 연구용역",
+  "org": "국립중앙의료원",
+  "demand_org": "국립중앙의료원",
+  "posted": "2026-09-15 00:00:00",
+  "close": "2026-09-07 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3577323",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3577323&type=title&pageNo=1",
+  "hash": "5b9313aa24",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "리더십",
+   "교육"
+  ]
+ },
+ "ALIO-733177f5be2f": {
+  "id": "ALIO-733177f5be2f",
+  "title": "감염관리 교육체계 고도화 및 전문 리더십 과정 개발 연구용역 재공고",
+  "org": "국립중앙의료원",
+  "demand_org": "국립중앙의료원",
+  "posted": "2026-09-08 00:00:00",
+  "close": "2026-09-21 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3574905",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3574905&type=title&pageNo=1",
+  "hash": "cbcfce8854",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "리더십",
+   "교육"
+  ]
+ },
+ "ALIO-6ca2779b102d": {
+  "id": "ALIO-6ca2779b102d",
+  "title": "서울대학교병원 [일반교육훈련비]2026년도 일반직 관리자 리더십 교육",
+  "org": "서울대학교병원",
+  "demand_org": "서울대학교병원",
+  "posted": "2026-08-11 00:00:00",
+  "close": "2026-08-24 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3565439",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3565439&type=title&pageNo=1",
+  "hash": "29c9a0f308",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "리더십",
+   "교육"
+  ]
+ },
+ "ALIO-e3dea6676867": {
+  "id": "ALIO-e3dea6676867",
+  "title": "제12회 글로벌 ICT 리더십 포럼 운영지원",
+  "org": "한국지능정보사회진흥원",
+  "demand_org": "한국지능정보사회진흥원",
+  "posted": "2026-07-22 00:00:00",
+  "close": "2026-08-04 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3558837",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3558837&type=title&pageNo=1",
+  "hash": "b266eb28f2",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "리더십"
+  ]
+ },
+ "ALIO-1447bd6af760": {
+  "id": "ALIO-1447bd6af760",
+  "title": "2026년 2급 승진자 및 리더십 심화 교육 위탁용역",
+  "org": "한국가스공사",
+  "demand_org": "한국가스공사",
+  "posted": "2026-06-22 00:00:00",
+  "close": "2026-07-07 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3547619",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3547619&type=title&pageNo=1",
+  "hash": "35d3263826",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "리더십",
+   "교육"
+  ]
+ },
+ "ALIO-ad5e8faa6028": {
+  "id": "ALIO-ad5e8faa6028",
+  "title": "[H26S051000-1][기술제안서 평가결과 공고] 한수원 4직급(직원) 리더십 위탁교육 용역",
+  "org": "한국수력원자력(주)",
+  "demand_org": "한국수력원자력(주)",
+  "posted": "2026-06-16 00:00:00",
+  "close": "2026-06-19 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3545368",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3545368&type=title&pageNo=1",
+  "hash": "e6aa8d5a17",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "리더십",
+   "교육"
+  ]
+ },
+ "ALIO-75130f076c08": {
+  "id": "ALIO-75130f076c08",
+  "title": "[E102600306]2026년 한전KPS 리더십 과정 시행 용역",
+  "org": "한전KPS(주)",
+  "demand_org": "한전KPS(주)",
+  "posted": "2026-05-28 00:00:00",
+  "close": "2026-06-09 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3538286",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3538286&type=title&pageNo=1",
+  "hash": "c8b8b93eeb",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "리더십"
+  ]
+ },
+ "ALIO-a2d7edd39b34": {
+  "id": "ALIO-a2d7edd39b34",
+  "title": "[E102600296]2026년 한전KPS 리더십 과정 시행 용역",
+  "org": "한전KPS(주)",
+  "demand_org": "한전KPS(주)",
+  "posted": "2026-05-18 00:00:00",
+  "close": "2026-05-29 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3529904",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3529904&type=title&pageNo=1",
+  "hash": "c2b92a64f1",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "리더십"
+  ]
+ },
+ "ALIO-bc821c08176d": {
+  "id": "ALIO-bc821c08176d",
+  "title": "2026년 사회리더 대학생 멘토링 리더십콘서트 대행",
+  "org": "한국장학재단",
+  "demand_org": "한국장학재단",
+  "posted": "2026-05-18 00:00:00",
+  "close": "2026-06-29 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3529736",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3529736&type=title&pageNo=1",
+  "hash": "0b815827d1",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "리더십"
+  ]
+ },
+ "ALIO-f63b03c8fa3c": {
+  "id": "ALIO-f63b03c8fa3c",
+  "title": "[H26S051000]한수원 4직급(직원) 리더십 위탁교육 용역 계약의뢰",
+  "org": "한국수력원자력(주)",
+  "demand_org": "한국수력원자력(주)",
+  "posted": "2026-05-15 00:00:00",
+  "close": "2026-06-05 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3529300",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3529300&type=title&pageNo=1",
+  "hash": "3801708856",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "리더십",
+   "교육"
+  ]
+ },
+ "ALIO-fe16b9ddf7aa": {
+  "id": "ALIO-fe16b9ddf7aa",
+  "title": "조직활성화(어깨동무) 교육 프로그램 용역",
+  "org": "한전KDN",
+  "demand_org": "한전KDN",
+  "posted": "2026-09-09 00:00:00",
+  "close": "2026-09-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3575780",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3575780&type=title&pageNo=1",
+  "hash": "b8e60364b9",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "조직활성화",
+   "교육"
+  ]
+ },
+ "ALIO-9e7fbd42929f": {
+  "id": "ALIO-9e7fbd42929f",
+  "title": "서울대학교병원 [일반교육훈련비]2026년도 신입직원 입문교육·조직활성화교육 위탁운영 용역",
+  "org": "서울대학교병원",
+  "demand_org": "서울대학교병원",
+  "posted": "2026-03-27 00:00:00",
+  "close": "2026-04-07 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3507092",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3507092&type=title&pageNo=1",
+  "hash": "f2d8fe33a5",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "조직활성화",
+   "교육"
+  ]
+ },
+ "ALIO-0032a77a7153": {
+  "id": "ALIO-0032a77a7153",
+  "title": "성과창출형 조직활성화 방안",
+  "org": "한국산업기술진흥원",
+  "demand_org": "한국산업기술진흥원",
+  "posted": "2026-01-26 00:00:00",
+  "close": "",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3483995",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3483995&type=title&pageNo=1",
+  "hash": "e8a8787da5",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "조직활성화"
+  ]
+ },
+ "ALIO-51648c43260e": {
+  "id": "ALIO-51648c43260e",
+  "title": "조직활성화(어깨동무) 교육 프로그램 용역",
+  "org": "한전KDN",
+  "demand_org": "한전KDN",
+  "posted": "2025-09-17 00:00:00",
+  "close": "2025-09-30 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3445322",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3445322&type=title&pageNo=1",
+  "hash": "5e7ed67c1f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "조직활성화",
+   "교육"
+  ]
+ },
+ "ALIO-bb232627437e": {
+  "id": "ALIO-bb232627437e",
+  "title": "[E092400161]비전달성을 위한 조직활성화 교육 용역",
+  "org": "한국전력기술주식회사",
+  "demand_org": "한국전력기술주식회사",
+  "posted": "2024-09-09 00:00:00",
+  "close": "2024-10-30 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3318340",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3318340&type=title&pageNo=1",
+  "hash": "270d76d7f7",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "조직활성화",
+   "교육"
+  ]
+ },
+ "ALIO-acbbbc52ade0": {
+  "id": "ALIO-acbbbc52ade0",
+  "title": "2024년 KRISO 조직활성화 워크숍 운영대행 용역",
+  "org": "선박해양플랜트연구소",
+  "demand_org": "선박해양플랜트연구소",
+  "posted": "2024-05-31 00:00:00",
+  "close": "2024-06-11 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3285256",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3285256&type=title&pageNo=1",
+  "hash": "7e664180bd",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "조직활성화",
+   "워크숍"
+  ]
+ },
+ "ALIO-e7d033663a64": {
+  "id": "ALIO-e7d033663a64",
+  "title": "어깨동무(조직활성화) 교육 프로그램 용역",
+  "org": "한전KDN",
+  "demand_org": "한전KDN",
+  "posted": "2024-04-22 00:00:00",
+  "close": "2024-05-03 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3270000",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3270000&type=title&pageNo=1",
+  "hash": "bc7b77ccf2",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "조직활성화",
+   "교육"
+  ]
+ },
+ "ALIO-5c5516b0a726": {
+  "id": "ALIO-5c5516b0a726",
+  "title": "2023년도 신입직원 및 조직활성화 교육 프로그램 개발 및 운영 용역",
+  "org": "국민건강보험공단 일산병원",
+  "demand_org": "국민건강보험공단 일산병원",
+  "posted": "2023-03-07 00:00:00",
+  "close": "",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3115003",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3115003&type=title&pageNo=1",
+  "hash": "dddcb8463d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "조직활성화",
+   "교육"
+  ]
+ },
+ "ALIO-5384e475d869": {
+  "id": "ALIO-5384e475d869",
+  "title": "[E122100177]2021년도 조직활성화 및 리마인딩 교육",
+  "org": "한전원자력연료주식회사",
+  "demand_org": "한전원자력연료주식회사",
+  "posted": "2021-10-25 00:00:00",
+  "close": "2021-11-04 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "2942664",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=2942664&type=title&pageNo=1",
+  "hash": "8712407820",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "조직활성화",
+   "교육"
+  ]
+ },
+ "ALIO-9706cc8e8fe5": {
+  "id": "ALIO-9706cc8e8fe5",
+  "title": "50  중장년 생애설계 / 조직활성화_어깨동무_프로그램 용역",
+  "org": "한전KDN",
+  "demand_org": "한전KDN",
+  "posted": "2021-07-29 00:00:00",
+  "close": "2021-08-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "2915735",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=2915735&type=title&pageNo=1",
+  "hash": "56db91123d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "조직활성화"
+  ]
+ },
+ "ALIO-bf0dbad392cb": {
+  "id": "ALIO-bf0dbad392cb",
+  "title": "2026학년도 현장기술연수 반도체, 신재생에너지 실습재료",
+  "org": "한국기술교육대학교",
+  "demand_org": "한국기술교육대학교",
+  "posted": "2026-12-10 00:00:00",
+  "close": "2026-12-18 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3607665",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607665&type=title&pageNo=1",
+  "hash": "2c0482cd3d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수"
+  ]
+ },
+ "ALIO-ad0bf87d0c58": {
+  "id": "ALIO-ad0bf87d0c58",
+  "title": "2026년 임대주택 노후승강기 교체공사(충주연수2,제천하소4,청주성화1)",
+  "org": "한국토지주택공사",
+  "demand_org": "한국토지주택공사",
+  "posted": "2026-11-24 00:00:00",
+  "close": "2026-12-01 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3600890",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600890&type=title&pageNo=1",
+  "hash": "dd5f855193",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수"
+  ]
+ },
+ "ALIO-f0298c964bdb": {
+  "id": "ALIO-f0298c964bdb",
+  "title": "2027년 글로벌 보건의료연수 통합관리 시스템 운영 및 유지관리",
+  "org": "한국국제보건의료재단",
+  "demand_org": "한국국제보건의료재단",
+  "posted": "2026-11-13 00:00:00",
+  "close": "2026-12-01 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3597392",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3597392&type=title&pageNo=1",
+  "hash": "222e2dd253",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수"
+  ]
+ },
+ "ALIO-2182c5fe505e": {
+  "id": "ALIO-2182c5fe505e",
+  "title": "2027년도 건강검진 사이버연수원 위탁운영 용역",
+  "org": "국민건강보험공단",
+  "demand_org": "국민건강보험공단",
+  "posted": "2026-11-12 00:00:00",
+  "close": "2026-11-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3597113",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3597113&type=title&pageNo=1",
+  "hash": "1452799634",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수"
+  ]
+ },
+ "ALIO-5627f6852b72": {
+  "id": "ALIO-5627f6852b72",
+  "title": "문화예술교육 전문 연수원(단재관) 리모델링 공사 감독권한대행 등 건설사업관리 용역",
+  "org": "한국문화예술교육진흥원",
+  "demand_org": "한국문화예술교육진흥원",
+  "posted": "2026-11-11 00:00:00",
+  "close": "2026-11-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596441",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596441&type=title&pageNo=1",
+  "hash": "28f7724096",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수",
+   "교육"
+  ]
+ },
+ "ALIO-a88faa3164a6": {
+  "id": "ALIO-a88faa3164a6",
+  "title": "(수정) 2027년도 건강검진 사이버연수원 위탁운영 용역(취소공고)",
+  "org": "국민건강보험공단",
+  "demand_org": "국민건강보험공단",
+  "posted": "2026-11-10 00:00:00",
+  "close": "",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3597244",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3597244&type=title&pageNo=1",
+  "hash": "89a5deae69",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수"
+  ]
+ },
+ "ALIO-c9a08e0a6061": {
+  "id": "ALIO-c9a08e0a6061",
+  "title": "(긴급) 2026 인천광역시 제61회 전국기능경기대회 인천광역시 유공자 해외연수 용역",
+  "org": "한국산업인력공단",
+  "demand_org": "한국산업인력공단",
+  "posted": "2026-11-06 00:00:00",
+  "close": "2026-11-06 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3594919",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3594919&type=title&pageNo=1",
+  "hash": "45c8d51f95",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수"
+  ]
+ },
+ "ALIO-aace78f4f4dd": {
+  "id": "ALIO-aace78f4f4dd",
+  "title": "제61회 전국기능경기대회 전남광주통합특별시 유공자 해외연수 용역",
+  "org": "한국산업인력공단",
+  "demand_org": "한국산업인력공단",
+  "posted": "2026-11-06 00:00:00",
+  "close": "2026-11-17 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3594864",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3594864&type=title&pageNo=1",
+  "hash": "27468a3c3a",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수"
+  ]
+ },
+ "ALIO-1da4c6ba7285": {
+  "id": "ALIO-1da4c6ba7285",
+  "title": "문화예술교육 전문 연수원(단재관) 리모델링 공사(소방)",
+  "org": "한국문화예술교육진흥원",
+  "demand_org": "한국문화예술교육진흥원",
+  "posted": "2026-11-04 00:00:00",
+  "close": "2026-11-13 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3593912",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3593912&type=title&pageNo=1",
+  "hash": "1e28e5365f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수",
+   "교육"
+  ]
+ },
+ "ALIO-3a04c83390d4": {
+  "id": "ALIO-3a04c83390d4",
+  "title": "2026 우리술 품평회 수상업체 선진지연수 대행용역",
+  "org": "한국농수산식품유통공사",
+  "demand_org": "한국농수산식품유통공사",
+  "posted": "2026-11-03 00:00:00",
+  "close": "2026-11-16 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3593580",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3593580&type=title&pageNo=1",
+  "hash": "b77f1abec6",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수"
+  ]
+ },
+ "ALIO-9334e47045bb": {
+  "id": "ALIO-9334e47045bb",
+  "title": "2026년 과정평가형자격 우수 교육훈련과정 담당자 해외연수 용역",
+  "org": "한국산업인력공단",
+  "demand_org": "한국산업인력공단",
+  "posted": "2026-11-02 00:00:00",
+  "close": "2026-11-13 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3592110",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3592110&type=title&pageNo=1",
+  "hash": "c2ec34e422",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수",
+   "교육"
+  ]
+ },
+ "ALIO-d8daf6f6b099": {
+  "id": "ALIO-d8daf6f6b099",
+  "title": "원격교육연수 이수자 정보관리시스템 고도화",
+  "org": "한국교육학술정보원",
+  "demand_org": "한국교육학술정보원",
+  "posted": "2026-10-30 00:00:00",
+  "close": "2026-11-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3591962",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3591962&type=title&pageNo=1",
+  "hash": "764ef48223",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수",
+   "교육"
+  ]
+ },
+ "ALIO-5636c35c871f": {
+  "id": "ALIO-5636c35c871f",
+  "title": "2026 우수공공체육시설 선정기관 해외선진스포츠시설 견학 연수 대행용역",
+  "org": "서울올림픽기념국민체육진흥공단",
+  "demand_org": "서울올림픽기념국민체육진흥공단",
+  "posted": "2026-10-30 00:00:00",
+  "close": "2026-11-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3591886",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3591886&type=title&pageNo=1",
+  "hash": "3ef87c699e",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수"
+  ]
+ },
+ "ALIO-0c3a5394ebd5": {
+  "id": "ALIO-0c3a5394ebd5",
+  "title": "충북지사 충주연수2 외 8개 단지 청소 용역 입찰 공고",
+  "org": "주택관리공단(주)",
+  "demand_org": "주택관리공단(주)",
+  "posted": "2026-10-29 00:00:00",
+  "close": "2026-11-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3591280",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3591280&type=title&pageNo=1",
+  "hash": "1a107f85f5",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수"
+  ]
+ },
+ "ALIO-db58721e6e9b": {
+  "id": "ALIO-db58721e6e9b",
+  "title": "충북지사 충주연수2 외 7개 단지 경비 용역 입찰 공고",
+  "org": "주택관리공단(주)",
+  "demand_org": "주택관리공단(주)",
+  "posted": "2026-10-29 00:00:00",
+  "close": "2026-11-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3591275",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3591275&type=title&pageNo=1",
+  "hash": "856077dd25",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수"
+  ]
+ },
+ "ALIO-225e08adf68f": {
+  "id": "ALIO-225e08adf68f",
+  "title": "2026년 보건의료 선진제도 학습을 위한 해외 우수기관 단기연수 용역",
+  "org": "건강보험심사평가원",
+  "demand_org": "건강보험심사평가원",
+  "posted": "2026-10-29 00:00:00",
+  "close": "2026-11-09 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3591228",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3591228&type=title&pageNo=1",
+  "hash": "6266cd07f0",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수"
+  ]
+ },
+ "ALIO-a20f264c0d76": {
+  "id": "ALIO-a20f264c0d76",
+  "title": "[입찰][긴급]인성교육실천사례연구발표대회 우수입상자 해외연수",
+  "org": "한국청소년정책연구원",
+  "demand_org": "한국청소년정책연구원",
+  "posted": "2026-10-29 00:00:00",
+  "close": "2026-11-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3591004",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3591004&type=title&pageNo=1",
+  "hash": "610a009215",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수",
+   "교육"
+  ]
+ },
+ "ALIO-5155e74ea5e8": {
+  "id": "ALIO-5155e74ea5e8",
+  "title": "2026년 한-아세안 보건분야 빅데이터 정책역량강화 국제연수 운영 지원",
+  "org": "한국보건복지인재원",
+  "demand_org": "한국보건복지인재원",
+  "posted": "2026-10-28 00:00:00",
+  "close": "2026-11-09 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3590875",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3590875&type=title&pageNo=1",
+  "hash": "2ae4fa1c69",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수",
+   "역량강화"
+  ]
+ },
+ "ALIO-15318f78e011": {
+  "id": "ALIO-15318f78e011",
+  "title": "문화예술교육 전문 연수원(단재관) 리모델링 공사(소방)",
+  "org": "한국문화예술교육진흥원",
+  "demand_org": "한국문화예술교육진흥원",
+  "posted": "2026-10-27 00:00:00",
+  "close": "2026-11-04 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3590218",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3590218&type=title&pageNo=1",
+  "hash": "1a470dda35",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수",
+   "교육"
+  ]
+ },
+ "ALIO-3d2aad7d307a": {
+  "id": "ALIO-3d2aad7d307a",
+  "title": "(우수조달물품) 밀양 무형유산 전수교육관 조성사업 전기공사 발전기 제작 및 설치",
+  "org": "한국토지주택공사",
+  "demand_org": "한국토지주택공사",
+  "posted": "2026-12-16 00:00:00",
+  "close": "2026-12-24 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3609212",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3609212&type=title&pageNo=1",
+  "hash": "111ccd7a74",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-cd18e7f57d48": {
+  "id": "ALIO-cd18e7f57d48",
+  "title": "제3기 AX 교육",
+  "org": "분당서울대학교병원",
+  "demand_org": "분당서울대학교병원",
+  "posted": "2026-12-16 00:00:00",
+  "close": "",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3609141",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3609141&type=title&pageNo=1",
+  "hash": "46c36631d6",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-7a238acd9e95": {
+  "id": "ALIO-7a238acd9e95",
+  "title": "[E042600486]미래전환 아카데미 2기 전문가과정 교육위탁 용역",
+  "org": "한국남부발전(주)",
+  "demand_org": "한국남부발전(주)",
+  "posted": "2026-12-16 00:00:00",
+  "close": "2027-01-27 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3609131",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3609131&type=title&pageNo=1",
+  "hash": "1a2abe43dd",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-287393e3a5a2": {
+  "id": "ALIO-287393e3a5a2",
+  "title": "임상교육훈련센터 건립공사 관급자재(냉난방기) 제작,구매,설치",
+  "org": "충북대학교병원",
+  "demand_org": "충북대학교병원",
+  "posted": "2026-12-08 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3606484",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3606484&type=title&pageNo=1",
+  "hash": "a3260142a1",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-57f1dfa03dc1": {
+  "id": "ALIO-57f1dfa03dc1",
+  "title": "한국교육개발원 업무용 차량 매각(현대 중형차 아이오닉 하이브리드 1580cc, 11조0374)",
+  "org": "한국교육개발원",
+  "demand_org": "한국교육개발원",
+  "posted": "2026-12-07 00:00:00",
+  "close": "2026-12-14 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605835",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605835&type=title&pageNo=1",
+  "hash": "488bc19e8d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-863d997eaf49": {
+  "id": "ALIO-863d997eaf49",
+  "title": "한국교육개발원 업무용 차량 매각(현대 중형차 아이오닉 하이브리드 1580cc, 12머7643)",
+  "org": "한국교육개발원",
+  "demand_org": "한국교육개발원",
+  "posted": "2026-12-07 00:00:00",
+  "close": "2026-12-14 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605834",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605834&type=title&pageNo=1",
+  "hash": "3e259004b8",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-e6a65bd96a5c": {
+  "id": "ALIO-e6a65bd96a5c",
+  "title": "임상교육훈련센터 건립공사 관급자재(냉난방기) 제작,구매,설치",
+  "org": "충북대학교병원",
+  "demand_org": "충북대학교병원",
+  "posted": "2026-12-02 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3604395",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3604395&type=title&pageNo=1",
+  "hash": "a3260142a1",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-91a5e80d63e8": {
+  "id": "ALIO-91a5e80d63e8",
+  "title": "2027년도 세종교육장 외국인노동자 수송(경북 구미, 전북 전주) 용역업체 선정",
+  "org": "노사발전재단",
+  "demand_org": "노사발전재단",
+  "posted": "2026-11-23 00:00:00",
+  "close": "2026-12-04 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3600796",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600796&type=title&pageNo=1",
+  "hash": "b902a52d8b",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-bd3aa7870a19": {
+  "id": "ALIO-bd3aa7870a19",
+  "title": "2027년도 여주교육장 외국인노동자 수송(경북 구미, 전북 전주) 용역업체 선정",
+  "org": "노사발전재단",
+  "demand_org": "노사발전재단",
+  "posted": "2026-11-23 00:00:00",
+  "close": "2026-12-04 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3600790",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600790&type=title&pageNo=1",
+  "hash": "547b357617",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-15ed3fa50d03": {
+  "id": "ALIO-15ed3fa50d03",
+  "title": "7교육동 냉난방기 교체공사",
+  "org": "학교법인한국폴리텍",
+  "demand_org": "학교법인한국폴리텍",
+  "posted": "2026-06-15 00:00:00",
+  "close": "2026-06-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3600788",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600788&type=title&pageNo=1",
+  "hash": "7941bf6688",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-b8cb25b4d751": {
+  "id": "ALIO-b8cb25b4d751",
+  "title": "(수정) 개편학과 교육훈련장비(워크스테이션 60대) 구매",
+  "org": "학교법인한국폴리텍",
+  "demand_org": "학교법인한국폴리텍",
+  "posted": "2026-07-27 00:00:00",
+  "close": "2026-08-04 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3600720",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600720&type=title&pageNo=1",
+  "hash": "4d22cb7944",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-69de488c60b8": {
+  "id": "ALIO-69de488c60b8",
+  "title": "2027년 스마트팜 현장실습형 교육(입문.활용.취업연계) 운영",
+  "org": "한국농업기술진흥원",
+  "demand_org": "한국농업기술진흥원",
+  "posted": "2026-11-13 00:00:00",
+  "close": "2026-12-01 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3597625",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3597625&type=title&pageNo=1",
+  "hash": "4fab1adeb2",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-0136acd16e4a": {
+  "id": "ALIO-0136acd16e4a",
+  "title": "[H26S125000]2027년도 한수원 전화·화상 외국어 위탁교육 용역",
+  "org": "한국수력원자력(주)",
+  "demand_org": "한국수력원자력(주)",
+  "posted": "2026-11-13 00:00:00",
+  "close": "2026-11-24 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3597500",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3597500&type=title&pageNo=1",
+  "hash": "31f8874e3b",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-af68eb954df3": {
+  "id": "ALIO-af68eb954df3",
+  "title": "「라오스 화학물질 안전 역량 강화 사업」 교육센터 건설사업관리 PMC 용역",
+  "org": "한국환경공단",
+  "demand_org": "한국환경공단",
+  "posted": "2026-11-13 00:00:00",
+  "close": "2026-11-24 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3597454",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3597454&type=title&pageNo=1",
+  "hash": "185812207f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-8f00c115d735": {
+  "id": "ALIO-8f00c115d735",
+  "title": "[경쟁입찰] 온라인교육 및 통합학습플랫폼 위탁운영",
+  "org": "한전KDN",
+  "demand_org": "한전KDN",
+  "posted": "2026-11-12 00:00:00",
+  "close": "2026-12-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3597305",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3597305&type=title&pageNo=1",
+  "hash": "7473e848b2",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-90e8deb6f6f3": {
+  "id": "ALIO-90e8deb6f6f3",
+  "title": "국민건강보험공단 인재개발원 1·2교육동 세탁물 위탁처리 용역",
+  "org": "국민건강보험공단",
+  "demand_org": "국민건강보험공단",
+  "posted": "2026-11-12 00:00:00",
+  "close": "2026-11-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3597118",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3597118&type=title&pageNo=1",
+  "hash": "42b49f9891",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-853768617fc2": {
+  "id": "ALIO-853768617fc2",
+  "title": "2026년 송도바이오교육센터 교육훈련장비(진탕배양기) 구매",
+  "org": "학교법인한국폴리텍",
+  "demand_org": "학교법인한국폴리텍",
+  "posted": "2026-11-12 00:00:00",
+  "close": "2026-11-18 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3597045",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3597045&type=title&pageNo=1",
+  "hash": "d7f57648f5",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-8a56c18bbbb9": {
+  "id": "ALIO-8a56c18bbbb9",
+  "title": "국립광주과학관 실험탐구교육 등 교구재 구매 소액수의 견적제출",
+  "org": "국립광주과학관",
+  "demand_org": "국립광주과학관",
+  "posted": "2026-11-12 00:00:00",
+  "close": "2026-11-18 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596909",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596909&type=title&pageNo=1",
+  "hash": "aeb8eb111d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-f0c98af946f6": {
+  "id": "ALIO-f0c98af946f6",
+  "title": "2026년도 관리감독자 안전보건교육 용역",
+  "org": "충북대학교병원",
+  "demand_org": "충북대학교병원",
+  "posted": "2026-11-11 00:00:00",
+  "close": "2026-11-19 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596726",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596726&type=title&pageNo=1",
+  "hash": "11a0066ebc",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-f6d14a48cbb2": {
+  "id": "ALIO-f6d14a48cbb2",
+  "title": "2027년 교육부 행정전자서명인증센터 운영",
+  "org": "한국교육학술정보원",
+  "demand_org": "한국교육학술정보원",
+  "posted": "2026-11-11 00:00:00",
+  "close": "2026-12-01 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596721",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596721&type=title&pageNo=1",
+  "hash": "57f7af0de6",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-1d249c374e56": {
+  "id": "ALIO-1d249c374e56",
+  "title": "[H26S113000](재공고)2027~2028년도 북러닝(Book-Learning) 위탁교육 용역",
+  "org": "한국수력원자력(주)",
+  "demand_org": "한국수력원자력(주)",
+  "posted": "2026-11-11 00:00:00",
+  "close": "2026-11-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596613",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596613&type=title&pageNo=1",
+  "hash": "0d178c8a1c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-c7582cdde96e": {
+  "id": "ALIO-c7582cdde96e",
+  "title": "강원랜드 스마트(VR·AI) 안전보건교육 동영상 제작",
+  "org": "(주)강원랜드",
+  "demand_org": "(주)강원랜드",
+  "posted": "2026-11-11 00:00:00",
+  "close": "2026-12-02 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596498",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596498&type=title&pageNo=1",
+  "hash": "037bc7894b",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-566bbf41c1e6": {
+  "id": "ALIO-566bbf41c1e6",
+  "title": "서울대학교병원  [서울대발전후원회비용]서성환홀 교육환경설비 개선_LED시스템 외 5건",
+  "org": "서울대학교병원",
+  "demand_org": "서울대학교병원",
+  "posted": "2026-11-11 00:00:00",
+  "close": "",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596481",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596481&type=title&pageNo=1",
+  "hash": "3ea41efa65",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-81212ead927c": {
+  "id": "ALIO-81212ead927c",
+  "title": "광주전남제주환경본부 스마트 방제 아카이브 디지털 교육 및 홍보 플랫폼 제작",
+  "org": "한국환경공단",
+  "demand_org": "한국환경공단",
+  "posted": "2026-11-11 00:00:00",
+  "close": "2026-11-12 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596348",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596348&type=title&pageNo=1",
+  "hash": "a3853a2ddd",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-0c68eb408299": {
+  "id": "ALIO-0c68eb408299",
+  "title": "한국도로교통공단 서울특별시지부 불용물품(칸막이 등) 매각(교육)_재공고",
+  "org": "한국도로교통공단",
+  "demand_org": "한국도로교통공단",
+  "posted": "2026-11-16 00:00:00",
+  "close": "2026-11-24 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596256",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596256&type=title&pageNo=1",
+  "hash": "7a5104fed2",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-b980759022e3": {
+  "id": "ALIO-b980759022e3",
+  "title": "2027년 발달장애인지원사업 종사자 통합교육과정(이러닝센터) 운영",
+  "org": "한국장애인개발원",
+  "demand_org": "한국장애인개발원",
+  "posted": "2026-11-12 00:00:00",
+  "close": "2026-11-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596238",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596238&type=title&pageNo=1",
+  "hash": "94a83f7842",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-9663fa4d439a": {
+  "id": "ALIO-9663fa4d439a",
+  "title": "전자산업 안전보건센터 전산유체역학 프로그램 라이센스 구매(교육 및 기술지원 포함)",
+  "org": "한국산업안전보건공단",
+  "demand_org": "한국산업안전보건공단",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-11-18 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596214",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596214&type=title&pageNo=1",
+  "hash": "c3381dfdf0",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-bea90a582751": {
+  "id": "ALIO-bea90a582751",
+  "title": "2026년 교육행정데이터통합관리시스템 통합 감리",
+  "org": "한국교육학술정보원",
+  "demand_org": "한국교육학술정보원",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-11-11 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596063",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596063&type=title&pageNo=1",
+  "hash": "6294b436a4",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-cccc15870e15": {
+  "id": "ALIO-cccc15870e15",
+  "title": "국민건강보험공단 인재개발원 2027년도 교육교재 제작 연간 단가",
+  "org": "국민건강보험공단",
+  "demand_org": "국민건강보험공단",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-11-18 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3595817",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3595817&type=title&pageNo=1",
+  "hash": "85c3fc6de5",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-74ad3f45350b": {
+  "id": "ALIO-74ad3f45350b",
+  "title": "2027년 국립항공박물관 상설 체험교육 프로그램 운영 용역",
+  "org": "국립항공박물관",
+  "demand_org": "국립항공박물관",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-11-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3595715",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3595715&type=title&pageNo=1",
+  "hash": "6019b3fee4",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-ac67b656b7a2": {
+  "id": "ALIO-ac67b656b7a2",
+  "title": "한국교육개발원 정기예금 금융기관 선정 공고",
+  "org": "한국교육개발원",
+  "demand_org": "한국교육개발원",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-11-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3595704",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3595704&type=title&pageNo=1",
+  "hash": "8939a170b2",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-4fe915c9d9c4": {
+  "id": "ALIO-4fe915c9d9c4",
+  "title": "인재개발원 영주교육원 급탕보일러 교체공사",
+  "org": "한국철도공사",
+  "demand_org": "한국철도공사",
+  "posted": "2026-11-09 00:00:00",
+  "close": "2026-11-13 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3595629",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3595629&type=title&pageNo=1",
+  "hash": "b3a86f988d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-18bcdc63fa36": {
+  "id": "ALIO-18bcdc63fa36",
+  "title": "워터캠퍼스 교육용 유체시뮬레이션 프로그램 업그레이드",
+  "org": "한국환경공단",
+  "demand_org": "한국환경공단",
+  "posted": "2026-11-09 00:00:00",
+  "close": "2026-11-13 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3595602",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3595602&type=title&pageNo=1",
+  "hash": "f6f7498a07",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-0b52dc3e2277": {
+  "id": "ALIO-0b52dc3e2277",
+  "title": "디지털트윈 교육 플랫폼 소프트웨어 라이선스",
+  "org": "한국기술교육대학교",
+  "demand_org": "한국기술교육대학교",
+  "posted": "2026-11-09 00:00:00",
+  "close": "2026-11-17 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3595597",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3595597&type=title&pageNo=1",
+  "hash": "418497a285",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-3bd08bc5b803": {
+  "id": "ALIO-3bd08bc5b803",
+  "title": "2026년 제조업 기반 외국인 근로자 대상 특수목적 한국어 교육 지원 사업(1차)",
+  "org": "세종학당재단",
+  "demand_org": "세종학당재단",
+  "posted": "2026-11-09 00:00:00",
+  "close": "2026-11-24 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3595541",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3595541&type=title&pageNo=1",
+  "hash": "d2cefb49d6",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-165de054e934": {
+  "id": "ALIO-165de054e934",
+  "title": "2026년 독서교육·학교도서관 한마당 행사장 설치용역",
+  "org": "한국교육학술정보원",
+  "demand_org": "한국교육학술정보원",
+  "posted": "2026-11-09 00:00:00",
+  "close": "2026-11-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3595509",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3595509&type=title&pageNo=1",
+  "hash": "169d84a075",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-f140d96ac1a2": {
+  "id": "ALIO-f140d96ac1a2",
+  "title": "2027년 예술기술융합 창의인재교육 제6회 에이프캠프(APE CAMP) 운영 용역",
+  "org": "한국문화예술위원회",
+  "demand_org": "한국문화예술위원회",
+  "posted": "2026-11-09 00:00:00",
+  "close": "2026-12-01 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3595359",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3595359&type=title&pageNo=1",
+  "hash": "3946db0393",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-90ce0d8142d0": {
+  "id": "ALIO-90ce0d8142d0",
+  "title": "(긴급)임상교육시뮬레이션센터 기계식흉부압박장치 1SET구매",
+  "org": "충남대학교병원",
+  "demand_org": "충남대학교병원",
+  "posted": "2026-11-06 00:00:00",
+  "close": "",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3595057",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3595057&type=title&pageNo=1",
+  "hash": "819db5fa52",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-5f6ceb997ad7": {
+  "id": "ALIO-5f6ceb997ad7",
+  "title": "2027년 재정데이터 분석교육 사업",
+  "org": "한국재정정보원",
+  "demand_org": "한국재정정보원",
+  "posted": "2026-11-06 00:00:00",
+  "close": "2026-11-17 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3595043",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3595043&type=title&pageNo=1",
+  "hash": "4a8792256a",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-b6564c5a4466": {
+  "id": "ALIO-b6564c5a4466",
+  "title": "부산명지 외국교육기관 정보통신공사",
+  "org": "한국토지주택공사",
+  "demand_org": "한국토지주택공사",
+  "posted": "2026-11-06 00:00:00",
+  "close": "2026-11-12 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3595000",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3595000&type=title&pageNo=1",
+  "hash": "7d5f3e4f8c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-dc98cd931fc3": {
+  "id": "ALIO-dc98cd931fc3",
+  "title": "[H26S121000]지역 소통 역량 강화 순회 교육 용역",
+  "org": "한국수력원자력(주)",
+  "demand_org": "한국수력원자력(주)",
+  "posted": "2026-11-06 00:00:00",
+  "close": "2026-11-17 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3594963",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3594963&type=title&pageNo=1",
+  "hash": "8e8f427f92",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-6d04efc6b70e": {
+  "id": "ALIO-6d04efc6b70e",
+  "title": "지역 뿌리기업 AI 활용 역량 강화 교육과정 개발 및 운영 용역",
+  "org": "한국생산기술연구원",
+  "demand_org": "한국생산기술연구원",
+  "posted": "2026-11-06 00:00:00",
+  "close": "2026-11-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3594939",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3594939&type=title&pageNo=1",
+  "hash": "b82e0a891d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "ALIO-de47db0f23d3": {
+  "id": "ALIO-de47db0f23d3",
+  "title": "2026년 일반농산어촌개발사업 담당자 워크숍 기념품 구매",
+  "org": "한국농어촌공사",
+  "demand_org": "한국농어촌공사",
+  "posted": "2026-10-30 00:00:00",
+  "close": "2026-10-30 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3592016",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3592016&type=title&pageNo=1",
+  "hash": "3a79ee3e58",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "워크숍"
+  ]
+ },
+ "ALIO-06acc06b1b85": {
+  "id": "ALIO-06acc06b1b85",
+  "title": "2026 팩트체커 워크숍 운영",
+  "org": "시청자미디어재단",
+  "demand_org": "시청자미디어재단",
+  "posted": "2026-10-26 00:00:00",
+  "close": "2026-11-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3589594",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3589594&type=title&pageNo=1",
+  "hash": "c4b24ec0f0",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "워크숍"
+  ]
+ },
+ "ALIO-66793c221e8c": {
+  "id": "ALIO-66793c221e8c",
+  "title": "2026년 원자력안전협의회 전체 워크숍 개최 지원",
+  "org": "한국원자력안전재단",
+  "demand_org": "한국원자력안전재단",
+  "posted": "2026-10-21 00:00:00",
+  "close": "2026-11-02 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3588401",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3588401&type=title&pageNo=1",
+  "hash": "7c458e3f4f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "워크숍"
+  ]
+ },
+ "ALIO-cd363967635f": {
+  "id": "ALIO-cd363967635f",
+  "title": "2026년 직업계고 AI역량 강화사업 학교 관리자 퍼실리테이션 워크숍 기획·운영",
+  "org": "한국과학창의재단",
+  "demand_org": "한국과학창의재단",
+  "posted": "2026-10-16 00:00:00",
+  "close": "2026-10-27 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3586621",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3586621&type=title&pageNo=1",
+  "hash": "4cd6e7712c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "워크숍"
+  ]
+ },
+ "ALIO-1f6ada912afe": {
+  "id": "ALIO-1f6ada912afe",
+  "title": "2026년 공동주택 지역난방 워크숍 기념품 구매",
+  "org": "한국지역난방공사",
+  "demand_org": "한국지역난방공사",
+  "posted": "2026-10-12 00:00:00",
+  "close": "2026-10-13 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3584647",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3584647&type=title&pageNo=1",
+  "hash": "51273330e1",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "워크숍"
+  ]
+ },
+ "ALIO-a878bc61f98f": {
+  "id": "ALIO-a878bc61f98f",
+  "title": "2026년 취업 전문상담사 자립지원 사례 발표회 및 역량강화 워크숍 용역",
+  "org": "북한이탈주민지원재단",
+  "demand_org": "북한이탈주민지원재단",
+  "posted": "2026-10-07 00:00:00",
+  "close": "2026-10-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3583750",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3583750&type=title&pageNo=1",
+  "hash": "ce0538e9f6",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "워크숍",
+   "역량강화"
+  ]
+ },
+ "ALIO-24479fab1235": {
+  "id": "ALIO-24479fab1235",
+  "title": "2026년 민간공동체 지원사업 소모임 운영진 워크숍 용역",
+  "org": "북한이탈주민지원재단",
+  "demand_org": "북한이탈주민지원재단",
+  "posted": "2026-09-14 00:00:00",
+  "close": "2026-09-29 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3576953",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3576953&type=title&pageNo=1",
+  "hash": "fada49d111",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "워크숍"
+  ]
+ },
+ "ALIO-52efc730317e": {
+  "id": "ALIO-52efc730317e",
+  "title": "2026년 지역 AX 사업 통합 성과보고회 및 워크숍 행사 운영",
+  "org": "정보통신산업진흥원",
+  "demand_org": "정보통신산업진흥원",
+  "posted": "2026-09-08 00:00:00",
+  "close": "2026-10-02 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3575319",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3575319&type=title&pageNo=1",
+  "hash": "25f6a17065",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "워크숍"
+  ]
+ },
+ "ALIO-8bdf62842996": {
+  "id": "ALIO-8bdf62842996",
+  "title": "2026 농촌공간계획 통합 워크숍 개최를 위한 물품 구매",
+  "org": "한국농어촌공사",
+  "demand_org": "한국농어촌공사",
+  "posted": "2026-09-08 00:00:00",
+  "close": "2026-09-08 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3575049",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3575049&type=title&pageNo=1",
+  "hash": "92eb401064",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "워크숍"
+  ]
+ },
+ "ALIO-5c44a4e03c13": {
+  "id": "ALIO-5c44a4e03c13",
+  "title": "2026년 자율관리어업 권역별 워크숍 및 정책자문 운영",
+  "org": "한국수산자원공단",
+  "demand_org": "한국수산자원공단",
+  "posted": "2026-08-25 00:00:00",
+  "close": "2026-09-07 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3570571",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3570571&type=title&pageNo=1",
+  "hash": "1a2354a92d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "워크숍"
+  ]
+ },
+ "ALIO-40e56f5a24a0": {
+  "id": "ALIO-40e56f5a24a0",
+  "title": "고용서비스 역량강화센터 건립공사(건설)",
+  "org": "한국기술교육대학교",
+  "demand_org": "한국기술교육대학교",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-12-18 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596048",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596048&type=title&pageNo=1",
+  "hash": "4bbfda2e3b",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화"
+  ]
+ },
+ "ALIO-4d1a6655e3f9": {
+  "id": "ALIO-4d1a6655e3f9",
+  "title": "북면 기초생활거점조성사업 지역역량강화(S/W)용역",
+  "org": "한국농어촌공사",
+  "demand_org": "한국농어촌공사",
+  "posted": "2026-11-09 00:00:00",
+  "close": "2026-11-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3595569",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3595569&type=title&pageNo=1",
+  "hash": "1fde52bb18",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화"
+  ]
+ },
+ "ALIO-ad76db317983": {
+  "id": "ALIO-ad76db317983",
+  "title": "탄자니아 AI를 활용한 관광분야 직업역량강화 프로젝트봉사단 사업(26-29) PMC 용역",
+  "org": "한국국제협력단",
+  "demand_org": "한국국제협력단",
+  "posted": "2026-11-09 00:00:00",
+  "close": "2026-11-17 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3595514",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3595514&type=title&pageNo=1",
+  "hash": "46968785ea",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화"
+  ]
+ },
+ "ALIO-b440fbbab809": {
+  "id": "ALIO-b440fbbab809",
+  "title": "에티오피아 낙농가치사슬 및 이해관계자 역량강화를 통한 유제품 품질개선 사업 휴대용 세포분석기 구매",
+  "org": "한국국제협력단",
+  "demand_org": "한국국제협력단",
+  "posted": "2026-11-09 00:00:00",
+  "close": "2026-11-17 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3595213",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3595213&type=title&pageNo=1",
+  "hash": "2e61fef062",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화"
+  ]
+ },
+ "ALIO-fb52cbb48d86": {
+  "id": "ALIO-fb52cbb48d86",
+  "title": "유구읍 농촌중심지활성화사업 지역역량강화 프로그램 주민만족도평가 조사용역",
+  "org": "한국농어촌공사",
+  "demand_org": "한국농어촌공사",
+  "posted": "2026-11-05 00:00:00",
+  "close": "2026-11-05 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3594580",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3594580&type=title&pageNo=1",
+  "hash": "3e14587336",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화"
+  ]
+ },
+ "ALIO-45d3e32db4df": {
+  "id": "ALIO-45d3e32db4df",
+  "title": "페루 이민청 이민행정서비스 개선 및 역량강화 사업 시스템 구축 PC 용역",
+  "org": "한국국제협력단",
+  "demand_org": "한국국제협력단",
+  "posted": "2026-11-05 00:00:00",
+  "close": "2026-11-18 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3594577",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3594577&type=title&pageNo=1",
+  "hash": "d5805c2027",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화"
+  ]
+ },
+ "ALIO-5fcf9ef5d6fd": {
+  "id": "ALIO-5fcf9ef5d6fd",
+  "title": "2026년 재취업 역량강화(퇴직예정자) 교육 운영 용역",
+  "org": "한국농어촌공사",
+  "demand_org": "한국농어촌공사",
+  "posted": "2026-11-05 00:00:00",
+  "close": "2026-11-05 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3594340",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3594340&type=title&pageNo=1",
+  "hash": "d1f449aec3",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "역량강화"
+  ]
+ },
+ "ALIO-46c2a9c8065f": {
+  "id": "ALIO-46c2a9c8065f",
+  "title": "에티오피아 낙농가치사슬 및 이해관계자 역량강화를 통한 유제품 품질개선 사업 사료배합기 제조 및 설치",
+  "org": "한국국제협력단",
+  "demand_org": "한국국제협력단",
+  "posted": "2026-11-05 00:00:00",
+  "close": "2026-11-13 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3594227",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3594227&type=title&pageNo=1",
+  "hash": "11cd96648f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화"
+  ]
+ },
+ "ALIO-3c7257c72709": {
+  "id": "ALIO-3c7257c72709",
+  "title": "강신1지구 취약지역 생활여건개조사업 지역역량강화용역",
+  "org": "한국농어촌공사",
+  "demand_org": "한국농어촌공사",
+  "posted": "2026-11-04 00:00:00",
+  "close": "2026-11-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3594031",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3594031&type=title&pageNo=1",
+  "hash": "cc0fd5ec0d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화"
+  ]
+ },
+ "ALIO-0ce61ea2bba6": {
+  "id": "ALIO-0ce61ea2bba6",
+  "title": "몽골 울란바토르시 지속가능한 4계절 온실 구축을 통한 농업생산 역량강화 사업 PMC 용역",
+  "org": "한국국제협력단",
+  "demand_org": "한국국제협력단",
+  "posted": "2026-11-03 00:00:00",
+  "close": "2026-11-24 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3593359",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3593359&type=title&pageNo=1",
+  "hash": "af27d1bb42",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화"
+  ]
+ },
+ "ALIO-82913f6e243b": {
+  "id": "ALIO-82913f6e243b",
+  "title": "2027년 AI·데이터기반행정 역량강화 시스템 유지보수 사업",
+  "org": "한국지능정보사회진흥원",
+  "demand_org": "한국지능정보사회진흥원",
+  "posted": "2026-11-02 00:00:00",
+  "close": "2026-11-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3592904",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3592904&type=title&pageNo=1",
+  "hash": "01c0c98592",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화"
+  ]
+ },
+ "ALIO-eac36c37f95a": {
+  "id": "ALIO-eac36c37f95a",
+  "title": "덕지3리 취약지역생활여건개조사업 지역역량강화 용역",
+  "org": "한국농어촌공사",
+  "demand_org": "한국농어촌공사",
+  "posted": "2026-10-29 00:00:00",
+  "close": "2026-11-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3591479",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3591479&type=title&pageNo=1",
+  "hash": "2403a250b3",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화"
+  ]
+ },
+ "ALIO-248917d94307": {
+  "id": "ALIO-248917d94307",
+  "title": "내동지구 농어촌취약지역 생활여건개조사업 휴먼케어 및 지역역량강화용역",
+  "org": "한국농어촌공사",
+  "demand_org": "한국농어촌공사",
+  "posted": "2026-10-27 00:00:00",
+  "close": "2026-11-05 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3590476",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3590476&type=title&pageNo=1",
+  "hash": "aae6a61fe6",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화"
+  ]
+ },
+ "ALIO-762742545acf": {
+  "id": "ALIO-762742545acf",
+  "title": "2026년 문화예술 연수단원 직무교육 운영",
+  "org": "한국문화예술위원회",
+  "demand_org": "한국문화예술위원회",
+  "posted": "2026-06-23 00:00:00",
+  "close": "2026-07-06 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3548140",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3548140&type=title&pageNo=1",
+  "hash": "4bc339c4cc",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수",
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-7d7f7750fd8a": {
+  "id": "ALIO-7d7f7750fd8a",
+  "title": "2026년 문화예술 연수단원 직무교육 운영",
+  "org": "한국문화예술위원회",
+  "demand_org": "한국문화예술위원회",
+  "posted": "2026-06-09 00:00:00",
+  "close": "2026-06-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3542648",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3542648&type=title&pageNo=1",
+  "hash": "88e5c56b97",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수",
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-af8d0cd83ede": {
+  "id": "ALIO-af8d0cd83ede",
+  "title": "2026년 문화예술 연수단원 직무교육 운영",
+  "org": "한국문화예술위원회",
+  "demand_org": "한국문화예술위원회",
+  "posted": "2026-05-26 00:00:00",
+  "close": "2026-06-08 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3536626",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3536626&type=title&pageNo=1",
+  "hash": "5ee42a4059",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수",
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-a331f2e26b51": {
+  "id": "ALIO-a331f2e26b51",
+  "title": "[H26S017000-1](기술제안서 평가결과 공고) 수력 SAT 기반 직무교육 교재 및 강의안 개발용역",
+  "org": "한국수력원자력(주)",
+  "demand_org": "한국수력원자력(주)",
+  "posted": "2026-04-30 00:00:00",
+  "close": "2026-05-06 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3523679",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3523679&type=title&pageNo=1",
+  "hash": "64e027305c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-afacff0ef652": {
+  "id": "ALIO-afacff0ef652",
+  "title": "한국국제협력단 임직원 온라인 직무교육 위탁 운영 용역",
+  "org": "한국국제협력단",
+  "demand_org": "한국국제협력단",
+  "posted": "2026-04-07 00:00:00",
+  "close": "2026-05-19 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3512807",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3512807&type=title&pageNo=1",
+  "hash": "2e334f664c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-02330309ac02": {
+  "id": "ALIO-02330309ac02",
+  "title": "2026년도 학교운동부지도자 직무교육 위탁운영 용역",
+  "org": "서울올림픽기념국민체육진흥공단",
+  "demand_org": "서울올림픽기념국민체육진흥공단",
+  "posted": "2026-04-07 00:00:00",
+  "close": "2026-04-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3512541",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3512541&type=title&pageNo=1",
+  "hash": "3e502f69b6",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-53027f20cd6d": {
+  "id": "ALIO-53027f20cd6d",
+  "title": "한국투자공사 2026년 글로벌 금융시장 부트캠프 전문직무교육 용역(재공고)",
+  "org": "한국투자공사",
+  "demand_org": "한국투자공사",
+  "posted": "2026-03-24 00:00:00",
+  "close": "2026-04-06 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3505178",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3505178&type=title&pageNo=1",
+  "hash": "268c7a4436",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-b8a65a66b1e5": {
+  "id": "ALIO-b8a65a66b1e5",
+  "title": "[H26S017000]수력 SAT 기반 직무교육 교재 및 강의안 개발용역",
+  "org": "한국수력원자력(주)",
+  "demand_org": "한국수력원자력(주)",
+  "posted": "2026-03-09 00:00:00",
+  "close": "2026-04-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3497304",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3497304&type=title&pageNo=1",
+  "hash": "85f13bfa74",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-18039d80865a": {
+  "id": "ALIO-18039d80865a",
+  "title": "2026년 직무교육 콘텐츠 개발 및 법정교육 등 위탁운영",
+  "org": "근로복지공단",
+  "demand_org": "근로복지공단",
+  "posted": "2026-02-27 00:00:00",
+  "close": "2026-03-12 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3494060",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3494060&type=title&pageNo=1",
+  "hash": "e7bce43798",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-def53246ca91": {
+  "id": "ALIO-def53246ca91",
+  "title": "2026년 스포츠클럽 관계자 직무교육 운영 용역",
+  "org": "대한체육회",
+  "demand_org": "대한체육회",
+  "posted": "2026-02-20 00:00:00",
+  "close": "2026-03-04 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3491677",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3491677&type=title&pageNo=1",
+  "hash": "54b86181ae",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-624b490866eb": {
+  "id": "ALIO-624b490866eb",
+  "title": "2026년 리더십 및 직무교육 위탁운영 용역",
+  "org": "중소벤처기업진흥공단",
+  "demand_org": "중소벤처기업진흥공단",
+  "posted": "2026-02-19 00:00:00",
+  "close": "2026-03-04 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3490801",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3490801&type=title&pageNo=1",
+  "hash": "a55a456f24",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "리더십",
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-c1bc6dbec41f": {
+  "id": "ALIO-c1bc6dbec41f",
+  "title": "한국투자공사 2026년 글로벌 금융시장 부트캠프 전문직무교육 용역",
+  "org": "한국투자공사",
+  "demand_org": "한국투자공사",
+  "posted": "2026-02-11 00:00:00",
+  "close": "2026-03-24 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3489272",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3489272&type=title&pageNo=1",
+  "hash": "19802b7379",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-4553a78436b9": {
+  "id": "ALIO-4553a78436b9",
+  "title": "2026년 노인일자리 종사자(안전 전담인력) 직무교육 운영",
+  "org": "한국노인인력개발원",
+  "demand_org": "한국노인인력개발원",
+  "posted": "2026-02-10 00:00:00",
+  "close": "2026-02-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3488812",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3488812&type=title&pageNo=1",
+  "hash": "d2ef40641c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-3815f399db69": {
+  "id": "ALIO-3815f399db69",
+  "title": "2026년 스포츠클럽 관계자 직무교육 운영 용역",
+  "org": "대한체육회",
+  "demand_org": "대한체육회",
+  "posted": "2026-02-06 00:00:00",
+  "close": "2026-02-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3487797",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3487797&type=title&pageNo=1",
+  "hash": "718376b230",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-0f6b8388fa16": {
+  "id": "ALIO-0f6b8388fa16",
+  "title": "2026년도 5ㆍ6급 신입사원(토목, 지질, 환경) 직무교육(기본, 전문) 교재 제작",
+  "org": "한국농어촌공사",
+  "demand_org": "한국농어촌공사",
+  "posted": "2026-01-19 00:00:00",
+  "close": "2026-01-19 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3481436",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3481436&type=title&pageNo=1",
+  "hash": "3c54db70c5",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "신입사원",
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-5ec23ac2f426": {
+  "id": "ALIO-5ec23ac2f426",
+  "title": "2026~2027년 온라인 교육(경비원직무교육, 법정교육, 산업안전보건교육)",
+  "org": "(재)우체국시설관리단",
+  "demand_org": "(재)우체국시설관리단",
+  "posted": "2025-12-12 00:00:00",
+  "close": "2025-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3472614",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3472614&type=title&pageNo=1",
+  "hash": "e1419ebec3",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "직무교육"
+  ]
+ },
+ "ALIO-4e77cd52f155": {
+  "id": "ALIO-4e77cd52f155",
+  "title": "2026~2027년 온라인 교육(경비원직무교육, 법정교육, 산업안전보건교육)",
+  "org": "(재)우체국시설관리단",
+  "demand_org": "(재)우체국시설관리단",
+  "posted": "2025-12-04 00:00:00",
+  "close": "2025-12-16 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3469457",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3469457&type=title&pageNo=1",
+  "hash": "7620dc2a3e",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "직무교육"
+  ]
+ },
+ "R26BK01900023-000": {
+  "id": "R26BK01900023-000",
+  "title": "2027년도 대구창의융합교육원 네트워크 유지관리 용역 소액수의 견적제출 안내 공고",
+  "org": "대구광역시교육청 대구창의융합교육원",
+  "demand_org": "대구광역시교육청 대구창의융합교육원",
+  "posted": "2026-12-16 13:33:49",
+  "close": "2026-12-22 10:00:00",
+  "budget": "86771000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01900023&bidPbancOrd=000",
+  "hash": "599afceff2",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01908552-000": {
+  "id": "R26BK01908552-000",
+  "title": "2027년도 강원특별자치도 독서통신 교육 운영 용역",
+  "org": "강원특별자치도",
+  "demand_org": "강원특별자치도",
+  "posted": "2026-12-16 13:41:06",
+  "close": "2026-12-22 10:00:00",
+  "budget": "30000000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01908552&bidPbancOrd=000",
+  "hash": "9d25a2567e",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01908564-000": {
+  "id": "R26BK01908564-000",
+  "title": "2026년 전문대학 혁신지원사업 DIT AX 글로벌 역량강화 프로그램 용역",
+  "org": "동의과학대학교 산학협력단",
+  "demand_org": "동의과학대학교 산학협력단",
+  "posted": "2026-12-16 13:39:34",
+  "close": "",
+  "budget": "50000000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01908564&bidPbancOrd=000",
+  "hash": "19185c731c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화"
   ]
  }
 }
