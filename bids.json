@@ -333,6 +333,7 @@
   "hash": "3ee16c2c9f",
   "first_seen": "2026-12-16",
   "keywords": [
+   "디지털 역량",
    "역량강화",
    "연수"
   ]
@@ -2804,6 +2805,7 @@
   "hash": "f3433c205b",
   "first_seen": "2026-12-16",
   "keywords": [
+   "AX",
    "교육"
   ]
  },
@@ -8051,8 +8053,8 @@
   "close": "2026-11-04 23:59:59",
   "budget": "",
   "source": "알리오",
-  "seq": "3590218",
-  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3590218&type=title&pageNo=1",
+  "seq": "3590219",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3590219&type=title&pageNo=1",
   "hash": "1a470dda35",
   "first_seen": "2026-12-16",
   "keywords": [
@@ -8091,7 +8093,8 @@
   "hash": "46c36631d6",
   "first_seen": "2026-12-16",
   "keywords": [
-   "교육"
+   "교육",
+   "AX"
   ]
  },
  "ALIO-7a238acd9e95": {
@@ -8908,7 +8911,8 @@
   "hash": "25f6a17065",
   "first_seen": "2026-12-16",
   "keywords": [
-   "워크숍"
+   "워크숍",
+   "AX"
   ]
  },
  "ALIO-8bdf62842996": {
@@ -9520,7 +9524,3030 @@
   "hash": "19185c731c",
   "first_seen": "2026-12-16",
   "keywords": [
+   "AX",
    "역량강화"
+  ]
+ },
+ "R26BK01908544-000": {
+  "id": "R26BK01908544-000",
+  "title": "2027년 부산광역시해운대교육지원청 학교폭력대책심의위원회 속기 용역",
+  "org": "부산광역시교육청 부산광역시해운대교육지원청",
+  "demand_org": "부산광역시교육청 부산광역시해운대교육지원청",
+  "posted": "2026-12-16 14:03:51",
+  "close": "2026-12-22 10:00:00",
+  "budget": "176000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01908544&bidPbancOrd=000",
+  "hash": "a6460fb168",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01908686-000": {
+  "id": "R26BK01908686-000",
+  "title": "2027년 경상남도교육청 교육정보원 전기안전관리업무 위탁용역",
+  "org": "경상남도교육청 경상남도교육청교육정보원",
+  "demand_org": "경상남도교육청 경상남도교육청교육정보원",
+  "posted": "2026-12-16 14:21:07",
+  "close": "2026-12-24 10:00:00",
+  "budget": "201696000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01908686&bidPbancOrd=000",
+  "hash": "2f55cca3f5",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01894040-000": {
+  "id": "R26BK01894040-000",
+  "title": "2027년 폭력예방교육 콘텐츠 개발 및 공소청·수사기관 대상 교육지원",
+  "org": "조달청 서울지방조달청",
+  "demand_org": "성평등가족부",
+  "posted": "2026-12-16 14:53:26",
+  "close": "2026-12-17 11:00:00",
+  "budget": "331810400",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01894040&bidPbancOrd=000",
+  "hash": "a320f18a9e",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01908658-000": {
+  "id": "R26BK01908658-000",
+  "title": "신한대학교 26~27학년도 교무팀 글로벌 교육·연구 역량강화사업 컨설팅 용역 업체 선정",
+  "org": "신한대학교",
+  "demand_org": "신한대학교",
+  "posted": "2026-12-16 14:58:52",
+  "close": "",
+  "budget": "82500000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01908658&bidPbancOrd=000",
+  "hash": "6787b4c7f5",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "역량강화"
+  ]
+ },
+ "R26BK01894491-000": {
+  "id": "R26BK01894491-000",
+  "title": "[수의시담]KEPCO-EP Intermax SW 유지보수",
+  "org": "한전KDN(주)",
+  "demand_org": "한전KDN(주)",
+  "posted": "2026-12-10 11:07:04",
+  "close": "2026-12-10 16:00:00",
+  "budget": "41265090",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01894491&bidPbancOrd=000",
+  "hash": "53b7dbd88f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "R26BK01894897-000": {
+  "id": "R26BK01894897-000",
+  "title": "2026년 수원시 중소기업 AX 지원 사업 운영 용역",
+  "org": "성균관대학교 자연과학캠퍼스 부총장 산학협력단",
+  "demand_org": "성균관대학교 자연과학캠퍼스 부총장 산학협력단",
+  "posted": "2026-12-10 14:04:25",
+  "close": "2026-12-21 17:00:00",
+  "budget": "40000000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01894897&bidPbancOrd=000",
+  "hash": "7def4851a1",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "R26BK01896303-000": {
+  "id": "R26BK01896303-000",
+  "title": "AX 비교과 데이터 기반 생성형 AI 서비스 실무 프로젝트 및 해외 산업체 연계 프로그램 운영 용역",
+  "org": "홍익대학교세종캠퍼스산학협력단",
+  "demand_org": "홍익대학교세종캠퍼스산학협력단",
+  "posted": "2026-12-10 17:28:35",
+  "close": "2026-12-21 11:00:00",
+  "budget": "63000000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01896303&bidPbancOrd=000",
+  "hash": "4d32b508b9",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX",
+   "생성형"
+  ]
+ },
+ "R26BK01879103-000": {
+  "id": "R26BK01879103-000",
+  "title": "[정보,045] 2027년 건강습관개선 AX솔루션 유지관리",
+  "org": "조달청 충북지방조달청",
+  "demand_org": "질병관리청",
+  "posted": "2026-12-11 17:12:39",
+  "close": "2026-12-22 10:00:00",
+  "budget": "199814800",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879103&bidPbancOrd=000",
+  "hash": "c776b1fade",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "R26BK01899405-000": {
+  "id": "R26BK01899405-000",
+  "title": "2026 동계 AX(AI Transformation) 제조혁신 아카데미 운영",
+  "org": "국민대학교 산학협력단",
+  "demand_org": "국민대학교 산학협력단",
+  "posted": "2026-12-11 18:41:46",
+  "close": "2026-12-22 10:00:00",
+  "budget": "50000000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899405&bidPbancOrd=000",
+  "hash": "cd74f930e0",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "R26BK01899958-000": {
+  "id": "R26BK01899958-000",
+  "title": "충북충주 제조AX 산학혁신파크 GPU 서버 및 전산환경 구축",
+  "org": "사단법인 충북에너지산학융합원",
+  "demand_org": "사단법인 충북에너지산학융합원",
+  "posted": "2026-12-12 16:10:07",
+  "close": "2026-12-23 10:00:00",
+  "budget": "1028910000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899958&bidPbancOrd=000",
+  "hash": "a700217ac1",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "R26BK01904251-000": {
+  "id": "R26BK01904251-000",
+  "title": "AI 전환(AX) 추진을 위한 정보화전략계획(ISP) 수립 용역",
+  "org": "인천도시공사",
+  "demand_org": "인천도시공사",
+  "posted": "2026-12-15 10:24:45",
+  "close": "2027-01-14 12:00:00",
+  "budget": "720500000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01904251&bidPbancOrd=000",
+  "hash": "c9519217db",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "R26BK01903098-000": {
+  "id": "R26BK01903098-000",
+  "title": "중진공 대민서비스 통합 및 AX플랫폼 구축",
+  "org": "조달청 경남지방조달청",
+  "demand_org": "중소벤처기업진흥공단",
+  "posted": "2026-12-15 15:28:09",
+  "close": "2027-01-26 10:00:00",
+  "budget": "4302299860",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903098&bidPbancOrd=000",
+  "hash": "7cc1caf681",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "R26BK01900054-000": {
+  "id": "R26BK01900054-000",
+  "title": "27년도 AX확산단(분당, 상암) 테스트베드 유지보수",
+  "org": "조달청 서울지방조달청",
+  "demand_org": "한국정보통신기술협회",
+  "posted": "2026-12-15 15:51:02",
+  "close": "2026-12-17 15:00:00",
+  "budget": "136469600",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01900054&bidPbancOrd=000",
+  "hash": "da169af86c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "R26BK01906594-000": {
+  "id": "R26BK01906594-000",
+  "title": "특성화지방대학(글로컬대학) AX 전환 및 구현 방안 수립 컨설팅 용역",
+  "org": "대구한의대학교",
+  "demand_org": "대구한의대학교",
+  "posted": "2026-12-15 17:14:19",
+  "close": "",
+  "budget": "100000000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01906594&bidPbancOrd=000",
+  "hash": "0d90785e73",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "R26BK01906956-000": {
+  "id": "R26BK01906956-000",
+  "title": "[수의시담] 남동발전 패키지SW(MAXGAUGE) 유지관리",
+  "org": "한전KDN(주)",
+  "demand_org": "한전KDN(주)",
+  "posted": "2026-12-15 18:15:27",
+  "close": "2026-12-17 18:00:00",
+  "budget": "14682800",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01906956&bidPbancOrd=000",
+  "hash": "c98d922199",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "R26BK01907899-000": {
+  "id": "R26BK01907899-000",
+  "title": "지능형 AX 고도화 사업",
+  "org": "조달청",
+  "demand_org": "국민건강보험공단",
+  "posted": "2026-12-16 10:39:21",
+  "close": "2026-12-29 10:00:00",
+  "budget": "10751886770",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01907899&bidPbancOrd=000",
+  "hash": "0fa2a23bac",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "R26BK01899999-000": {
+  "id": "R26BK01899999-000",
+  "title": "생성형 AI 서비스 제공 사업",
+  "org": "조달청 부산지방조달청",
+  "demand_org": "부산대학교",
+  "posted": "2026-12-16 14:41:53",
+  "close": "2027-01-12 10:00:00",
+  "budget": "498568200",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899999&bidPbancOrd=000",
+  "hash": "9b7ad5f4f1",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-bc4b45fded8f": {
+  "id": "ALIO-bc4b45fded8f",
+  "title": "낙산연수원관리사업소 세탁물 세탁 용역",
+  "org": "코레일네트웍스(주)",
+  "demand_org": "코레일네트웍스(주)",
+  "posted": "2026-12-16 00:00:00",
+  "close": "2026-12-24 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3609304",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3609304&type=title&pageNo=1",
+  "hash": "15ba18525b",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "연수"
+  ]
+ },
+ "ALIO-3c69d3e2db65": {
+  "id": "ALIO-3c69d3e2db65",
+  "title": "중진공 대민서비스 통합 및 AX플랫폼 구축",
+  "org": "중소벤처기업진흥공단",
+  "demand_org": "중소벤처기업진흥공단",
+  "posted": "2026-12-15 00:00:00",
+  "close": "2027-01-26 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608909",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608909&type=title&pageNo=1",
+  "hash": "a0eb75fc29",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-7ec0cbcd805b": {
+  "id": "ALIO-7ec0cbcd805b",
+  "title": "[E062600571]AX 서비스 개발환경 구축 위탁감리 용역",
+  "org": "한국남동발전(주)",
+  "demand_org": "한국남동발전(주)",
+  "posted": "2026-12-15 00:00:00",
+  "close": "2026-12-29 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608783",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608783&type=title&pageNo=1",
+  "hash": "90661fa31b",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-19c08cabb79c": {
+  "id": "ALIO-19c08cabb79c",
+  "title": "[G012606940](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 신양산S/S-84(납기:'30.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608552",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608552&type=title&pageNo=1",
+  "hash": "023ce369d8",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-1164669cae20": {
+  "id": "ALIO-1164669cae20",
+  "title": "[G012606939](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 어방S/S-52(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608551",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608551&type=title&pageNo=1",
+  "hash": "e0722a2008",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-2d98ca07245c": {
+  "id": "ALIO-2d98ca07245c",
+  "title": "[G012606938](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 남해S/S-51(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608550",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608550&type=title&pageNo=1",
+  "hash": "bccad78cd1",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-923e6bf83cdc": {
+  "id": "ALIO-923e6bf83cdc",
+  "title": "[G012606937](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 노포S/S-50(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608549",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608549&type=title&pageNo=1",
+  "hash": "906dd9d2a0",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-d76c8b025676": {
+  "id": "ALIO-d76c8b025676",
+  "title": "[G012606936](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 영천S/S-48(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608548",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608548&type=title&pageNo=1",
+  "hash": "cb72411845",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-6b036cf034e7": {
+  "id": "ALIO-6b036cf034e7",
+  "title": "[G012606935](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 영일S/S-47(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608547",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608547&type=title&pageNo=1",
+  "hash": "adf0fe8f1a",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-dec9c0e386a2": {
+  "id": "ALIO-dec9c0e386a2",
+  "title": "[G012606934](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 와촌S/S-45(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608546",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608546&type=title&pageNo=1",
+  "hash": "852f6ec313",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-2090486d0264": {
+  "id": "ALIO-2090486d0264",
+  "title": "[G012606933](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 아산(#62)S/S-44(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608545",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608545&type=title&pageNo=1",
+  "hash": "47274026e6",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-531185c393f4": {
+  "id": "ALIO-531185c393f4",
+  "title": "[G012606932](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 아산(#61)S/S-43(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608544",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608544&type=title&pageNo=1",
+  "hash": "ebed8e2bc2",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-a43092022d8d": {
+  "id": "ALIO-a43092022d8d",
+  "title": "[G012606931](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 남산S/S-33(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608543",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608543&type=title&pageNo=1",
+  "hash": "4d9e2c59e4",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-8cf877072bbf": {
+  "id": "ALIO-8cf877072bbf",
+  "title": "[G012606930](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 2Bank - 신광산S/S-24('납기:29.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608542",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608542&type=title&pageNo=1",
+  "hash": "bb7df54cfb",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-8d06aa6f5145": {
+  "id": "ALIO-8d06aa6f5145",
+  "title": "[G012606929](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 금남S/S-23(납기:'29.5)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608541",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608541&type=title&pageNo=1",
+  "hash": "bfc660f190",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-d794644db6a2": {
+  "id": "ALIO-d794644db6a2",
+  "title": "[G012606928](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 서춘천S/S-22(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608540",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608540&type=title&pageNo=1",
+  "hash": "68de05a1e6",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-329790a549bd": {
+  "id": "ALIO-329790a549bd",
+  "title": "[G012606927](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 성본(#2)S/S-21(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608539",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608539&type=title&pageNo=1",
+  "hash": "ad19463cc2",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-64c51207731f": {
+  "id": "ALIO-64c51207731f",
+  "title": "[G012606926](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 신창S/S-20(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608538",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608538&type=title&pageNo=1",
+  "hash": "fa8ab5c72e",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-645ae5fcd8f4": {
+  "id": "ALIO-645ae5fcd8f4",
+  "title": "[G012606925](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 풍세S/S-19(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608537",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608537&type=title&pageNo=1",
+  "hash": "0b0d22827c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-c548c060fee6": {
+  "id": "ALIO-c548c060fee6",
+  "title": "[G012606924](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 북세종S/S-18(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608536",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608536&type=title&pageNo=1",
+  "hash": "b81ac4f91c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-5d14509bb7e5": {
+  "id": "ALIO-5d14509bb7e5",
+  "title": "[G012606923](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 창릉S/S-17(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608535",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608535&type=title&pageNo=1",
+  "hash": "b175f7cc03",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-72312253079f": {
+  "id": "ALIO-72312253079f",
+  "title": "[G012606922](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 2Bank - 서이동S/S-16(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608534",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608534&type=title&pageNo=1",
+  "hash": "a63ca4a6e8",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-83e6b2084070": {
+  "id": "ALIO-83e6b2084070",
+  "title": "[G012606921](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 2Bank - 신고양S/S-15(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608533",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608533&type=title&pageNo=1",
+  "hash": "0bc5e03f3a",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-fe504eaf2b67": {
+  "id": "ALIO-fe504eaf2b67",
+  "title": "[G012606920](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 도일S/S-14(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608532",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608532&type=title&pageNo=1",
+  "hash": "b67b9e71aa",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-1caec109d113": {
+  "id": "ALIO-1caec109d113",
+  "title": "[G012606919](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 고수S/S-13(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608531",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608531&type=title&pageNo=1",
+  "hash": "d9de960852",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-222c8f1900f7": {
+  "id": "ALIO-222c8f1900f7",
+  "title": "[G012606918](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 서예산S/S-12(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608530",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608530&type=title&pageNo=1",
+  "hash": "862f691f15",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-8060208f212a": {
+  "id": "ALIO-8060208f212a",
+  "title": "[G012606917](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 농서S/S-11(납기:'28.10)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608529",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608529&type=title&pageNo=1",
+  "hash": "aa80997ada",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-0f71c2465427": {
+  "id": "ALIO-0f71c2465427",
+  "title": "[G012606916](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 방여울S/S-10(납기:'28.10)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608528",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608528&type=title&pageNo=1",
+  "hash": "dc19ee7522",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-0e70ae365ccf": {
+  "id": "ALIO-0e70ae365ccf",
+  "title": "[G012606915](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 구암S/S-09(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608527",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608527&type=title&pageNo=1",
+  "hash": "8a092d4e20",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-9cf16c60846e": {
+  "id": "ALIO-9cf16c60846e",
+  "title": "[G012606914](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 첨단S/S-08(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608526",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608526&type=title&pageNo=1",
+  "hash": "98553d2047",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-a2f1b2d70764": {
+  "id": "ALIO-a2f1b2d70764",
+  "title": "[G012606913](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 북아산S/S-07(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608525",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608525&type=title&pageNo=1",
+  "hash": "0fd292ba56",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-05607cd4104f": {
+  "id": "ALIO-05607cd4104f",
+  "title": "[G012606912](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 관창S/S-06(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608524",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608524&type=title&pageNo=1",
+  "hash": "747afcfc66",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-ddbf2aa0c12f": {
+  "id": "ALIO-ddbf2aa0c12f",
+  "title": "[G012606911](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 성본(#4)S/S-05(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608523",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608523&type=title&pageNo=1",
+  "hash": "686016c736",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-3b94af2f0110": {
+  "id": "ALIO-3b94af2f0110",
+  "title": "[G012606910](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 문백S/S-04(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608522",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608522&type=title&pageNo=1",
+  "hash": "b310db9080",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-f58913f47295": {
+  "id": "ALIO-f58913f47295",
+  "title": "[G012606909](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 왕암S/S-03(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608521",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608521&type=title&pageNo=1",
+  "hash": "574a6af6ac",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-f0fa8face0b1": {
+  "id": "ALIO-f0fa8face0b1",
+  "title": "[G012606908](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 도계S/S-02(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608520",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608520&type=title&pageNo=1",
+  "hash": "cec6db3dc7",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-6021d1bdc5d1": {
+  "id": "ALIO-6021d1bdc5d1",
+  "title": "[G012606906](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 구리(#1)S/S-01(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-14 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3608519",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3608519&type=title&pageNo=1",
+  "hash": "f8e2b54d1b",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-e26800c26ffc": {
+  "id": "ALIO-e26800c26ffc",
+  "title": "[G012606848](재공고)154KV이동용변압기(30MVAX3,송유풍냉식) 2BANK - 고장대비(대전세종충남)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-08 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3606561",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3606561&type=title&pageNo=1",
+  "hash": "ba0882e9f8",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-4718b7cd2532": {
+  "id": "ALIO-4718b7cd2532",
+  "title": "AX 프라이버시 통합지원 운영",
+  "org": "한국인터넷진흥원",
+  "demand_org": "한국인터넷진흥원",
+  "posted": "2026-12-07 00:00:00",
+  "close": "2026-12-22 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605933",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605933&type=title&pageNo=1",
+  "hash": "9596a24941",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-fff98497595c": {
+  "id": "ALIO-fff98497595c",
+  "title": "지능형 AX 고도화 사업 감리 용역",
+  "org": "국민건강보험공단",
+  "demand_org": "국민건강보험공단",
+  "posted": "2026-12-04 00:00:00",
+  "close": "2027-01-14 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605550",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605550&type=title&pageNo=1",
+  "hash": "4448608f0b",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-f8447c3ad037": {
+  "id": "ALIO-f8447c3ad037",
+  "title": "[G012606720]154KV이동용변압기(30MVAX3,송유풍냉식) 1BANK - 고장대비(충북본부)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2027-01-13 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605161",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605161&type=title&pageNo=1",
+  "hash": "83bf3bce89",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-932614d8ff43": {
+  "id": "ALIO-932614d8ff43",
+  "title": "[G012606803][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 여천S/S-94(납기:'31.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605156",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605156&type=title&pageNo=1",
+  "hash": "742aa719fd",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-eb99b050693a": {
+  "id": "ALIO-eb99b050693a",
+  "title": "[G012606785][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 동수원(#4)S/S-60(납기:'30.5)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605154",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605154&type=title&pageNo=1",
+  "hash": "e09dba869d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-4f798c31208d": {
+  "id": "ALIO-4f798c31208d",
+  "title": "[G012606807][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 산막S/S-110(납기:'31.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605152",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605152&type=title&pageNo=1",
+  "hash": "82f25fdfda",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-49a792024c3c": {
+  "id": "ALIO-49a792024c3c",
+  "title": "[G012606806][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 남구미(#4)S/S-106(납기:'31.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605151",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605151&type=title&pageNo=1",
+  "hash": "fca6af6102",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-fe73d8432e9d": {
+  "id": "ALIO-fe73d8432e9d",
+  "title": "[G012606805][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 내초S/S-104(납기:'31.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605150",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605150&type=title&pageNo=1",
+  "hash": "5f627d230b",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-e0e1d0dd9971": {
+  "id": "ALIO-e0e1d0dd9971",
+  "title": "[G012606804][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 담양S/S-95(납기:'31.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605149",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605149&type=title&pageNo=1",
+  "hash": "6f6b74a681",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-ad511f94e629": {
+  "id": "ALIO-ad511f94e629",
+  "title": "[G012606802][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 광양S/S-93(납기:'31.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605148",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605148&type=title&pageNo=1",
+  "hash": "8d786313a0",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-d6f5bb5d16ec": {
+  "id": "ALIO-d6f5bb5d16ec",
+  "title": "[G012606801][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 송탄S/S-92(납기:'31.5)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605147",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605147&type=title&pageNo=1",
+  "hash": "ecec9a290b",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-3d236c3e5a6f": {
+  "id": "ALIO-3d236c3e5a6f",
+  "title": "[G012606800][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 시화S/S-91(납기:'31.5)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605146",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605146&type=title&pageNo=1",
+  "hash": "5129ac3d4f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-c612bfc90d83": {
+  "id": "ALIO-c612bfc90d83",
+  "title": "[G012606799][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 개포S/S-87(납기:'31.2)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605145",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605145&type=title&pageNo=1",
+  "hash": "11bd718dfb",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-095296b4840b": {
+  "id": "ALIO-095296b4840b",
+  "title": "[G012606798][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 신양산S/S-84(납기:'30.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605144",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605144&type=title&pageNo=1",
+  "hash": "a55e357046",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-93d1f2c1a2d4": {
+  "id": "ALIO-93d1f2c1a2d4",
+  "title": "[G012606797][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 남구미(#3)S/S-83(납기:'30.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605143",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605143&type=title&pageNo=1",
+  "hash": "13ce0af14f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-4254b4bacf22": {
+  "id": "ALIO-4254b4bacf22",
+  "title": "[G012606796][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 군공S/S-81(납기:'30.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605142",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605142&type=title&pageNo=1",
+  "hash": "091d3cf76c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-9088f63924b5": {
+  "id": "ALIO-9088f63924b5",
+  "title": "[G012606795][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 공주S/S-78(납기:'30.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605141",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605141&type=title&pageNo=1",
+  "hash": "87199a427f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-4b8c5995993e": {
+  "id": "ALIO-4b8c5995993e",
+  "title": "[G012606794][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 동두천S/S-75(납기:'30.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605140",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605140&type=title&pageNo=1",
+  "hash": "da95c44c82",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-b924caf4e76d": {
+  "id": "ALIO-b924caf4e76d",
+  "title": "[G012606793][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 일산S/S-74(납기:'30.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605139",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605139&type=title&pageNo=1",
+  "hash": "a4eeb1564e",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-0df8aa8cd1ec": {
+  "id": "ALIO-0df8aa8cd1ec",
+  "title": "[G012606792][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 2Bank - 중동S/S-73(납기:'30.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605137",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605137&type=title&pageNo=1",
+  "hash": "290efb858e",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-95d888abf6e0": {
+  "id": "ALIO-95d888abf6e0",
+  "title": "[G012606791][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 남인천S/S-72(납기:'30.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605136",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605136&type=title&pageNo=1",
+  "hash": "cb7db14b44",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-0828f3971749": {
+  "id": "ALIO-0828f3971749",
+  "title": "[G012606790][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 남원(#2)S/S-71(납기:'30.7)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605135",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605135&type=title&pageNo=1",
+  "hash": "f021796842",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-b9dc7e2b6324": {
+  "id": "ALIO-b9dc7e2b6324",
+  "title": "[G012606789][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 신수원(#62)S/S-64(납기:'30.5)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605134",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605134&type=title&pageNo=1",
+  "hash": "5db18afe3f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-4d5af8e8b45c": {
+  "id": "ALIO-4d5af8e8b45c",
+  "title": "[G012606788][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 2Bank - 일동S/S-63(납기:'30.5)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605133",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605133&type=title&pageNo=1",
+  "hash": "6361b02342",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-67134c3225e6": {
+  "id": "ALIO-67134c3225e6",
+  "title": "[G012606787][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 안성S/S-62(납기:'30.5)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605132",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605132&type=title&pageNo=1",
+  "hash": "373d566b22",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-db99387ececd": {
+  "id": "ALIO-db99387ececd",
+  "title": "[G012606786][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 신수원(#64)S/S-61(납기:'30.5)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605131",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605131&type=title&pageNo=1",
+  "hash": "009991e97a",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-5d47e8a1e8a9": {
+  "id": "ALIO-5d47e8a1e8a9",
+  "title": "[G012606784][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 교산S/S-58(납기:'30.2)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605130",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605130&type=title&pageNo=1",
+  "hash": "b22afd6d24",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-9e7d54bc1478": {
+  "id": "ALIO-9e7d54bc1478",
+  "title": "[G012606783][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 걸포S/S-57(납기:'30.1)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605129",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605129&type=title&pageNo=1",
+  "hash": "d72d1d7b0e",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-e7d537667be8": {
+  "id": "ALIO-e7d537667be8",
+  "title": "[G012606781][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 나주S/S-56(납기:'29.12)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605128",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605128&type=title&pageNo=1",
+  "hash": "343c7ed676",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-6669803d8446": {
+  "id": "ALIO-6669803d8446",
+  "title": "[G012606780][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 2Bank - 서화성S/S-55(납기:'29.12)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605126",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605126&type=title&pageNo=1",
+  "hash": "584b4d325c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-491919b7c5f0": {
+  "id": "ALIO-491919b7c5f0",
+  "title": "[G012606776][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 2Bank - 신하남S/S-54(납기:'29.10)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605125",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605125&type=title&pageNo=1",
+  "hash": "f7869fffd2",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-7b0c1d2e9d07": {
+  "id": "ALIO-7b0c1d2e9d07",
+  "title": "[G012606773][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 어방S/S-52(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605122",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605122&type=title&pageNo=1",
+  "hash": "7baad45317",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-65607031dd99": {
+  "id": "ALIO-65607031dd99",
+  "title": "[G012606771][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 남해S/S-51(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605121",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605121&type=title&pageNo=1",
+  "hash": "e824b02da0",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-57575b5edee7": {
+  "id": "ALIO-57575b5edee7",
+  "title": "[G012606769][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 노포S/S-50(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605118",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605118&type=title&pageNo=1",
+  "hash": "06d4ee2d3d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-c1c31989196c": {
+  "id": "ALIO-c1c31989196c",
+  "title": "[G012606768][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 영천S/S-48(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605117",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605117&type=title&pageNo=1",
+  "hash": "0556d3278c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-a7ba208d2f87": {
+  "id": "ALIO-a7ba208d2f87",
+  "title": "[G012606765][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 영일S/S-47(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605115",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605115&type=title&pageNo=1",
+  "hash": "eeb624dc9e",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-81dd42b04aac": {
+  "id": "ALIO-81dd42b04aac",
+  "title": "[G012606764][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 와촌S/S-45(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605114",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605114&type=title&pageNo=1",
+  "hash": "56da694c9c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-1fa6af583a02": {
+  "id": "ALIO-1fa6af583a02",
+  "title": "[G012606763][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 아산(#62)S/S-44(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605113",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605113&type=title&pageNo=1",
+  "hash": "d4a1d3b901",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-be23335d2c64": {
+  "id": "ALIO-be23335d2c64",
+  "title": "[G012606762][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 아산(#61)S/S-43(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605112",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605112&type=title&pageNo=1",
+  "hash": "7ca9cf8cfe",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-7eb12056c807": {
+  "id": "ALIO-7eb12056c807",
+  "title": "[G012606761][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 남산S/S-33(납기:'29.8)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605111",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605111&type=title&pageNo=1",
+  "hash": "e6888df733",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-287b37ec40ba": {
+  "id": "ALIO-287b37ec40ba",
+  "title": "[G012606760][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 북신안S/S-32(납기:'29.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605097",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605097&type=title&pageNo=1",
+  "hash": "3ca2a4ac3f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-21dda2b8e32d": {
+  "id": "ALIO-21dda2b8e32d",
+  "title": "[G012606759][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 세풍S/S-31(납기:'29.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605096",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605096&type=title&pageNo=1",
+  "hash": "800fdc2154",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-02235ab9495f": {
+  "id": "ALIO-02235ab9495f",
+  "title": "[G012606758][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 율북S/S-30(납기:'29.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605095",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605095&type=title&pageNo=1",
+  "hash": "90e5bf168e",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-531542235767": {
+  "id": "ALIO-531542235767",
+  "title": "[G012606757][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 동수원(#3)S/S-29(납기:'29.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605094",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605094&type=title&pageNo=1",
+  "hash": "0e5de41dd8",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-eb395691353f": {
+  "id": "ALIO-eb395691353f",
+  "title": "[G012606756][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 여주(#2)S/S-28(납기:'29.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605093",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605093&type=title&pageNo=1",
+  "hash": "ebbff5ee0f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-f1b416f55910": {
+  "id": "ALIO-f1b416f55910",
+  "title": "[G012606755][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 성현(#1)S/S-27(납기:'29.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605092",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605092&type=title&pageNo=1",
+  "hash": "a8590fec09",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-138d9f94f5bc": {
+  "id": "ALIO-138d9f94f5bc",
+  "title": "[G012606754][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 분당S/S-26(납기:'29.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605091",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605091&type=title&pageNo=1",
+  "hash": "b5ce08b4a0",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-a70d8af0ab9e": {
+  "id": "ALIO-a70d8af0ab9e",
+  "title": "[G012606753][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 봉담S/S-25(납기:'29.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605089",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605089&type=title&pageNo=1",
+  "hash": "ed81739724",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-fd85dcc1846a": {
+  "id": "ALIO-fd85dcc1846a",
+  "title": "[G012606752][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 2Bank - 신광산S/S-24('납기:29.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605088",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605088&type=title&pageNo=1",
+  "hash": "5426b2643f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-a824377eed30": {
+  "id": "ALIO-a824377eed30",
+  "title": "[G012606751][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 금남S/S-23(납기:'29.5)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605087",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605087&type=title&pageNo=1",
+  "hash": "76ea1645ce",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-40beba62da66": {
+  "id": "ALIO-40beba62da66",
+  "title": "[G012606750][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 서춘천S/S-22(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605086",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605086&type=title&pageNo=1",
+  "hash": "ab742f4145",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-bb3fac1aed10": {
+  "id": "ALIO-bb3fac1aed10",
+  "title": "[G012606749][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 성본(#2)S/S-21(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605085",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605085&type=title&pageNo=1",
+  "hash": "77311f6be1",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-9588c2d7e485": {
+  "id": "ALIO-9588c2d7e485",
+  "title": "[G012606747][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 신창S/S-20(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605084",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605084&type=title&pageNo=1",
+  "hash": "926f1354dc",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-34fe78876298": {
+  "id": "ALIO-34fe78876298",
+  "title": "[G012606746][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 풍세S/S-19(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605082",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605082&type=title&pageNo=1",
+  "hash": "95cf08450d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-5f299c632dcb": {
+  "id": "ALIO-5f299c632dcb",
+  "title": "[G012606739][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 2Bank - 신고양S/S-15(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605081",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605081&type=title&pageNo=1",
+  "hash": "3ebff93966",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-f7f24a74ebd4": {
+  "id": "ALIO-f7f24a74ebd4",
+  "title": "[G012606744][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 북세종S/S-18(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605080",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605080&type=title&pageNo=1",
+  "hash": "245994b099",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-1a6ff87c9362": {
+  "id": "ALIO-1a6ff87c9362",
+  "title": "[G012606742][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 창릉S/S-17(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605079",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605079&type=title&pageNo=1",
+  "hash": "becb7c4e3e",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-5a93883d6503": {
+  "id": "ALIO-5a93883d6503",
+  "title": "[G012606740][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 2Bank - 서이동S/S-16(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605076",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605076&type=title&pageNo=1",
+  "hash": "bea6c433f5",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-9393da5c0e87": {
+  "id": "ALIO-9393da5c0e87",
+  "title": "[G012606737][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 도일S/S-14(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605075",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605075&type=title&pageNo=1",
+  "hash": "007f3dede2",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-a0c04fa2aa36": {
+  "id": "ALIO-a0c04fa2aa36",
+  "title": "[G012606736][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 고수S/S-13(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605074",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605074&type=title&pageNo=1",
+  "hash": "e7a2b3a6d6",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-064344eb783c": {
+  "id": "ALIO-064344eb783c",
+  "title": "[G012606735][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 2Bank - 서예산S/S-12(납기:'29.4)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605073",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605073&type=title&pageNo=1",
+  "hash": "a0b9be6ee2",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-319f5111c2e8": {
+  "id": "ALIO-319f5111c2e8",
+  "title": "[G012606734][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 농서S/S-11(납기:'28.10)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605071",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605071&type=title&pageNo=1",
+  "hash": "fc058d6ce3",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-f72769cf5a23": {
+  "id": "ALIO-f72769cf5a23",
+  "title": "[G012606733][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 방여울S/S-10(납기:'28.10)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605070",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605070&type=title&pageNo=1",
+  "hash": "56e4a60cda",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-fbf1c5a5b01a": {
+  "id": "ALIO-fbf1c5a5b01a",
+  "title": "[G012606731][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 구암S/S-09(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605069",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605069&type=title&pageNo=1",
+  "hash": "8232b93fb9",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-af0661d0cc32": {
+  "id": "ALIO-af0661d0cc32",
+  "title": "[G012606730][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 첨단S/S-08(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605068",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605068&type=title&pageNo=1",
+  "hash": "ed77c22c39",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-06c492381067": {
+  "id": "ALIO-06c492381067",
+  "title": "[G012606728][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 북아산S/S-07(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605067",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605067&type=title&pageNo=1",
+  "hash": "5da11c6148",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-b9c86e45c91d": {
+  "id": "ALIO-b9c86e45c91d",
+  "title": "[G012606727][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 관창S/S-06(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605066",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605066&type=title&pageNo=1",
+  "hash": "780bbf89c5",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-df7851767dc4": {
+  "id": "ALIO-df7851767dc4",
+  "title": "[G012606726][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 성본(#4)S/S-05(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605065",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605065&type=title&pageNo=1",
+  "hash": "aba6fe9b69",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-235506546cea": {
+  "id": "ALIO-235506546cea",
+  "title": "[G012606725][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 문백S/S-04(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605064",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605064&type=title&pageNo=1",
+  "hash": "d9c8077012",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-b50f5d1aef25": {
+  "id": "ALIO-b50f5d1aef25",
+  "title": "[G012606724][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED미포함) 1Bank - 왕암S/S-03(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605062",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605062&type=title&pageNo=1",
+  "hash": "9b5128f43c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-3d21f2c27de5": {
+  "id": "ALIO-3d21f2c27de5",
+  "title": "[G012606723][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 도계S/S-02(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605059",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605059&type=title&pageNo=1",
+  "hash": "2cd0f05993",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-f9e697dd6c5e": {
+  "id": "ALIO-f9e697dd6c5e",
+  "title": "[G012606721][재공고](일괄발주)고효율전력용변압기(15/20MVAX3,IED포함) 1Bank - 구리(#1)S/S-01(납기:'28.6)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605058",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605058&type=title&pageNo=1",
+  "hash": "4b25d946ee",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-b5e075bbf3f6": {
+  "id": "ALIO-b5e075bbf3f6",
+  "title": "지능형 AX 고도화 사업",
+  "org": "국민건강보험공단",
+  "demand_org": "국민건강보험공단",
+  "posted": "2026-12-03 00:00:00",
+  "close": "2026-12-15 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3605050",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3605050&type=title&pageNo=1",
+  "hash": "1107c6cff1",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-a3b05043bdca": {
+  "id": "ALIO-a3b05043bdca",
+  "title": "[입찰 재공고] IBK하남데이터센터 HW 2차 유지관리 (BLUEMAX) 2027 연장",
+  "org": "중소기업은행",
+  "demand_org": "중소기업은행",
+  "posted": "2026-12-01 00:00:00",
+  "close": "2026-12-08 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3603838",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3603838&type=title&pageNo=1",
+  "hash": "17e6733283",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-f7a1cdd85d3b": {
+  "id": "ALIO-f7a1cdd85d3b",
+  "title": "[G012606562](재공고)154KV이동용변압기(30MVAX3,송유풍냉식) 2BANK - 고장대비(대전세종충남)",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-11-25 00:00:00",
+  "close": "2026-12-08 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3601993",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601993&type=title&pageNo=1",
+  "hash": "e72b49abd7",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-0b59432410f7": {
+  "id": "ALIO-0b59432410f7",
+  "title": "[재공고] 광주AX 현장 전기안전 계측장치 구매(자재)",
+  "org": "한전KDN",
+  "demand_org": "한전KDN",
+  "posted": "2026-11-25 00:00:00",
+  "close": "2026-12-01 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3601982",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601982&type=title&pageNo=1",
+  "hash": "9be76555bd",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-c0df71dfe168": {
+  "id": "ALIO-c0df71dfe168",
+  "title": "[경쟁입찰] 한전KDN型 중소기업 AXDX 상생협력 연구개발 용역",
+  "org": "한전KDN",
+  "demand_org": "한전KDN",
+  "posted": "2026-11-25 00:00:00",
+  "close": "2027-01-05 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3601976",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601976&type=title&pageNo=1",
+  "hash": "623346147c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-fbc3646e1015": {
+  "id": "ALIO-fbc3646e1015",
+  "title": "AX-Ready 서버 및 서버보안솔루션 구매(재공고)",
+  "org": "분당서울대학교병원",
+  "demand_org": "분당서울대학교병원",
+  "posted": "2026-11-25 00:00:00",
+  "close": "",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3601747",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3601747&type=title&pageNo=1",
+  "hash": "8aa555c1fe",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-a9e0598e83fd": {
+  "id": "ALIO-a9e0598e83fd",
+  "title": "지능형 AX 고도화 사업 개인정보 영향평가 용역",
+  "org": "국민건강보험공단",
+  "demand_org": "국민건강보험공단",
+  "posted": "2026-11-23 00:00:00",
+  "close": "2026-12-07 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3600776",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600776&type=title&pageNo=1",
+  "hash": "ee14383184",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-66b3dbbdcf59": {
+  "id": "ALIO-66b3dbbdcf59",
+  "title": "포항국가산단 AX 마스터플랜 수립 연구용역",
+  "org": "한국산업단지공단",
+  "demand_org": "한국산업단지공단",
+  "posted": "2026-11-23 00:00:00",
+  "close": "2026-12-08 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3600378",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600378&type=title&pageNo=1",
+  "hash": "52c732edf4",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-acb051b07679": {
+  "id": "ALIO-acb051b07679",
+  "title": "[입찰공고] IBK하남데이터센터 HW 2차 유지관리 (BLUEMAX) 2027 연장",
+  "org": "중소기업은행",
+  "demand_org": "중소기업은행",
+  "posted": "2026-11-20 00:00:00",
+  "close": "2026-11-30 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3600188",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3600188&type=title&pageNo=1",
+  "hash": "67126b8ee9",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-73b1e19fe641": {
+  "id": "ALIO-73b1e19fe641",
+  "title": "AX-Ready 서버 및 서버보안솔루션 구매",
+  "org": "분당서울대학교병원",
+  "demand_org": "분당서울대학교병원",
+  "posted": "2026-11-17 00:00:00",
+  "close": "",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3598521",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598521&type=title&pageNo=1",
+  "hash": "9cf0361115",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-0077c2d3137a": {
+  "id": "ALIO-0077c2d3137a",
+  "title": "[경쟁입찰] 광주AX 현장 전기안전 계측장치 구매(자재)",
+  "org": "한전KDN",
+  "demand_org": "한전KDN",
+  "posted": "2026-11-16 00:00:00",
+  "close": "2026-11-24 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3598137",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598137&type=title&pageNo=1",
+  "hash": "9e88a75711",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-184b9218ece7": {
+  "id": "ALIO-184b9218ece7",
+  "title": "청주 AX 마스터플랜 수립 연구용역",
+  "org": "한국산업단지공단",
+  "demand_org": "한국산업단지공단",
+  "posted": "2026-11-11 00:00:00",
+  "close": "2026-11-24 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596324",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596324&type=title&pageNo=1",
+  "hash": "1e581d150d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-3bd303618213": {
+  "id": "ALIO-3bd303618213",
+  "title": "「AI 특화병원 AX Ready 시범사업」 전산장비 구매",
+  "org": "국립중앙의료원",
+  "demand_org": "국립중앙의료원",
+  "posted": "2026-11-11 00:00:00",
+  "close": "2026-11-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596303",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596303&type=title&pageNo=1",
+  "hash": "dbf639917c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-fcedea9db477": {
+  "id": "ALIO-fcedea9db477",
+  "title": "국가 농업AX플랫폼 사업법인 성과관리(KPI) 체계 수립 용역",
+  "org": "한국농어촌공사",
+  "demand_org": "한국농어촌공사",
+  "posted": "2026-11-11 00:00:00",
+  "close": "2026-11-11 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596253",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596253&type=title&pageNo=1",
+  "hash": "584f0e953f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-ccad3cd40e15": {
+  "id": "ALIO-ccad3cd40e15",
+  "title": "[G012606299]고효율전력용변압기(15/20MVAX3,식물유,IED포함) 1Bank -동제주(#2)S/S",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-12-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596199",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596199&type=title&pageNo=1",
+  "hash": "fe9dcb0d4c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-da36f38838c0": {
+  "id": "ALIO-da36f38838c0",
+  "title": "[G012606298]고효율전력용변압기(15/20MVAX3,식물유,IED포함) 1Bank -동제주(#1)S/S",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-12-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596198",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596198&type=title&pageNo=1",
+  "hash": "f82043bf5d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-75283795d698": {
+  "id": "ALIO-75283795d698",
+  "title": "[G012606297]고효율전력용변압기(15/20MVAX3,식물유,IED포함) 1Bank -장유S/S",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-12-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596197",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596197&type=title&pageNo=1",
+  "hash": "3d79abdb9f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-4207b2b0df40": {
+  "id": "ALIO-4207b2b0df40",
+  "title": "[G012606296]고효율전력용변압기(15/20MVAX3,식물유,IED포함) 1Bank -명장S/S",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-12-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596196",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596196&type=title&pageNo=1",
+  "hash": "9f66300ee8",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-9818bb444ae8": {
+  "id": "ALIO-9818bb444ae8",
+  "title": "[G012606295]고효율전력용변압기(15/20MVAX3,식물유,IED포함) 1Bank -신평S/S",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-12-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596195",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596195&type=title&pageNo=1",
+  "hash": "c43a7a8d9d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-a2d04fab396c": {
+  "id": "ALIO-a2d04fab396c",
+  "title": "[G012606293]고효율전력용변압기(15/20MVAX3,식물유,IED미포함) 1Bank -미남S/S",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-12-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596194",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596194&type=title&pageNo=1",
+  "hash": "0d832414bd",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-151941ff2745": {
+  "id": "ALIO-151941ff2745",
+  "title": "[G012606292]고효율전력용변압기(15/20MVAX3,식물유,IED미포함) 1Bank -서창(#3)S/S",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-12-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596193",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596193&type=title&pageNo=1",
+  "hash": "cb1f21aa90",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-d1b964728c70": {
+  "id": "ALIO-d1b964728c70",
+  "title": "[G012606291]고효율전력용변압기(15/20MVAX3,식물유,IED포함) 1Bank -서창(#2)S/S",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-12-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596192",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596192&type=title&pageNo=1",
+  "hash": "ea625d9ff8",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-f5631edd61cf": {
+  "id": "ALIO-f5631edd61cf",
+  "title": "[G012606290]고효율전력용변압기(15/20MVAX3,식물유,IED포함) 1Bank -구포S/S",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-12-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596191",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596191&type=title&pageNo=1",
+  "hash": "008ae4cbc5",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-a6c0de518b46": {
+  "id": "ALIO-a6c0de518b46",
+  "title": "[G012606289]고효율전력용변압기(15/20MVAX3,식물유,IED미포함) 1Bank -내당S/S",
+  "org": "한국전력공사",
+  "demand_org": "한국전력공사",
+  "posted": "2026-11-10 00:00:00",
+  "close": "2026-12-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3596190",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3596190&type=title&pageNo=1",
+  "hash": "4edf99073e",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "ALIO-33d3f3dbc4ee": {
+  "id": "ALIO-33d3f3dbc4ee",
+  "title": "Agentic AI 기반 구축 및 생성형 AI 고도화 감리 용역",
+  "org": "한국가스공사",
+  "demand_org": "한국가스공사",
+  "posted": "2026-12-10 00:00:00",
+  "close": "2027-01-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3607212",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3607212&type=title&pageNo=1",
+  "hash": "3e4139ca3b",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-24b9d12aa7e3": {
+  "id": "ALIO-24b9d12aa7e3",
+  "title": "생성형 AI API 이용 크레딧",
+  "org": "한국기술교육대학교",
+  "demand_org": "한국기술교육대학교",
+  "posted": "2026-11-30 00:00:00",
+  "close": "2026-12-08 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3603274",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3603274&type=title&pageNo=1",
+  "hash": "60bc96e6e1",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-2e709bb05be4": {
+  "id": "ALIO-2e709bb05be4",
+  "title": "[E26S141000]한수원형 생성형AI 기반 N2SF 도입 컨설팅 및 PoC 용역",
+  "org": "한국수력원자력(주)",
+  "demand_org": "한국수력원자력(주)",
+  "posted": "2026-11-27 00:00:00",
+  "close": "2026-12-18 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3602807",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3602807&type=title&pageNo=1",
+  "hash": "a219db9d2e",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-e3a8f785b70c": {
+  "id": "ALIO-e3a8f785b70c",
+  "title": "생성형 AI 플랫폼 기반 국산 AI 반도체 NPU 서버 구매",
+  "org": "한국산업단지공단",
+  "demand_org": "한국산업단지공단",
+  "posted": "2026-11-18 00:00:00",
+  "close": "2026-11-24 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3598963",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3598963&type=title&pageNo=1",
+  "hash": "efacce273c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-158b4e8ad0e5": {
+  "id": "ALIO-158b4e8ad0e5",
+  "title": "거대 생성형 모델 학습용 GPU Server 구매(재공고)",
+  "org": "대구경북과학기술원",
+  "demand_org": "대구경북과학기술원",
+  "posted": "2026-10-30 00:00:00",
+  "close": "2026-11-04 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3591763",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3591763&type=title&pageNo=1",
+  "hash": "393301bb05",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-d6d71b875299": {
+  "id": "ALIO-d6d71b875299",
+  "title": "거대 생성형 모델 학습용 GPU Server 구매",
+  "org": "대구경북과학기술원",
+  "demand_org": "대구경북과학기술원",
+  "posted": "2026-10-20 00:00:00",
+  "close": "2026-10-28 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3587821",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3587821&type=title&pageNo=1",
+  "hash": "e9ef6de744",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-acf0bdb2ebf6": {
+  "id": "ALIO-acf0bdb2ebf6",
+  "title": "생성형 AI 기반 사이버 위협정보 수집?분석을 위한 기자재 구매",
+  "org": "한국인터넷진흥원",
+  "demand_org": "한국인터넷진흥원",
+  "posted": "2026-10-13 00:00:00",
+  "close": "2026-10-23 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3585128",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3585128&type=title&pageNo=1",
+  "hash": "e41fa50db3",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-d3c117c93893": {
+  "id": "ALIO-d3c117c93893",
+  "title": "(수정) (재공고) 기술평가 업무 지원을 위한 생성형 AI 구독 서비스 도입",
+  "org": "기술보증기금",
+  "demand_org": "기술보증기금",
+  "posted": "2026-10-13 00:00:00",
+  "close": "2026-10-26 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3584970",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3584970&type=title&pageNo=1",
+  "hash": "1698f78c8d",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-cf18474ffa48": {
+  "id": "ALIO-cf18474ffa48",
+  "title": "생성형AI 통합 학습지원 플랫폼 토큰",
+  "org": "한국기술교육대학교",
+  "demand_org": "한국기술교육대학교",
+  "posted": "2026-10-12 00:00:00",
+  "close": "2026-10-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3584635",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3584635&type=title&pageNo=1",
+  "hash": "181eec5e9c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-321bf654def7": {
+  "id": "ALIO-321bf654def7",
+  "title": "K-LXP 생성형 AI 이용자원 통합 공급 및 관리 용역",
+  "org": "한국기술교육대학교",
+  "demand_org": "한국기술교육대학교",
+  "posted": "2026-10-08 00:00:00",
+  "close": "2026-10-19 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3584370",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3584370&type=title&pageNo=1",
+  "hash": "942fe9486e",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-ee6b3986f25a": {
+  "id": "ALIO-ee6b3986f25a",
+  "title": "Agentic AI 기반 구축 및 생성형 AI 고도화",
+  "org": "한국가스공사",
+  "demand_org": "한국가스공사",
+  "posted": "2026-10-07 00:00:00",
+  "close": "2026-10-28 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3583689",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3583689&type=title&pageNo=1",
+  "hash": "7ecd69b677",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-8aedd1d436d9": {
+  "id": "ALIO-8aedd1d436d9",
+  "title": "[나라장터 제3자단가계약] 생성형 AI 워크플랫폼 크레딧 추가 구매",
+  "org": "한국전력기술주식회사",
+  "demand_org": "한국전력기술주식회사",
+  "posted": "2026-10-07 00:00:00",
+  "close": "2026-10-07 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3583520",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3583520&type=title&pageNo=1",
+  "hash": "b04d307d6a",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-927cef000f62": {
+  "id": "ALIO-927cef000f62",
+  "title": "생성형 AI 기반 직업상담 Case Workflow 실무’ 보수교육 교과목 개발",
+  "org": "한국기술교육대학교",
+  "demand_org": "한국기술교육대학교",
+  "posted": "2026-10-06 00:00:00",
+  "close": "2026-10-19 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3583192",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3583192&type=title&pageNo=1",
+  "hash": "74b23d8c56",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "생성형"
+  ]
+ },
+ "ALIO-d46a0d5f1cee": {
+  "id": "ALIO-d46a0d5f1cee",
+  "title": "AI 인프라 및 생성형 AI 구축 사업",
+  "org": "신용보증재단중앙회",
+  "demand_org": "신용보증재단중앙회",
+  "posted": "2026-10-06 00:00:00",
+  "close": "2026-11-03 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3583031",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3583031&type=title&pageNo=1",
+  "hash": "3b921fdbe0",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-d28ef91b426b": {
+  "id": "ALIO-d28ef91b426b",
+  "title": "[사전규격공개] 생성형 AI 기반 사이버 위협정보 수집ㆍ분석을 위한 기자재 구매",
+  "org": "한국인터넷진흥원",
+  "demand_org": "한국인터넷진흥원",
+  "posted": "2026-10-13 00:00:00",
+  "close": "2026-10-07 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3582173",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3582173&type=title&pageNo=1",
+  "hash": "ec446c361e",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-4281d5556627": {
+  "id": "ALIO-4281d5556627",
+  "title": "(수정) 기술평가 업무 지원을 위한 생성형 AI 구독 서비스 도입",
+  "org": "기술보증기금",
+  "demand_org": "기술보증기금",
+  "posted": "2026-09-28 00:00:00",
+  "close": "2026-10-12 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3580452",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3580452&type=title&pageNo=1",
+  "hash": "6150f1d279",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "생성형"
+  ]
+ },
+ "ALIO-a865ce3fe7fe": {
+  "id": "ALIO-a865ce3fe7fe",
+  "title": "생성형 AI 플랫폼 구축 및 AX 개발 사업",
+  "org": "한국석유공사",
+  "demand_org": "한국석유공사",
+  "posted": "2026-09-22 00:00:00",
+  "close": "2026-10-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3579820",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3579820&type=title&pageNo=1",
+  "hash": "fae39ec06b",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX",
+   "생성형"
+  ]
+ },
+ "ALIO-d063f860046d": {
+  "id": "ALIO-d063f860046d",
+  "title": "생성형 AI 플랫폼 구축 및 AX 개발 사업 감리용역",
+  "org": "한국석유공사",
+  "demand_org": "한국석유공사",
+  "posted": "2026-09-14 00:00:00",
+  "close": "2026-10-27 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3576698",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3576698&type=title&pageNo=1",
+  "hash": "e936fd511c",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "AX",
+   "생성형"
+  ]
+ },
+ "ALIO-ce7b7e7dbee5": {
+  "id": "ALIO-ce7b7e7dbee5",
+  "title": "(긴급) 라오스 공무원 디지털 역량강화를 위한 국립 D-HRD센터 설립사업 PMC 용역",
+  "org": "한국국제협력단",
+  "demand_org": "한국국제협력단",
+  "posted": "2026-09-03 00:00:00",
+  "close": "2026-09-14 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3573549",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3573549&type=title&pageNo=1",
+  "hash": "2846dcbdcd",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화",
+   "디지털 역량"
+  ]
+ },
+ "ALIO-c2a6bf7911d7": {
+  "id": "ALIO-c2a6bf7911d7",
+  "title": "라오스 공무원 디지털 역량강화를 위한 국립 D-HRD센터 설립사업 PMC 용역",
+  "org": "한국국제협력단",
+  "demand_org": "한국국제협력단",
+  "posted": "2026-09-02 00:00:00",
+  "close": "2026-08-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3573453",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3573453&type=title&pageNo=1",
+  "hash": "740975dce9",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화",
+   "디지털 역량"
+  ]
+ },
+ "ALIO-f62a6c03b91e": {
+  "id": "ALIO-f62a6c03b91e",
+  "title": "피지 여성의 사회경제적 참여 증진을 위한 디지털 역량강화 사업  PMC 용역",
+  "org": "한국국제협력단",
+  "demand_org": "한국국제협력단",
+  "posted": "2026-09-02 00:00:00",
+  "close": "2026-10-13 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3573081",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3573081&type=title&pageNo=1",
+  "hash": "08b2720fe8",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화",
+   "디지털 역량"
+  ]
+ },
+ "ALIO-4638e018dd43": {
+  "id": "ALIO-4638e018dd43",
+  "title": "세네갈 AI 전환 센터 구축을 통한 디지털 역량 강화 사업 PMC 용역",
+  "org": "한국국제협력단",
+  "demand_org": "한국국제협력단",
+  "posted": "2026-08-31 00:00:00",
+  "close": "2026-10-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3572302",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3572302&type=title&pageNo=1",
+  "hash": "f24f117e71",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "디지털 역량"
+  ]
+ },
+ "ALIO-85706dfb0519": {
+  "id": "ALIO-85706dfb0519",
+  "title": "한국어 교원 디지털 역량 강화 콘텐츠 개발",
+  "org": "세종학당재단",
+  "demand_org": "세종학당재단",
+  "posted": "2026-08-24 00:00:00",
+  "close": "2026-09-08 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3569906",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3569906&type=title&pageNo=1",
+  "hash": "837c22a067",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "디지털 역량"
+  ]
+ },
+ "ALIO-a5bb7bd2db95": {
+  "id": "ALIO-a5bb7bd2db95",
+  "title": "라오스 공무원 디지털 역량강화를 위한 국립 D-HRD센터 설립사업 PMC 용역",
+  "org": "한국국제협력단",
+  "demand_org": "한국국제협력단",
+  "posted": "2026-07-10 00:00:00",
+  "close": "2026-08-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3555018",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3555018&type=title&pageNo=1",
+  "hash": "740975dce9",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화",
+   "디지털 역량"
+  ]
+ },
+ "ALIO-9226d1bcea29": {
+  "id": "ALIO-9226d1bcea29",
+  "title": "AI·디지털 역량 인증체제 도입을 위한 해외사례 연구",
+  "org": "국가평생교육진흥원",
+  "demand_org": "국가평생교육진흥원",
+  "posted": "2026-06-05 00:00:00",
+  "close": "2026-06-16 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3541552",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3541552&type=title&pageNo=1",
+  "hash": "dc725a6f8b",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "디지털 역량"
+  ]
+ },
+ "ALIO-461c1704bbf7": {
+  "id": "ALIO-461c1704bbf7",
+  "title": "2026년 A I디지털 역량교육 운영지원",
+  "org": "한국지능정보사회진흥원",
+  "demand_org": "한국지능정보사회진흥원",
+  "posted": "2026-04-20 00:00:00",
+  "close": "2026-05-08 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3518554",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3518554&type=title&pageNo=1",
+  "hash": "698e9066bd",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "디지털 역량"
+  ]
+ },
+ "ALIO-537516c837c0": {
+  "id": "ALIO-537516c837c0",
+  "title": "2026 여행업계 종사자 디지털 역량강화 오프라인 교육",
+  "org": "한국관광공사",
+  "demand_org": "한국관광공사",
+  "posted": "2026-02-05 00:00:00",
+  "close": "2026-03-20 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3487550",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3487550&type=title&pageNo=1",
+  "hash": "f45fa70b8f",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "교육",
+   "역량강화",
+   "디지털 역량"
+  ]
+ },
+ "ALIO-442fc2eeb10b": {
+  "id": "ALIO-442fc2eeb10b",
+  "title": "(수정) [국제] 코트디부아르 공공행정 혁신 및 공무원 디지털 역량강화사업 (2025-2028/1,000만불) PMC 용역",
+  "org": "한국국제협력단",
+  "demand_org": "한국국제협력단",
+  "posted": "2025-09-17 00:00:00",
+  "close": "2025-11-10 23:59:59",
+  "budget": "",
+  "source": "알리오",
+  "seq": "3449877",
+  "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3449877&type=title&pageNo=1",
+  "hash": "e1d09ef228",
+  "first_seen": "2026-12-16",
+  "keywords": [
+   "역량강화",
+   "디지털 역량"
   ]
  }
 }
