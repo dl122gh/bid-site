@@ -220,6 +220,8 @@ tbody tr[data-id]:focus-visible{outline:2px solid var(--blue);outline-offset:-2p
 .cat:hover{border-color:#d2bdf7}
 .cat[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
 .cat.zero:not([aria-pressed=true]){opacity:.5}
+.dpn{display:inline-block;margin-left:6px;background:#f1f5f9;color:#475569;border:1px solid #d5d9e0;font-size:10.5px;font-weight:700;padding:0 6px;border-radius:6px;vertical-align:middle}
+.dlist{margin:10px 0 0;font-size:12.5px;color:var(--mute)}.dlist a{margin-right:10px;white-space:nowrap}
 .chg{display:inline-block;background:var(--amber-soft);color:var(--amber);border:1px solid #fde68a;font-size:10.5px;font-weight:700;padding:0 6px;border-radius:6px;margin-right:6px;vertical-align:1px}
 .dwarn{margin-top:8px;color:var(--amber);font-weight:600;font-size:13px}
 .meta{align-items:center;gap:8px 16px;flex-wrap:wrap}
@@ -242,6 +244,7 @@ tbody tr[data-id]:focus-visible{outline:2px solid var(--blue);outline-offset:-2p
   <div class="sec">목록에서 수집한 근거</div><p class="sech">목록에 표시된 값이며, 원문·첨부파일 검토 결과는 아닙니다.</p>
   <div class="dg" id="dG"></div>
   <div class="dwarn" id="dChg" hidden></div>
+  <div class="dlist" id="dDup" hidden></div>
   <div class="dfoot"><span id="dF"></span><span class="fl"><button class="link" id="dCopy" type="button" hidden>제목 복사</button><a id="dL" target="_blank" rel="noopener">목록의 공고 원문 ↗</a></span></div>
   <div class="sec">확인과 메모</div><p class="sech">직접 기록한 내용은 이 브라우저에만 저장됩니다.</p>
   <label class="chk"><input type="checkbox" id="dC"> 확인함</label>
@@ -854,7 +857,7 @@ let TODAY = "2026-12-16";
 const SAMPLE_TODAY = "2026-12-16";
 const AUTO_FETCH = true; /* true: 같은 폴더의 bids.json을 자동으로 읽음 (GitHub Pages용) */
 /* 제목에 아래 단어가 들어가면 기본으로 숨깁니다 (화면의 '제외 단어 숨김' 버튼으로 켜고 끔). 필요하면 이 목록을 고치세요. */
-const EXCLUDE = ["취소공고", "전기공사", "통신공사", "소방공사", "철거공사", "신축공사", "설치공사", "건립", "철거", "신축", "증축", "폐기물", "단체보험", "연수구", "세탁", "청소관리", "청소 용역"];
+const EXCLUDE = ["취소공고", "전기공사", "통신공사", "소방공사", "철거공사", "신축공사", "설치공사", "건립", "철거", "신축", "증축", "폐기물", "단체보험", "연수구", "세탁", "청소관리", "청소 용역", "청소용역"];
 /* 분야 분류: 공고 제목에 아래 단어가 들어 있으면 그 분야로 분류합니다 (한 공고가 여러 분야에 들어갈 수 있음). 단어는 자유롭게 고치세요. */
 const CATS = [
   ["신입·온보딩", ["신입", "신규직원", "입문", "온보딩", "신규임용"]],
@@ -948,7 +951,7 @@ function render() {
     const dd = d < 0 || d > 900 ? "" : `<span class="dd">${d === 0 ? "오늘 마감" : "D-" + d}</span>`;
     const nt = note(b.id);
     return `<tr data-id="${esc(b.id)}" tabindex="0" class="${s === "soon" ? "urgent" : ""} ${s === "end" ? "closed" : ""}">
-      <td class="nm">${b.posted === TODAY ? '<span class="nw">NEW</span>' : ""}${sbadges(b)}${isChg(b) ? '<span class="chg" title="이전에 본 내용과 달라졌습니다">변경됨</span>' : ""}${esc(b.title)}${(() => { const cs = catsOf(b).filter(c => c !== OTHER), ks = b.kw || []; return cs.length || ks.length ? `<span class="kts">${cs.map(c => `<span class="ct">${esc(c)}</span>`).join("")}${ks.map(k => `<span class="kt">${esc(k)}</span>`).join("")}</span>` : ""; })()}${nt.memo ? '<span class="mk" title="메모 있음">📝</span>' : ""}${nt.checked ? '<span class="mk ok" title="확인함">✓ 확인</span>' : ""}</td>
+      <td class="nm">${b.posted === TODAY ? '<span class="nw">NEW</span>' : ""}${sbadges(b)}${isChg(b) ? '<span class="chg" title="이전에 본 내용과 달라졌습니다">변경됨</span>' : ""}${esc(b.title)}${b.dups && b.dups.length ? `<span class="dpn" title="같은 제목의 정정·재공고를 하나로 합쳤습니다">${b.dups.length + 1}건</span>` : ""}${(() => { const cs = catsOf(b).filter(c => c !== OTHER), ks = b.kw || []; return cs.length || ks.length ? `<span class="kts">${cs.map(c => `<span class="ct">${esc(c)}</span>`).join("")}${ks.map(k => `<span class="kt">${esc(k)}</span>`).join("")}</span>` : ""; })()}${nt.memo ? '<span class="mk" title="메모 있음">📝</span>' : ""}${nt.checked ? '<span class="mk ok" title="확인함">✓ 확인</span>' : ""}</td>
       <td class="org" data-l="발주기관">${esc(b.org)}<small>${esc(b.type)}</small></td>
       <td class="dt" data-l="공고일">${b.posted}</td>
       <td class="dt" data-l="마감일">${b.deadline || "미정"}${dd}</td>
@@ -1023,6 +1026,8 @@ function openD(id) {
     cell("일치 키워드", b.kw && b.kw.length ? b.kw.map(esc).join(", ") : "-", "분야: " + esc(catsOf(b).join(", "))) +
     cell("출처", esc(srcs(b) || "-"), b.src2 ? "나라장터와 알리오에 같은 공고가 있어 하나로 합쳤습니다" : "");
   $("#dF").textContent = "출처: " + (srcs(b) || "-");
+  const dp = $("#dDup"); dp.hidden = !(b.dups && b.dups.length);
+  if (!dp.hidden) dp.innerHTML = "같은 제목의 공고 " + (b.dups.length + 1) + "건을 합쳤습니다 (정정·재공고일 수 있습니다): " + [{ posted: b.posted, url: b.url }, ...b.dups].map(x => /^https?:\/\//.test(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.posted)} ↗</a>` : esc(x.posted)).join(" ");
   const al = needCopy(b), L = $("#dL");
   L.href = al ? ALIO_LIST : b.url; L.textContent = al ? "알리오 목록 열기 ↗" : "목록의 공고 원문 ↗";
   if (al) L.dataset.copy = String(b.id); else delete L.dataset.copy;
@@ -1078,6 +1083,20 @@ function normalize(raw) {
   });
   const seen = new Set(); const uniq = out.filter(b => !seen.has(b.id) && seen.add(b.id));
   const tkey = t => nz(t).replace(/[\[\]()「」『』<>·,.\-_'"“”‘’]/g, "");
+  let same = 0;
+  { const grp = {}; uniq.forEach(b => (grp[b.source + "|" + tkey(b.title) + "|" + nz(b.org)] = grp[b.source + "|" + tkey(b.title) + "|" + nz(b.org)] || []).push(b));
+    const drop = new Set();
+    for (const g of Object.values(grp)) {
+      if (g.length < 2) continue;
+      g.sort((x, y) => d2n(y.posted) - d2n(x.posted) || String(y.id).localeCompare(String(x.id)));
+      let head = null;
+      for (const b of g) {
+        if (head && (d2n(head.posted) - d2n(b.posted)) / DAY <= 3) { (head.dups = head.dups || []).push({ id: b.id, url: b.url, posted: b.posted, deadline: b.deadline }); head.kw = [...new Set([...(head.kw || []), ...(b.kw || [])])]; drop.add(b.id); same++; }
+        else head = b;
+      }
+    }
+    if (drop.size) for (let i = uniq.length - 1; i >= 0; i--) if (drop.has(uniq[i].id)) uniq.splice(i, 1);
+  }
   const g2b = {}; uniq.forEach(b => { if (b.source !== "알리오") (g2b[tkey(b.title)] = g2b[tkey(b.title)] || []).push(b); });
   let merged = 0;
   for (let i = uniq.length - 1; i >= 0; i--) {
@@ -1087,7 +1106,7 @@ function normalize(raw) {
     m.src2 = "알리오"; m.kw = [...new Set([...(m.kw || []), ...(a.kw || [])])]; uniq.splice(i, 1); merged++;
   }
   uniq.forEach(b => { if (b.source === "알리오" && !/^https:\/\/www\.alio\.go\.kr\/occasional\/bidDtl\.do\?seq=\d+/.test(b.url)) b.url = ALIO_LIST; });
-  return { items: uniq, skip, at, merged };
+  return { items: uniq, skip, at, merged, same };
 }
 const loadJ = k => { try { return JSON.parse(localStorage.getItem(k) || "{}") || {}; } catch (e) { return {}; } };
 const saveJ = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
