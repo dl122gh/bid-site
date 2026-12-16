@@ -157,7 +157,7 @@ tr.urgent .dd{background:var(--red);color:#fff}
             <option value="price">추정가격 높은순</option>
             <option value="name">공고명 가나다순</option>
           </select>
-          <button class="chip" id="hideEx" type="button" aria-pressed="true">🚫 제외 단어 숨김</button>
+          <button class="chip" id="hideEx" type="button" aria-pressed="false">🚫 제외 단어 숨기기</button>
           <button class="chip" id="exView" type="button">제외 단어 보기</button>
           <button class="chip" id="todayOnly" type="button" aria-pressed="false">🆕 오늘 등록만</button>
           <button class="chip" id="urgent" type="button" aria-pressed="false">⏰ 마감 임박순</button>
@@ -895,7 +895,7 @@ const needCopy = b => b.source === "알리오" && b.url === ALIO_LIST; /* 공고
 const hit = (t, w) => /^[a-z]+$/i.test(w) ? new RegExp("(^|[^a-z])" + w.toLowerCase() + "([^a-z]|$)").test(String(t).toLowerCase()) : nz(t).includes(nz(w));
 const catsOf = b => b._c || (b._c = (() => { const c = CATS.filter(([, ws]) => ws.some(w => hit(b.title, w))).map(x => x[0]); return c.length ? c : [OTHER]; })());
 const PER = 20;
-let st = {hide:true, q:"", type:"", srcf:"", stf:"", sort:"posted", urgent:false, onlyFav:false, todayOnly:false, cat:"", page:1};
+let st = {hide:false, q:"", type:"", srcf:"", stf:"", sort:"posted", urgent:false, onlyFav:false, todayOnly:false, cat:"", page:1};
 let favs = new Set();
 try { favs = new Set(JSON.parse(localStorage.getItem("bidFavs") || "[]").map(String)); } catch(e) {}
 const saveFavs = () => { try { localStorage.setItem("bidFavs", JSON.stringify([...favs])); } catch(e) {} };
@@ -911,7 +911,7 @@ function summary() {
   $("#cToday").textContent = BIDS.filter(b => vis(b) && b.posted === TODAY && dleft(b) >= 0).length;
   $("#cSoon").textContent = BIDS.filter(b => vis(b) && dleft(b) >= 0 && dleft(b) <= 3).length;
   $("#cOpen").textContent = BIDS.filter(b => vis(b) && dleft(b) >= 0).length;
-  const hc = BIDS.filter(isEx).length; $("#hideEx").textContent = `🚫 제외 단어 숨김 (${hc}건)`; $("#hideEx").setAttribute("aria-pressed", st.hide);
+  const hc = BIDS.filter(isEx).length; $("#hideEx").textContent = `🚫 제외 단어 숨기기 (${hc}건)`; $("#hideEx").setAttribute("aria-pressed", st.hide);
   $("#cFav").textContent = BIDS.filter(b => favs.has(String(b.id))).length;
 }
 function list(skipCat) {
