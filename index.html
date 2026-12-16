@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>교육 입찰 공고</title>
-<meta name="claude:search" content="나라장터와 알리오의 공공기관·지자체 교육·연수·조직활성화 용역 입찰 공고를 매일 모아 보여 주는 교육 입찰 공고 화면입니다. 요약 카드, 검색·필터·정렬이 되는 공고 표, 관심 공고 별표 기능이 있으며 가상 샘플 데이터를 씁니다. 흰 배경에 청록 포인트의 깔끔한 업무 화면으로, 입찰 공고 모니터링 도구와 비슷합니다.">
+<meta name="claude:search" content="나라장터와 알리오의 공공기관·지자체 교육·연수·조직활성화 용역 입찰 공고를 매일 모아 보여 주는 교육 입찰 공고 화면입니다. 요약 카드, 검색·필터·정렬이 되는 공고 표, 관심 공고 별표 기능이 있으며 가상 샘플 데이터를 씁니다. 흰 배경에 보라 포인트의 깔끔한 업무 화면으로, 입찰 공고 모니터링 도구와 비슷합니다.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css">
 <style>
-:root{--navy:#10302f;--blue:#0f766e;--blue-soft:#e6f6f3;--ink:#111827;--mute:#6b7280;--faint:#9ca3af;--line:#e5e7eb;--bg:#f6f7f9;--card:#fff;--red:#dc2626;--red-soft:#fef2f2;--amber:#b45309;--amber-soft:#fffbeb;--green:#047857;--green-soft:#ecfdf5;--star:#f59e0b}
+:root{--navy:#2a1b4d;--blue:#6d28d9;--blue-soft:#f1eafe;--ink:#111827;--mute:#6b7280;--faint:#9ca3af;--line:#e5e7eb;--bg:#f6f7f9;--card:#fff;--red:#dc2626;--red-soft:#fef2f2;--amber:#b45309;--amber-soft:#fffbeb;--green:#047857;--green-soft:#ecfdf5;--star:#f59e0b}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 button,input,select{font:inherit;color:inherit}
 </style>
 </head>
-<body>
+<body class="locked">
 <style>
 .app{display:flex;min-height:100vh}
 .side{width:68px;flex:none;background:var(--navy);display:flex;flex-direction:column;align-items:center;padding:16px 0;gap:8px;position:sticky;top:0;height:100vh}
-.logo{width:36px;height:36px;border-radius:10px;letter-spacing:-.02em;background:#1b4a47;color:#9fe0d7;display:grid;place-items:center;font-weight:800;font-size:13px;margin-bottom:12px}
-.nav{display:flex;flex-direction:column;align-items:center;gap:4px;color:#8fbdb7;font-size:11px;font-weight:600;padding:6px 0;width:100%}
+.logo{width:36px;height:36px;border-radius:10px;letter-spacing:-.02em;background:#3d2a6b;color:#cdb8f5;display:grid;place-items:center;font-weight:800;font-size:13px;margin-bottom:12px}
+.nav{display:flex;flex-direction:column;align-items:center;gap:4px;color:#b3a3d6;font-size:11px;font-weight:600;padding:6px 0;width:100%}
 .nav .ic{width:38px;height:38px;border-radius:50%;background:var(--blue);display:grid;place-items:center;color:#fff}
 .nav span{color:#fff}
 .main{flex:1;min-width:0}
@@ -32,23 +32,22 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:12p
 </style>
 <div class="app">
   <aside class="side" aria-label="메뉴">
-    <div class="logo">교입</div>
-    <div class="nav"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></div><span>공고</span></div>
+        <div class="nav"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></div><span>공고</span></div>
   </aside>
   <div class="main">
     <header class="top">
       <div class="ttl">교육 입찰 공고<small>공공기관·지자체 교육 용역 모음</small></div>
-      <button class="link" id="guideBtn" type="button">수집 안내</button>
+      <span><button class="link" id="lockBtn" type="button" hidden>잠금</button><button class="link" id="guideBtn" type="button">수집 안내</button></span>
     </header>
     <div class="wrap">
 <style>
 .hero{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
 .eyebrow{display:inline-block;color:var(--blue);background:var(--blue-soft);font-weight:700;font-size:12px;letter-spacing:.04em;padding:4px 10px;border-radius:999px}
-.hero h1{margin:10px 0 4px;font-size:30px;line-height:1.25;letter-spacing:-.02em;font-weight:800}
+.hero h1{margin:0 0 4px;font-size:30px;line-height:1.25;letter-spacing:-.02em;font-weight:800}
 .hero p{margin:0;color:var(--mute)}
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;border:0;border-radius:12px;padding:10px 18px;font-weight:700;cursor:pointer}
-.btn:hover{background:#115e59}
-.btn.ghost{background:#fff;color:var(--blue);border:1px solid #99ddd2}
+.btn:hover{background:#5b21b6}
+.btn.ghost{background:#fff;color:var(--blue);border:1px solid #d2bdf7}
 .btn.ghost:hover{background:var(--blue-soft)}
 .acts{display:flex;gap:10px;flex-wrap:wrap}
 .src{color:var(--faint);font-size:12px;margin-top:14px;text-align:center}
@@ -60,7 +59,6 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:12p
       <div class="stale" id="stale" role="alert" hidden></div>
       <section class="hero">
         <div>
-          <span class="eyebrow">EDU BID NOTICE / 나라장터 · 알리오</span>
           <h1>오늘 올라온 교육 입찰 공고를 확인하세요.</h1>
           <p>교육 · 연수 · 조직활성화 용역</p>
         </div>
@@ -97,7 +95,7 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:12p
 .search input:focus,select:focus{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-soft)}
 select{height:38px;border:1px solid var(--line);border-radius:10px;padding:0 10px;background:#fff;outline:none;max-width:100%}
 .chip{height:38px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:0 14px;font-weight:600;cursor:pointer;color:var(--mute);display:inline-flex;align-items:center;gap:6px}
-.chip[aria-pressed=true]{background:var(--blue-soft);border-color:#99ddd2;color:var(--blue)}
+.chip[aria-pressed=true]{background:var(--blue-soft);border-color:#d2bdf7;color:var(--blue)}
 .meta{display:flex;justify-content:space-between;padding:10px 16px;color:var(--mute);font-size:12.5px;background:#fafbfc;border-bottom:1px solid var(--line)}
 .meta b{color:var(--ink)}
 .tw{overflow-x:auto}
@@ -105,14 +103,14 @@ table{width:100%;border-collapse:collapse;min-width:960px}
 th{position:sticky;top:0;text-align:left;font-size:12px;color:var(--mute);font-weight:600;padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap;background:#fff}
 td{padding:12px;border-bottom:1px solid #f0f1f3;vertical-align:middle}
 tr:last-child td{border-bottom:0}
-tbody tr:hover{background:#f7fcfb}
+tbody tr:hover{background:#fbf9ff}
 tr.urgent{background:var(--red-soft)}
 tr.urgent:hover{background:#fee9e9}
 tr.urgent td:first-child{box-shadow:inset 3px 0 0 var(--red)}
 tr.closed td{color:var(--faint)}
 .nm{font-weight:600;min-width:260px}
 .sb{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:6px;margin-right:6px;vertical-align:1px;white-space:nowrap}
-.sb.na{background:#eef2ff;color:#3730a3}
+.sb.na{background:#e0f2fe;color:#075985}
 .sb.al{background:#ecfdf5;color:#047857}
 tr.closed .sb{opacity:.6}
 .nm .nw{display:inline-block;background:var(--blue);color:#fff;font-size:10px;font-weight:700;padding:1px 6px;border-radius:6px;margin-right:6px;vertical-align:1px}
@@ -181,7 +179,7 @@ tbody tr[data-id]:focus-visible{outline:2px solid var(--blue);outline-offset:-2p
 .dm{background:#fff;border-radius:18px;max-width:780px;width:100%;padding:26px 28px;box-shadow:0 24px 70px rgba(0,0,0,.28);position:relative;margin:auto}
 .dm h2{margin:0 40px 4px 0;font-size:22px;line-height:1.35;letter-spacing:-.01em}
 .dm .dsub{color:var(--mute);font-size:14px}
-.dx{position:absolute;top:16px;right:16px;width:34px;height:34px;border:2px solid #5eb8ac;border-radius:8px;background:#fff;cursor:pointer;font-size:18px;line-height:1;color:#374151}
+.dx{position:absolute;top:16px;right:16px;width:34px;height:34px;border:2px solid #a78bfa;border-radius:8px;background:#fff;cursor:pointer;font-size:18px;line-height:1;color:#374151}
 .stbox{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:18px 0 22px;padding:16px 18px;border-radius:12px;border:1px solid}
 .stbox span{font-size:14px}.stbox b{font-size:17px;white-space:nowrap}
 .stbox.run{background:var(--green-soft);border-color:#a7f3d0;color:var(--green)}
@@ -212,7 +210,7 @@ tbody tr[data-id]:focus-visible{outline:2px solid var(--blue);outline-offset:-2p
 .cats{display:flex;flex-wrap:wrap;gap:8px;padding:14px 16px 0}
 .cat{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-weight:600;cursor:pointer;color:var(--mute)}
 .cat small{margin-left:5px;font-weight:600;opacity:.65}
-.cat:hover{border-color:#99ddd2}
+.cat:hover{border-color:#d2bdf7}
 .cat[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
 .cat.zero:not([aria-pressed=true]){opacity:.5}
 .chg{display:inline-block;background:var(--amber-soft);color:var(--amber);border:1px solid #fde68a;font-size:10.5px;font-weight:700;padding:0 6px;border-radius:6px;margin-right:6px;vertical-align:1px}
@@ -277,6 +275,27 @@ tbody tr[data-id]:focus-visible{outline:2px solid var(--blue);outline-offset:-2p
   </ul>
   <button class="btn" id="ovClose" type="button">닫기</button>
 </div></div>
+<style>
+body.locked{background:var(--navy)}
+body.locked .app,body.locked .dov,body.locked .ov{display:none!important}
+.gate{position:fixed;inset:0;background:var(--navy);display:grid;place-items:center;z-index:100;padding:16px}
+.gate[hidden]{display:none}
+.gbox{background:#fff;border-radius:18px;padding:30px 28px 26px;width:min(380px,100%);box-shadow:0 24px 70px rgba(0,0,0,.3);text-align:center}
+.glogo{width:44px;height:44px;border-radius:12px;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800;margin:0 auto 14px}
+.gbox h2{margin:0 0 4px;font-size:20px}.gbox p{margin:0 0 16px;color:var(--mute)}
+.gbox input[type=password]{width:100%;height:44px;border:1px solid var(--line);border-radius:10px;padding:0 14px;font-size:16px;text-align:center;letter-spacing:.2em;outline:none}
+.gbox input[type=password]:focus{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-soft)}
+.gkeep{display:flex;align-items:center;justify-content:center;gap:8px;margin:14px 0;color:var(--mute);font-size:13px}
+.gbox .btn{width:100%;justify-content:center}
+.gerr{min-height:20px;margin-top:10px;color:var(--red);font-weight:600;font-size:13px}
+</style>
+<div class="gate" id="gate" hidden><form class="gbox" id="gform" autocomplete="off">
+  <div class="glogo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h2>교육 입찰 공고</h2><p>암호를 입력하세요.</p>
+  <input id="gpw" type="password" autocomplete="off" aria-label="암호" autofocus>
+  <label class="gkeep"><input type="checkbox" id="gkeep" checked> 7일 동안 다시 묻지 않기</label>
+  <button class="btn" id="gbtn" type="submit">들어가기</button>
+  <div class="gerr" id="gerr" role="alert"></div>
+</form></div>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -826,6 +845,8 @@ const CATS = [
 ];
 const OTHER = "기타";
 const INITIAL_COLLECTED = "2026-12-16 09:10:00";
+const GATE = true; /* true: 입장 암호 사용 (GitHub Pages용) */
+const PW_SALT = "bidnotice-v1", PW_ITER = 20000, PW_HASH = "ac93cf5c739ab7632c20c487e79cd5d76eacaebf4ca473ae9b5e0d489cdd72c7";
 const ALIO_LIST = "https://www.alio.go.kr/occasional/bidList.do";
 const STALE_HOURS = 48; /* 마지막 수집이 이 시간보다 오래되면 경고 배너 */
 let source = "sample"; /* sample | upload | auto */
@@ -1129,12 +1150,58 @@ $("#ovClose").addEventListener("click", closeG);
 $("#ov").addEventListener("click", e => { if (e.target.id === "ov") closeG(); });
 document.addEventListener("keydown", e => { if (e.key === "Escape") { closeD(); closeG(); } });
 
-$("#cLast").textContent = INITIAL_COLLECTED;
-buildTypes(); render(); srcLine();
-(async () => {
-  if (AUTO_FETCH && await fetchAuto()) return;
-  try { const s = JSON.parse(localStorage.getItem("bidData") || "null"); if (s && s.items && s.items.length) useData(s.items, s.collected, "upload"); } catch (e) {}
-})();
+/* ===== 입장 암호 ===== */
+const SK = (() => { const P = []; for (let n = 2; P.length < 64; n++) if (P.every(p => n % p)) P.push(n); return { K: P.map(p => Math.floor((Math.cbrt(p) % 1) * 2 ** 32)), H: P.slice(0, 8).map(p => Math.floor((Math.sqrt(p) % 1) * 2 ** 32)) }; })();
+function sha256hex(str) {
+  const m = new TextEncoder().encode(str), l = m.length, n = ((l + 9 + 63) >> 6) << 6, bt = new Uint8Array(n); bt.set(m); bt[l] = 0x80;
+  const dv = new DataView(bt.buffer); dv.setUint32(n - 8, Math.floor(l * 8 / 2 ** 32)); dv.setUint32(n - 4, (l * 8) >>> 0);
+  let h = SK.H.slice(); const w = new Uint32Array(64), rr = (x, k) => (x >>> k) | (x << (32 - k));
+  for (let o = 0; o < n; o += 64) {
+    for (let i = 0; i < 16; i++) w[i] = dv.getUint32(o + i * 4);
+    for (let i = 16; i < 64; i++) { const a = w[i - 15], c = w[i - 2]; w[i] = (w[i - 16] + (rr(a, 7) ^ rr(a, 18) ^ (a >>> 3)) + w[i - 7] + (rr(c, 17) ^ rr(c, 19) ^ (c >>> 10))) >>> 0; }
+    let [a, b, c, d, e, f, g, hh] = h;
+    for (let i = 0; i < 64; i++) {
+      const t1 = (hh + (rr(e, 6) ^ rr(e, 11) ^ rr(e, 25)) + ((e & f) ^ (~e & g)) + SK.K[i] + w[i]) >>> 0, t2 = ((rr(a, 2) ^ rr(a, 13) ^ rr(a, 22)) + ((a & b) ^ (a & c) ^ (b & c))) >>> 0;
+      hh = g; g = f; f = e; e = (d + t1) >>> 0; d = c; c = b; b = a; a = (t1 + t2) >>> 0;
+    }
+    h = [a, b, c, d, e, f, g, hh].map((v, i) => (h[i] + v) >>> 0);
+  }
+  return h.map(v => v.toString(16).padStart(8, "0")).join("");
+}
+const pwHash = pw => { let h = pw; for (let i = 0; i < PW_ITER; i++) h = sha256hex(PW_SALT + h); return h; };
+const authTag = PW_HASH.slice(0, 16);
+function authed() {
+  try { const j = JSON.parse(localStorage.getItem("bidAuth") || "null"); if (j && j.t === authTag && j.until > Date.now()) return true; } catch (e) {}
+  try { return sessionStorage.getItem("bidAuthS") === authTag; } catch (e) {}
+  return false;
+}
+function setAuth(keep) {
+  try { sessionStorage.setItem("bidAuthS", authTag); } catch (e) {}
+  if (keep) { try { localStorage.setItem("bidAuth", JSON.stringify({ t: authTag, until: Date.now() + 7 * DAY })); } catch (e) {} }
+}
+function start() {
+  $("#cLast").textContent = INITIAL_COLLECTED;
+  buildTypes(); render(); srcLine();
+  (async () => {
+    if (AUTO_FETCH && await fetchAuto()) return;
+    try { const s = JSON.parse(localStorage.getItem("bidData") || "null"); if (s && s.items && s.items.length) useData(s.items, s.collected, "upload"); } catch (e) {}
+  })();
+}
+if (!GATE || authed()) { document.body.classList.remove("locked"); if (GATE) $("#lockBtn").hidden = false; start(); }
+else {
+  const gate = $("#gate"); gate.hidden = false; let fails = 0, until = 0; setTimeout(() => $("#gpw").focus(), 50);
+  $("#gform").addEventListener("submit", e => {
+    e.preventDefault(); const err = $("#gerr");
+    if (Date.now() < until) { err.textContent = `잠시 후 다시 시도해 주세요 (${Math.ceil((until - Date.now()) / 1000)}초)`; return; }
+    const btn = $("#gbtn"); btn.disabled = true; err.textContent = "";
+    setTimeout(() => {
+      const ok = pwHash($("#gpw").value) === PW_HASH; btn.disabled = false;
+      if (ok) { setAuth($("#gkeep").checked); gate.hidden = true; document.body.classList.remove("locked"); $("#lockBtn").hidden = false; $("#gpw").value = ""; start(); }
+      else { fails++; $("#gpw").value = ""; $("#gpw").focus(); if (fails >= 5) { fails = 0; until = Date.now() + 30000; err.textContent = "5번 틀렸습니다. 30초 뒤에 다시 시도해 주세요"; } else err.textContent = "암호가 맞지 않습니다"; }
+    }, 30);
+  });
+}
+$("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("bidAuth"); sessionStorage.removeItem("bidAuthS"); } catch (e) {} location.reload(); });
 </script>
 </body>
 </html>
