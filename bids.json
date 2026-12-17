@@ -3235,10 +3235,10 @@
   "org": "한국국제협력단",
   "demand_org": "한국국제협력단",
   "posted": "2026-12-14 16:56:14",
-  "close": "2026-12-17 16:00:00",
+  "close": "2026-12-17 15:30:00",
   "budget": "953065027",
   "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01902379&bidPbancOrd=000",
-  "hash": "956d078cee",
+  "hash": "8ce54fc11d",
   "first_seen": "2026-12-16",
   "keywords": [
    "역량강화"
@@ -12984,6 +12984,399 @@
   "seq": "3609490",
   "url": "https://www.alio.go.kr/occasional/bidDtl.do?seq=3609490&type=title&pageNo=1",
   "hash": "4188d1b2c7",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "R26BK01910589-000": {
+  "id": "R26BK01910589-000",
+  "title": "2027년 중앙교육연수원 기숙사 침구류 세탁 용역",
+  "org": "교육부 중앙교육연수원",
+  "demand_org": "교육부 중앙교육연수원",
+  "posted": "2026-12-17 09:32:18",
+  "close": "2026-12-23 10:00:00",
+  "budget": "95761000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910589&bidPbancOrd=000",
+  "hash": "caa497767d",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육",
+   "연수"
+  ]
+ },
+ "R26BK01910589-001": {
+  "id": "R26BK01910589-001",
+  "title": "2027년 중앙교육연수원 기숙사 침구류 세탁 용역",
+  "org": "교육부 중앙교육연수원",
+  "demand_org": "교육부 중앙교육연수원",
+  "posted": "2026-12-17 09:53:05",
+  "close": "2026-12-23 10:00:00",
+  "budget": "95761000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910589&bidPbancOrd=001",
+  "hash": "caa497767d",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육",
+   "연수"
+  ]
+ },
+ "R26BK01910765-000": {
+  "id": "R26BK01910765-000",
+  "title": "2027년 중앙교육연수원 기숙사 침구류 세탁 용역",
+  "org": "교육부 중앙교육연수원",
+  "demand_org": "교육부 중앙교육연수원",
+  "posted": "2026-12-17 10:08:11",
+  "close": "2026-12-23 10:00:00",
+  "budget": "95761000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910765&bidPbancOrd=000",
+  "hash": "caa497767d",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육",
+   "연수"
+  ]
+ },
+ "R26BK01911310-000": {
+  "id": "R26BK01911310-000",
+  "title": "2027 교원 경력단계별(중경력 교사) 직무연수 대행 용역",
+  "org": "경기도교육청",
+  "demand_org": "경기도교육청",
+  "posted": "2026-12-17 13:10:55",
+  "close": "2026-12-28 10:00:00",
+  "budget": "200000000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01911310&bidPbancOrd=000",
+  "hash": "0a373b1119",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "연수"
+  ]
+ },
+ "R26BK01903909-000": {
+  "id": "R26BK01903909-000",
+  "title": "2027년 사이버외국어 위탁교육 용역 수의견적 제출안내 공고",
+  "org": "충청북도 자치연수원",
+  "demand_org": "충청북도 자치연수원",
+  "posted": "2026-12-17 09:19:13",
+  "close": "2026-12-23 10:00:00",
+  "budget": "50000000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903909&bidPbancOrd=000",
+  "hash": "5b9fac90b6",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01910570-000": {
+  "id": "R26BK01910570-000",
+  "title": "2027학년도 용성초등학교 초등돌봄·교육 맞춤형 및 선택형 교육 프로그램 운영 용역 2단계[규격·가격 동시] 입찰 공고",
+  "org": "경상북도경산교육청 용성초등학교",
+  "demand_org": "경상북도경산교육청 용성초등학교",
+  "posted": "2026-12-17 09:35:46",
+  "close": "2026-12-28 10:00:00",
+  "budget": "69300000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910570&bidPbancOrd=000",
+  "hash": "5aab767509",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01910661-000": {
+  "id": "R26BK01910661-000",
+  "title": "2027학년도 대진여고 1학년 소규모테마형 교육여행 위탁용역",
+  "org": "서울특별시교육청 대진여자고등학교",
+  "demand_org": "서울특별시교육청 대진여자고등학교",
+  "posted": "2026-12-17 09:43:43",
+  "close": "2027-01-07 15:00:00",
+  "budget": "197600000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910661&bidPbancOrd=000",
+  "hash": "f6d64ebc09",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01910657-000": {
+  "id": "R26BK01910657-000",
+  "title": "아주대학교 산업교육혁신센터 재직자교육 홈페이지 고도화 용역 업체 선정 입찰",
+  "org": "아주대학교 산학협력단",
+  "demand_org": "아주대학교 산학협력단",
+  "posted": "2026-12-17 09:46:20",
+  "close": "",
+  "budget": "34250000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910657&bidPbancOrd=000",
+  "hash": "88c419c309",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01900956-000": {
+  "id": "R26BK01900956-000",
+  "title": "교육정책 국민 숙의 운영 용역",
+  "org": "조달청 서울지방조달청",
+  "demand_org": "국가교육위원회",
+  "posted": "2026-12-17 09:47:44",
+  "close": "2026-12-31 10:00:00",
+  "budget": "326772400",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01900956&bidPbancOrd=000",
+  "hash": "3d761a8623",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01910736-000": {
+  "id": "R26BK01910736-000",
+  "title": "2027년 울산광역시유아교육진흥원 단체체험 지원 차량(소형) 임차 용역",
+  "org": "울산광역시교육청 울산광역시유아교육진흥원",
+  "demand_org": "울산광역시교육청 울산광역시유아교육진흥원",
+  "posted": "2026-12-17 09:56:26",
+  "close": "2026-12-22 10:00:00",
+  "budget": "168783260",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910736&bidPbancOrd=000",
+  "hash": "e1da79479c",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01910661-001": {
+  "id": "R26BK01910661-001",
+  "title": "2027학년도 대진여고 1학년 소규모테마형 교육여행 위탁용역",
+  "org": "서울특별시교육청 대진여자고등학교",
+  "demand_org": "서울특별시교육청 대진여자고등학교",
+  "posted": "2026-12-17 09:57:10",
+  "close": "2027-01-07 15:00:00",
+  "budget": "197600000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910661&bidPbancOrd=001",
+  "hash": "f6d64ebc09",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01910736-001": {
+  "id": "R26BK01910736-001",
+  "title": "2027년 울산광역시유아교육진흥원 단체체험 지원 차량(소형) 임차 용역",
+  "org": "울산광역시교육청 울산광역시유아교육진흥원",
+  "demand_org": "울산광역시교육청 울산광역시유아교육진흥원",
+  "posted": "2026-12-17 10:07:01",
+  "close": "2026-12-23 10:00:00",
+  "budget": "168783260",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910736&bidPbancOrd=001",
+  "hash": "20e4ab5300",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01910613-000": {
+  "id": "R26BK01910613-000",
+  "title": "2027년도 전남광주통합특별시교육청광양평생교육관 수강생 셔틀차량 임차용역 수의계약 안내 공고",
+  "org": "전남광주통합특별시교육청 전남광주통합특별시교육청광양평생교육관",
+  "demand_org": "전남광주통합특별시교육청 전남광주통합특별시교육청광양평생교육관",
+  "posted": "2026-12-17 10:10:31",
+  "close": "2026-12-23 10:00:00",
+  "budget": "55782460",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910613&bidPbancOrd=000",
+  "hash": "5815a1fca8",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01910759-000": {
+  "id": "R26BK01910759-000",
+  "title": "2027년 울산광역시유아교육진흥원 단체체험 지원 차량(대형) 임차 용역",
+  "org": "울산광역시교육청 울산광역시유아교육진흥원",
+  "demand_org": "울산광역시교육청 울산광역시유아교육진흥원",
+  "posted": "2026-12-17 10:10:58",
+  "close": "2026-12-23 10:00:00",
+  "budget": "112916490",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910759&bidPbancOrd=000",
+  "hash": "89f4849825",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01902441-000": {
+  "id": "R26BK01902441-000",
+  "title": "2027년 교육용 전산장비 유지관리 용역",
+  "org": "경기도 경기도인재개발원",
+  "demand_org": "경기도 경기도인재개발원",
+  "posted": "2026-12-17 10:24:57",
+  "close": "2026-12-23 15:00:00",
+  "budget": "38019270",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01902441&bidPbancOrd=000",
+  "hash": "d6ef4118df",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01910558-000": {
+  "id": "R26BK01910558-000",
+  "title": "2027학년도 대전대학교 국제교류원 외국어교육 위탁업체 선정 입찰 공고",
+  "org": "대전대학교",
+  "demand_org": "대전대학교",
+  "posted": "2026-12-17 10:36:21",
+  "close": "",
+  "budget": "200000000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910558&bidPbancOrd=000",
+  "hash": "13fffc7afc",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01910899-000": {
+  "id": "R26BK01910899-000",
+  "title": "2027학년도 구미인덕초등학교 초등돌봄교육 프로그램 운영 용역",
+  "org": "경상북도교육청 경상북도구미교육지원청 구미인덕초등학교",
+  "demand_org": "경상북도교육청 경상북도구미교육지원청 구미인덕초등학교",
+  "posted": "2026-12-17 10:39:27",
+  "close": "2026-12-29 10:00:00",
+  "budget": "98400000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910899&bidPbancOrd=000",
+  "hash": "d8fe98ac3a",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01908552-001": {
+  "id": "R26BK01908552-001",
+  "title": "2027년도 강원특별자치도 독서통신 교육 운영 용역",
+  "org": "강원특별자치도",
+  "demand_org": "강원특별자치도",
+  "posted": "2026-12-17 11:05:52",
+  "close": "2026-12-22 10:00:00",
+  "budget": "30000000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01908552&bidPbancOrd=001",
+  "hash": "9d25a2567e",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01909769-000": {
+  "id": "R26BK01909769-000",
+  "title": "2027년 칠곡교육지원청 육상 합동훈련 통학차량 임차용역 소액수의 견적제출 안내 공고",
+  "org": "경상북도교육청 경상북도칠곡교육지원청",
+  "demand_org": "경상북도교육청 경상북도칠곡교육지원청",
+  "posted": "2026-12-17 11:08:57",
+  "close": "2026-12-23 15:00:00",
+  "budget": "53933000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909769&bidPbancOrd=000",
+  "hash": "f2c327b140",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01911239-000": {
+  "id": "R26BK01911239-000",
+  "title": "2027년도 강원특별자치도 독서통신 교육 운영 용역",
+  "org": "강원특별자치도",
+  "demand_org": "강원특별자치도",
+  "posted": "2026-12-17 12:00:29",
+  "close": "2026-12-23 10:00:00",
+  "budget": "30000000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01911239&bidPbancOrd=000",
+  "hash": "ebb41ec759",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01911458-000": {
+  "id": "R26BK01911458-000",
+  "title": "2027년 교육통합시스템 CDN 서비스 임차 용역",
+  "org": "서울특별시 인재개발원",
+  "demand_org": "서울특별시 인재개발원",
+  "posted": "2026-12-17 13:33:35",
+  "close": "2026-12-17 16:00:00",
+  "budget": "21674400",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01911458&bidPbancOrd=000",
+  "hash": "bb9390e757",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01911468-000": {
+  "id": "R26BK01911468-000",
+  "title": "2027년 철원교육지원청 정보화기기 유지보수 용역 소액수의 견적제출 안내공고",
+  "org": "강원특별자치도교육청 강원특별자치도철원교육지원청",
+  "demand_org": "강원특별자치도교육청 강원특별자치도철원교육지원청",
+  "posted": "2026-12-17 13:43:18",
+  "close": "2026-12-23 10:00:00",
+  "budget": "4836000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01911468&bidPbancOrd=000",
+  "hash": "927d1a5ff5",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01906070-000": {
+  "id": "R26BK01906070-000",
+  "title": "2027학년도 현흥초등학교 초등돌봄·교육 프로그램  위탁 운영 용역 2단계 [규격·가격 동시] 입찰 공고",
+  "org": "경상북도경산교육청 현흥초등학교",
+  "demand_org": "경상북도경산교육청 현흥초등학교",
+  "posted": "2026-12-17 13:47:34",
+  "close": "2026-12-28 16:00:00",
+  "budget": "43680000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01906070&bidPbancOrd=000",
+  "hash": "2fba061553",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "교육"
+  ]
+ },
+ "R26BK01908910-000": {
+  "id": "R26BK01908910-000",
+  "title": "2026/27년 EIPP 필리핀 전자정부 클라우드 고도화 및 AI 행정 서비스 역량 강화",
+  "org": "대한무역투자진흥공사",
+  "demand_org": "대한무역투자진흥공사",
+  "posted": "2026-12-17 10:27:56",
+  "close": "2027-01-27 10:00:00",
+  "budget": "289000000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01908910&bidPbancOrd=000",
+  "hash": "a1294252f3",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "역량강화"
+  ]
+ },
+ "R26BK01910582-000": {
+  "id": "R26BK01910582-000",
+  "title": "[수의시담] 전자결재 Maxgauge SW외 1종 유지보수",
+  "org": "한전KDN(주)",
+  "demand_org": "한전KDN(주)",
+  "posted": "2026-12-17 10:04:45",
+  "close": "2026-12-17 14:00:00",
+  "budget": "67483905",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01910582&bidPbancOrd=000",
+  "hash": "4c80a09d20",
+  "first_seen": "2026-12-17",
+  "keywords": [
+   "AX"
+  ]
+ },
+ "R26BK01911624-000": {
+  "id": "R26BK01911624-000",
+  "title": "글로벌 AX 파트너십·투자위크 및 테스트베드 투어 행사 실행 용역",
+  "org": "재단법인 전주정보문화산업진흥원",
+  "demand_org": "재단법인 전주정보문화산업진흥원",
+  "posted": "2026-12-17 14:06:49",
+  "close": "2026-12-29 10:00:00",
+  "budget": "48000000",
+  "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01911624&bidPbancOrd=000",
+  "hash": "b328a9b52c",
   "first_seen": "2026-12-17",
   "keywords": [
    "AX"
