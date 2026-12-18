@@ -205,8 +205,10 @@ tr.urgent .dd{background:var(--red);color:#fff}
 .htop em{font-style:normal;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
 .hsum{display:flex;gap:28px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute)}
 .hsum b{color:var(--ink);font-size:15px}
-#hTable td.nm a{color:inherit;text-decoration:none}
-#hTable td.nm a:hover{color:var(--blue);text-decoration:underline}
+.htl{background:none;border:0;padding:0;font:inherit;font-weight:600;color:inherit;cursor:pointer;text-align:left}
+.htl:hover{color:var(--blue);text-decoration:underline}
+#hTable tbody tr[data-r]{cursor:pointer}
+#hTable tbody tr[data-r]:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
 .horg{background:none;border:0;padding:0;color:inherit;cursor:pointer;font:inherit}
 .horg:hover{color:var(--blue);text-decoration:underline}
 </style>
@@ -318,6 +320,15 @@ tbody tr[data-id]:focus-visible{outline:2px solid var(--blue);outline-offset:-2p
   <label class="chk"><input type="checkbox" id="dC"> 확인함</label>
   <textarea id="dM" maxlength="1000" placeholder="메모를 남기세요 (예: 담당자 문의, 제안서 준비 여부)"></textarea>
   <div class="dnote" id="dN"></div>
+</div></div>
+<div class="dov" id="hdov" role="dialog" aria-modal="true" aria-labelledby="hdT"><div class="dm">
+  <button class="dx" id="hdx" type="button" aria-label="닫기">✕</button>
+  <h2 id="hdT"></h2><div class="dsub" id="hdS"></div>
+  <div class="stbox" id="hdSt"></div>
+  <div class="sec">공고와 낙찰 요약</div><p class="sech">공공데이터포털 목록 값이며, 원문·첨부파일 검토 결과는 아닙니다.</p>
+  <div class="dg" id="hdG"></div>
+  <div class="dlist" id="hdDup" hidden></div>
+  <div class="dfoot"><span id="hdF"></span><span class="fl"><button class="link" id="hdOrg" type="button">이 기관 공고만 보기</button><button class="link" id="hdWin" type="button" hidden>이 업체 낙찰 공고만 보기</button><a id="hdL" target="_blank" rel="noopener">목록의 공고 원문 ↗</a></span></div>
 </div></div>
 <style>
 .ov{position:fixed;inset:0;background:rgba(15,27,51,.45);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
@@ -1468,9 +1479,9 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
     const aws = list.map(awardOf).filter(Boolean), mA = med(aws.map(x => x.a)), mR = med(aws.map(x => x.r)), mP = med(list.map(b => b.price));
     $("#hSum").innerHTML = `<span>조건에 맞는 공고 <b>${list.length.toLocaleString()}</b>건 <span style="color:var(--faint)">/ 전체 ${a.length.toLocaleString()}건</span></span><span>낙찰 결과 있음 <b>${aws.length.toLocaleString()}</b>건</span><span>예산 중간값 <b>${mP ? won(Math.round(mP)) : "-"}</b></span><span>낙찰금액 중간값 <b>${mA ? won(Math.round(mA)) : "-"}</b></span><span>낙찰률 중간값 <b>${mR != null ? mR.toFixed(1) + "%" : "-"}</b></span>`;
     const pages = Math.max(1, Math.ceil(list.length / HPER)); if (H.page > pages) H.page = pages;
-    const rows = list.slice((H.page - 1) * HPER, H.page * HPER);
+    const rows = H.rows = list.slice((H.page - 1) * HPER, H.page * HPER);
     g.innerHTML = rows.map(b => { const n = (b.dups || []).length;
-      return `<tr><td class="nm" style="text-align:left"><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.title)}</a>${n ? `<span class="dpn" title="같은 공고의 정정·재공고를 묶었습니다">${n + 1}건</span>` : ""}${(() => { const cs = catsOf(b).filter(c => c !== OTHER), ks = b.kw || []; return cs.length || ks.length ? `<span class="kts">${cs.map(c => `<span class="ct">${esc(c)}</span>`).join("")}${ks.map(k => `<span class="kt">${esc(k)}</span>`).join("")}</span>` : ""; })()}</td><td class="org"><button class="horg" type="button" data-o="${esc(b.org)}" title="이 기관 공고만 보기">${esc(b.org)}</button></td><td class="dt">${b.posted}</td><td class="pr">${b.price ? won(b.price) : "-"}</td>${(() => { const x = awardOf(b); return x ? `<td class="org"><button class="horg" type="button" data-o="${esc(x.w)}" title="이 업체 공고만 보기${x.n ? " · 참가 " + x.n + "개사" : ""}">${esc(x.w)}</button>${x.n ? `<small>참가 ${x.n}개사</small>` : ""}</td><td class="pr">${x.a ? won(x.a) : "-"}</td><td class="pr">${x.r != null ? x.r.toFixed(1) + "%" : "-"}</td>` : '<td style="color:var(--faint)">-</td><td class="pr" style="color:var(--faint)">-</td><td class="pr" style="color:var(--faint)">-</td>'; })()}<td><a class="ext" href="${esc(b.url)}" target="_blank" rel="noopener">보기 ↗</a></td></tr>`; }).join("") || '<tr><td colspan="8" class="empty">조건에 맞는 공고가 없습니다.</td></tr>';
+      return `<tr data-r="${rows.indexOf(b)}" tabindex="0"><td class="nm" style="text-align:left"><button class="htl" type="button" title="요약 보기">${esc(b.title)}</button>${n ? `<span class="dpn" title="같은 공고의 정정·재공고를 묶었습니다">${n + 1}건</span>` : ""}${(() => { const cs = catsOf(b).filter(c => c !== OTHER), ks = b.kw || []; return cs.length || ks.length ? `<span class="kts">${cs.map(c => `<span class="ct">${esc(c)}</span>`).join("")}${ks.map(k => `<span class="kt">${esc(k)}</span>`).join("")}</span>` : ""; })()}</td><td class="org"><button class="horg" type="button" data-o="${esc(b.org)}" title="이 기관 공고만 보기">${esc(b.org)}</button></td><td class="dt">${b.posted}</td><td class="pr">${b.price ? won(b.price) : "-"}</td>${(() => { const x = awardOf(b); return x ? `<td class="org"><button class="horg" type="button" data-o="${esc(x.w)}" title="이 업체 공고만 보기${x.n ? " · 참가 " + x.n + "개사" : ""}">${esc(x.w)}</button>${x.n ? `<small>참가 ${x.n}개사</small>` : ""}</td><td class="pr">${x.a ? won(x.a) : "-"}</td><td class="pr">${x.r != null ? x.r.toFixed(1) + "%" : "-"}</td>` : '<td style="color:var(--faint)">-</td><td class="pr" style="color:var(--faint)">-</td><td class="pr" style="color:var(--faint)">-</td>'; })()}<td><a class="ext" href="${esc(b.url)}" target="_blank" rel="noopener">보기 ↗</a></td></tr>`; }).join("") || '<tr><td colspan="8" class="empty">조건에 맞는 공고가 없습니다.</td></tr>';
     const pg = []; for (let i = Math.max(1, H.page - 3); i <= Math.min(pages, H.page + 3); i++) pg.push(`<button type="button" data-p="${i}" ${i === H.page ? 'aria-current="true"' : ""}>${i}</button>`);
     $("#hPager").innerHTML = pages > 1 ? `<button type="button" data-p="${H.page - 1}" ${H.page <= 1 ? "disabled" : ""}>‹</button>${pg.join("")}<button type="button" data-p="${H.page + 1}" ${H.page >= pages ? "disabled" : ""}>›</button>` : "";
     const ds = a.map(b => b.posted).sort();
@@ -1489,6 +1500,45 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
     if (ok) H.raw = raw; else H.fail = "과거 데이터 파일(history_연도.json)을 찾지 못했습니다. 저장소에 올렸는지 확인하세요.";
     render();
   }
+  let hCur = null, hFocus = null;
+  function openH(b) {
+    if (!b) return; hCur = b; hFocus = document.activeElement;
+    const x = awardOf(b), known = !!b.deadline, d = dleft(b);
+    let tone, left, lab;
+    if (x) { tone = "run"; left = `낙찰일 ${x.d || "-"}`; lab = "낙찰 완료"; }
+    else if (!known) { tone = "unk"; left = "마감일 미확인"; lab = "결과 없음"; }
+    else if (d >= 0) { tone = d <= 3 ? "soon" : "run"; left = d === 0 ? "오늘 마감" : `마감까지 D-${d}`; lab = "진행중"; }
+    else { tone = "end"; left = `마감 후 ${-d}일 지남 · 낙찰 결과가 아직 없거나, 결과가 공개되지 않는 공고입니다`; lab = "결과 없음"; }
+    $("#hdT").textContent = b.title;
+    $("#hdS").textContent = `${b.org}${b.source ? " · " + srcs(b) : ""}`;
+    $("#hdSt").className = "stbox " + tone;
+    $("#hdSt").innerHTML = `<div><span>${x ? "낙찰 결과" : "현재 공고 상태"}</span><br><span>${esc(left)}</span></div><b>${esc(lab)}</b>`;
+    const cell = (l, v, sm) => `<div><label>${l}</label><b>${v}</b>${sm ? `<small>${sm}</small>` : ""}</div>`;
+    const cs = catsOf(b).filter(c => c !== OTHER);
+    $("#hdG").innerHTML =
+      cell("발주 기관", esc(b.org)) + cell("공고 등록일", esc(b.posted)) +
+      cell("마감일", known ? esc(b.deadline) : "미확인") + cell("예산·추정가", b.price != null ? won(b.price) : "미확인", b.price != null ? "공고에 적힌 금액 (부가세 기준은 원문 확인)" : "원문에서 확인") +
+      cell("낙찰업체", x && x.w ? esc(x.w) : "-", x && x.n ? `참가 ${x.n}개사` : "") +
+      cell("낙찰금액", x && x.a ? won(x.a) : "-", x && x.r != null ? `낙찰률 ${x.r.toFixed(1)}% (예정가격 대비)` : x ? "이 공고는 낙찰률이 제공되지 않습니다" : "") +
+      cell("낙찰일", x && x.d ? esc(x.d) : "-") + cell("공고 구분", kindOf(b.title), "제목을 기준으로 분류") +
+      cell("분야 · 키워드", (cs.length ? cs.map(esc).join(", ") : "기타") + ((b.kw || []).length ? " · " + b.kw.map(esc).join(", ") : "")) +
+      cell("기관 유형", esc(b.type || "-"));
+    $("#hdF").textContent = "출처: " + (srcs(b) || "-");
+    const dp = $("#hdDup"); dp.hidden = !(b.dups && b.dups.length);
+    if (!dp.hidden) dp.innerHTML = "같은 제목의 공고 " + (b.dups.length + 1) + "건을 합쳤습니다 (정정·재공고일 수 있습니다): " + [{ posted: b.posted, url: b.url }, ...b.dups].map(y => /^https?:\/\//.test(y.url) ? `<a href="${esc(y.url)}" target="_blank" rel="noopener">${esc(y.posted)} ↗</a>` : esc(y.posted)).join(" · ");
+    $("#hdL").href = b.url;
+    $("#hdWin").hidden = !(x && x.w);
+    $("#hdov").classList.add("on"); $("#hdx").focus();
+  }
+  function closeH() { if (!$("#hdov").classList.contains("on")) return; $("#hdov").classList.remove("on"); if (hFocus && hFocus.focus) hFocus.focus(); }
+  const goQ = q => { closeH(); H.q = q; $("#hQ").value = q; H.page = 1; render(); $("#hTable").scrollIntoView({ block: "start" }); };
+  $("#hdx").addEventListener("click", closeH);
+  $("#hdov").addEventListener("click", e => { if (e.target.id === "hdov") closeH(); });
+  $("#hdOrg").addEventListener("click", () => hCur && goQ(hCur.org));
+  $("#hdWin").addEventListener("click", () => { const x = hCur && awardOf(hCur); if (x) goQ(x.w); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closeH(); });
+  $("#hRows").addEventListener("click", e => { if (e.target.closest("a,button[data-o]")) return; const tr = e.target.closest("tr[data-r]"); if (tr) openH(H.rows[+tr.dataset.r]); });
+  $("#hRows").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches("tr[data-r]")) openH(H.rows[+e.target.dataset.r]); });
   function show(v) {
     const h = v === "hist";
     vNow.hidden = h; vHist.hidden = !h;
