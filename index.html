@@ -185,8 +185,9 @@ tr.urgent .dd{background:var(--red);color:#fff}
 .hh h1{margin:0 0 4px;font-size:30px;line-height:1.25;letter-spacing:-.02em;font-weight:800}
 .hh p{margin:0;color:var(--mute)}
 .hh{margin-bottom:20px}
-.hgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px;margin-bottom:18px}
-@media(max-width:1000px){.hgrid{grid-template-columns:1fr}}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:14px;margin-bottom:18px}
+@media(max-width:1300px){.hgrid{grid-template-columns:1fr 1fr}.hgrid .hbox:first-child{grid-column:1/-1}}
+@media(max-width:720px){.hgrid{grid-template-columns:1fr}}
 .hbox{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;min-width:0}
 .hbox h3{margin:0 0 2px;font-size:15px}
 .hbox .hs{color:var(--mute);font-size:12.5px;margin-bottom:12px}
@@ -217,6 +218,7 @@ tr.urgent .dd{background:var(--red);color:#fff}
       <section class="hgrid">
         <div class="hbox"><h3>월별 공고 건수</h3><div class="hs" id="hBarSub">현재 조건에 맞는 공고의 공고일 기준</div><div class="hbars" id="hBars"></div></div>
         <div class="hbox"><h3>발주 기관 TOP 10</h3><div class="hs">누르면 그 기관 공고만 봅니다</div><ol class="htop" id="hTop"></ol></div>
+        <div class="hbox"><h3>자주 낙찰받은 업체 TOP 10</h3><div class="hs">낙찰 결과가 있는 공고 기준 · 누르면 그 업체 공고만 봅니다</div><ol class="htop" id="hWin"></ol></div>
       </section>
       <section class="panel" aria-label="과거 공고 목록">
         <div class="cats" id="hCats" role="group" aria-label="분야"></div>
@@ -226,13 +228,14 @@ tr.urgent .dd{background:var(--red);color:#fff}
           <select id="hPer" aria-label="기간"><option value="0">기간 전체</option><option value="30">최근 1개월</option><option value="90">최근 3개월</option><option value="180">최근 6개월</option></select>
           <select id="hMin" aria-label="추정가격"><option value="0">금액 전체</option><option value="10000000">1천만원 이상</option><option value="50000000">5천만원 이상</option><option value="100000000">1억원 이상</option><option value="500000000">5억원 이상</option></select>
           <select id="hSort" aria-label="정렬"><option value="posted">공고일 최신순</option><option value="price">추정가격 높은순</option><option value="name">공고명 가나다순</option><option value="org">발주기관 가나다순</option></select>
-          <button class="chip" id="hUp" type="button" hidden>📂 history_*.json 불러오기</button>
+          <button class="chip" id="hWon" type="button" aria-pressed="false">🏆 낙찰 결과 있는 공고만</button>
+          <button class="chip" id="hUp" type="button" hidden>📂 history·awards 파일 불러오기</button>
           <input type="file" id="hFile" accept=".json,application/json" multiple hidden>
         </div>
         <div class="hsum" id="hSum"></div>
         <div class="tw">
           <table id="hTable">
-            <thead><tr><th>공고명</th><th>발주기관</th><th>공고일</th><th class="pr">추정가격</th><th>원문</th></tr></thead>
+            <thead><tr><th>공고명</th><th>발주기관</th><th>공고일</th><th class="pr" title="공고에 적힌 배정예산(없으면 추정가격)">예산·추정가</th><th>낙찰업체</th><th class="pr" title="실제로 낙찰된 금액">낙찰금액</th><th class="pr" title="예정가격 대비 낙찰금액 비율(%)">낙찰률</th><th>원문</th></tr></thead>
             <tbody id="hRows"></tbody>
           </table>
         </div>
@@ -1394,19 +1397,23 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
 
 /* ===== 과거 발주 탭 ===== */
 (() => {
-  const H = { raw: null, items: [], key: "", cat: "", q: "", type: "", per: 0, min: 0, sort: "posted", page: 1, loading: false, fail: "" };
+  const H = { raw: null, aw: {}, won: false, items: [], key: "", cat: "", q: "", type: "", per: 0, min: 0, sort: "posted", page: 1, loading: false, fail: "" };
   const HPER = 30;
   const vNow = $("#viewNow"), vHist = $("#viewHist");
   const all = () => {
-    const k = (H.raw ? H.raw.length : 0) + "|" + BIDS.length + "|" + source;
+    const k = (H.raw ? H.raw.length : 0) + "|" + BIDS.length + "|" + source + "|" + Object.keys(H.aw).length;
     if (k === H.key) return H.items;
     H.key = k;
     const hist = H.raw ? (normalize(H.raw) || { items: [] }).items : [];
     const ids = new Set(hist.map(b => b.id));
-    const cur = source === "sample" ? [] : BIDS.filter(b => !ids.has(b.id));
+    const hmin = hist.reduce((m, b) => b.posted < m ? b.posted : m, "9999-99-99");
+    const cur = source === "sample" ? [] : BIDS.filter(b => !ids.has(b.id) && b.posted >= hmin); /* 수집 범위(1년) 밖의 옛 공고는 뺌 */
     H.items = hist.concat(cur).filter(b => !isEx(b));
     return H.items;
   };
+  const ntc = id => String(id).replace(/-\d+$/, "");
+  const awardOf = b => { if (!b._aw) { let r = H.aw[ntc(b.id)]; if (!r) for (const d of b.dups || []) if ((r = H.aw[ntc(d.id)])) break; b._aw = r && (r.w || r.a) ? r : 0; } return b._aw || null; };
+  const med = a => { a = a.filter(x => x != null && isFinite(x)).sort((x, y) => x - y); return a.length ? (a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2) : null; };
   const isRel = b => { const c = catsOf(b); return !(c.length === 1 && c[0] === OTHER); };
   const catOk = b => H.cat === "" ? isRel(b) : H.cat === "*" ? true : catsOf(b).includes(H.cat);
   const base = () => {
@@ -1416,7 +1423,8 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
       if (H.type && b.type !== H.type) return false;
       if (from && d2n(b.posted) < from) return false;
       if (H.min && !(b.price >= H.min)) return false;
-      if (ws.length) { const t = nz(b.title + " " + b.org); if (!ws.every(w => t.includes(w))) return false; }
+      if (H.won && !awardOf(b)) return false;
+      if (ws.length) { const aw = awardOf(b); const t = nz(b.title + " " + b.org + " " + (aw ? aw.w : "")); if (!ws.every(w => t.includes(w))) return false; }
       return true;
     });
   };
@@ -1435,29 +1443,34 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
   function bars(list) {
     const m = {}; list.forEach(b => { const k = b.posted.slice(0, 7); m[k] = (m[k] || 0) + 1; });
     const ks = Object.keys(m).sort(); const mx = Math.max(1, ...ks.map(k => m[k]));
-    $("#hBars").innerHTML = ks.length ? ks.map(k => `<div class="hbar ${m[k] === mx ? "pk" : ""}" title="${k} ${m[k]}건"><b>${m[k]}</b><i style="height:${Math.max(2, Math.round(m[k] / mx * 170))}px"></i><span>${+k.slice(5)}월</span></div>`).join("") : '<div class="empty" style="width:100%;padding:30px 0">조건에 맞는 공고가 없습니다.</div>';
+    $("#hBars").innerHTML = ks.length ? ks.map(k => `<div class="hbar ${m[k] === mx ? "pk" : ""}" title="${k} ${m[k]}건"><b>${m[k]}</b><i style="height:${Math.max(2, Math.round(m[k] / mx * 170))}px"></i><span>${k.slice(2, 4)}.${k.slice(5)}</span></div>`).join("") : '<div class="empty" style="width:100%;padding:30px 0">조건에 맞는 공고가 없습니다.</div>';
   }
   function top(list) {
     const m = {}; list.forEach(b => m[b.org] = (m[b.org] || 0) + 1);
     const t = Object.entries(m).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ko")).slice(0, 10);
     $("#hTop").innerHTML = t.map(([o, n]) => `<li><button type="button" data-o="${esc(o)}" title="${esc(o)}">${esc(o)}</button><em>${n}건</em></li>`).join("") || '<li style="color:var(--mute)">-</li>';
   }
+  function winners(list) {
+    const m = {}; list.forEach(b => { const x = awardOf(b); if (x && x.w) m[x.w] = (m[x.w] || 0) + 1; });
+    const t = Object.entries(m).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ko")).slice(0, 10);
+    $("#hWin").innerHTML = t.map(([o, n]) => `<li><button type="button" data-o="${esc(o)}" title="${esc(o)}">${esc(o)}</button><em>${n}건</em></li>`).join("") || '<li style="color:var(--mute)">낙찰 결과가 있는 공고가 없습니다.</li>';
+  }
   function render() {
     const g = $("#hRows"), a = all();
-    if (H.loading) { g.innerHTML = '<tr><td colspan="5" class="empty">과거 데이터를 불러오는 중입니다…</td></tr>'; return; }
-    if (!H.raw) { g.innerHTML = `<tr><td colspan="5" class="empty">${H.fail ? esc(H.fail) : "과거 데이터가 아직 없습니다."}</td></tr>`; $("#hPager").innerHTML = ""; return; }
+    if (H.loading) { g.innerHTML = '<tr><td colspan="8" class="empty">과거 데이터를 불러오는 중입니다…</td></tr>'; return; }
+    if (!H.raw) { g.innerHTML = `<tr><td colspan="8" class="empty">${H.fail ? esc(H.fail) : "과거 데이터가 아직 없습니다."}</td></tr>`; $("#hPager").innerHTML = ""; return; }
     const pre = base();
     const types = [...new Set(a.map(b => b.type))].sort((x, y) => String(x).localeCompare(y, "ko"));
     const ts = $("#hType"); if (ts.dataset.n !== String(types.length)) { ts.innerHTML = '<option value="">기관 유형 전체</option>' + types.map(t => `<option>${esc(t)}</option>`).join(""); ts.dataset.n = String(types.length); ts.value = H.type; }
     chips(pre);
     const list = pre.filter(catOk).sort(sorters[H.sort]);
-    bars(list); top(list);
-    const sum = list.reduce((s, b) => s + (b.price || 0), 0), withP = list.filter(b => b.price).length;
-    $("#hSum").innerHTML = `<span>조건에 맞는 공고 <b>${list.length.toLocaleString()}</b>건 <span style="color:var(--faint)">/ 전체 ${a.length.toLocaleString()}건</span></span><span>추정가격 합계 <b>${sum ? won(sum) : "-"}</b></span><span>건당 평균 <b>${withP ? won(Math.round(sum / withP)) : "-"}</b></span>`;
+    bars(list); top(list); winners(list);
+    const aws = list.map(awardOf).filter(Boolean), mA = med(aws.map(x => x.a)), mR = med(aws.map(x => x.r)), mP = med(list.map(b => b.price));
+    $("#hSum").innerHTML = `<span>조건에 맞는 공고 <b>${list.length.toLocaleString()}</b>건 <span style="color:var(--faint)">/ 전체 ${a.length.toLocaleString()}건</span></span><span>낙찰 결과 있음 <b>${aws.length.toLocaleString()}</b>건</span><span>예산 중간값 <b>${mP ? won(Math.round(mP)) : "-"}</b></span><span>낙찰금액 중간값 <b>${mA ? won(Math.round(mA)) : "-"}</b></span><span>낙찰률 중간값 <b>${mR != null ? mR.toFixed(1) + "%" : "-"}</b></span>`;
     const pages = Math.max(1, Math.ceil(list.length / HPER)); if (H.page > pages) H.page = pages;
     const rows = list.slice((H.page - 1) * HPER, H.page * HPER);
     g.innerHTML = rows.map(b => { const n = (b.dups || []).length;
-      return `<tr><td class="nm" style="text-align:left"><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.title)}</a>${n ? `<span class="dpn" title="같은 공고의 정정·재공고를 묶었습니다">${n + 1}건</span>` : ""}${(() => { const cs = catsOf(b).filter(c => c !== OTHER), ks = b.kw || []; return cs.length || ks.length ? `<span class="kts">${cs.map(c => `<span class="ct">${esc(c)}</span>`).join("")}${ks.map(k => `<span class="kt">${esc(k)}</span>`).join("")}</span>` : ""; })()}</td><td class="org"><button class="horg" type="button" data-o="${esc(b.org)}" title="이 기관 공고만 보기">${esc(b.org)}</button></td><td class="dt">${b.posted}</td><td class="pr">${b.price ? won(b.price) : "-"}</td><td><a class="ext" href="${esc(b.url)}" target="_blank" rel="noopener">보기 ↗</a></td></tr>`; }).join("") || '<tr><td colspan="5" class="empty">조건에 맞는 공고가 없습니다.</td></tr>';
+      return `<tr><td class="nm" style="text-align:left"><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.title)}</a>${n ? `<span class="dpn" title="같은 공고의 정정·재공고를 묶었습니다">${n + 1}건</span>` : ""}${(() => { const cs = catsOf(b).filter(c => c !== OTHER), ks = b.kw || []; return cs.length || ks.length ? `<span class="kts">${cs.map(c => `<span class="ct">${esc(c)}</span>`).join("")}${ks.map(k => `<span class="kt">${esc(k)}</span>`).join("")}</span>` : ""; })()}</td><td class="org"><button class="horg" type="button" data-o="${esc(b.org)}" title="이 기관 공고만 보기">${esc(b.org)}</button></td><td class="dt">${b.posted}</td><td class="pr">${b.price ? won(b.price) : "-"}</td>${(() => { const x = awardOf(b); return x ? `<td class="org"><button class="horg" type="button" data-o="${esc(x.w)}" title="이 업체 공고만 보기${x.n ? " · 참가 " + x.n + "개사" : ""}">${esc(x.w)}</button>${x.n ? `<small>참가 ${x.n}개사</small>` : ""}</td><td class="pr">${x.a ? won(x.a) : "-"}</td><td class="pr">${x.r != null ? x.r.toFixed(1) + "%" : "-"}</td>` : '<td style="color:var(--faint)">-</td><td class="pr" style="color:var(--faint)">-</td><td class="pr" style="color:var(--faint)">-</td>'; })()}<td><a class="ext" href="${esc(b.url)}" target="_blank" rel="noopener">보기 ↗</a></td></tr>`; }).join("") || '<tr><td colspan="8" class="empty">조건에 맞는 공고가 없습니다.</td></tr>';
     const pg = []; for (let i = Math.max(1, H.page - 3); i <= Math.min(pages, H.page + 3); i++) pg.push(`<button type="button" data-p="${i}" ${i === H.page ? 'aria-current="true"' : ""}>${i}</button>`);
     $("#hPager").innerHTML = pages > 1 ? `<button type="button" data-p="${H.page - 1}" ${H.page <= 1 ? "disabled" : ""}>‹</button>${pg.join("")}<button type="button" data-p="${H.page + 1}" ${H.page >= pages ? "disabled" : ""}>›</button>` : "";
     const ds = a.map(b => b.posted).sort();
@@ -1465,12 +1478,13 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
   }
   async function load() {
     if (H.raw || H.loading) { render(); return; }
-    if (!AUTO_FETCH) { $("#hUp").hidden = false; H.fail = "이 화면(미리보기)에서는 자동으로 불러오지 않습니다. 위 「history_*.json 불러오기」로 파일을 선택하세요."; render(); return; }
+    if (!AUTO_FETCH) { $("#hUp").hidden = false; H.fail = "이 화면(미리보기)에서는 자동으로 불러오지 않습니다. 위 「파일 불러오기」로 history_*.json과 awards.json을 함께 선택하세요."; render(); return; }
     H.loading = true; render();
     const y = +kst().slice(0, 4); let raw = [], ok = 0;
     for (const yr of [y - 1, y]) {
       try { const r = await fetch(`history_${yr}.json?t=${Date.now()}`, { cache: "no-store" }); if (r.ok) { raw = raw.concat(await r.json()); ok++; } } catch (e) {}
     }
+    try { const r = await fetch(`awards.json?t=${Date.now()}`, { cache: "no-store" }); if (r.ok) { const j = await r.json(); if (j && !Array.isArray(j)) H.aw = j; } } catch (e) {}
     H.loading = false;
     if (ok) H.raw = raw; else H.fail = "과거 데이터 파일(history_연도.json)을 찾지 못했습니다. 저장소에 올렸는지 확인하세요.";
     render();
@@ -1489,14 +1503,15 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
   $("#hType").addEventListener("change", e => { H.type = e.target.value; H.page = 1; render(); });
   $("#hPer").addEventListener("change", e => { H.per = +e.target.value; H.page = 1; render(); });
   $("#hMin").addEventListener("change", e => { H.min = +e.target.value; H.page = 1; render(); });
+  $("#hWon").addEventListener("click", e => { H.won = !H.won; e.currentTarget.setAttribute("aria-pressed", H.won); H.page = 1; render(); });
   $("#hSort").addEventListener("change", e => { H.sort = e.target.value; H.page = 1; render(); });
   $("#hPager").addEventListener("click", e => { const b = e.target.closest("button[data-p]"); if (!b || b.disabled) return; H.page = +b.dataset.p; render(); $("#hTable").scrollIntoView({ block: "start" }); });
   const byOrg = e => { const b = e.target.closest("button[data-o]"); if (!b) return; H.q = b.dataset.o; $("#hQ").value = H.q; H.page = 1; render(); };
-  $("#hTop").addEventListener("click", byOrg); $("#hRows").addEventListener("click", byOrg);
+  $("#hTop").addEventListener("click", byOrg); $("#hWin").addEventListener("click", byOrg); $("#hRows").addEventListener("click", byOrg);
   $("#hUp").addEventListener("click", () => $("#hFile").click());
   $("#hFile").addEventListener("change", async e => {
-    let raw = []; for (const f of e.target.files) { try { const j = JSON.parse(await f.text()); if (Array.isArray(j)) raw = raw.concat(j); } catch (x) {} }
-    if (raw.length) { H.raw = raw; H.fail = ""; render(); } else { H.fail = "읽을 수 있는 history 파일이 아닙니다."; render(); }
+    let raw = []; for (const f of e.target.files) { try { const j = JSON.parse(await f.text()); if (Array.isArray(j)) raw = raw.concat(j); else if (j && typeof j === "object") { H.aw = Object.assign({}, H.aw, j); H.key = ""; } } catch (x) {} }
+    if (raw.length || H.raw) { if (raw.length) H.raw = raw; H.fail = ""; render(); } else { H.fail = "읽을 수 있는 history 파일이 아닙니다."; render(); }
     e.target.value = "";
   });
   window.__hist = { show, H };
