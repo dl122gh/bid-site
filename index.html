@@ -1500,6 +1500,14 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
     if (ok) H.raw = raw; else H.fail = "과거 데이터 파일(history_연도.json)을 찾지 못했습니다. 저장소에 올렸는지 확인하세요.";
     render();
   }
+  /* 뒤로가기: 기관·업체를 눌러 목록을 좁히거나 요약 창을 열 때마다 기록을 남겨, 뒤로가기가 직전 화면으로 되돌아가게 합니다 */
+  let after = null;
+  const snap = () => ({ hv: vHist.hidden ? "now" : "hist", q: H.q, cat: H.cat, type: H.type, per: H.per, min: H.min, sort: H.sort, won: H.won, page: H.page });
+  const applySnap = x => {
+    H.q = x.q || ""; H.cat = x.cat || ""; H.type = x.type || ""; H.per = x.per || 0; H.min = x.min || 0; H.sort = x.sort || "posted"; H.won = !!x.won; H.page = x.page || 1;
+    $("#hQ").value = H.q; $("#hPer").value = String(H.per); $("#hMin").value = String(H.min); $("#hSort").value = H.sort; $("#hType").value = H.type; $("#hWon").setAttribute("aria-pressed", H.won);
+  };
+  const go = fn => { try { history.replaceState(snap(), ""); } catch (e) {} fn(); try { history.pushState(snap(), "", "#hist"); } catch (e) {} };
   let hCur = null, hFocus = null;
   function openH(b) {
     if (!b) return; hCur = b; hFocus = document.activeElement;
@@ -1528,10 +1536,16 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
     if (!dp.hidden) dp.innerHTML = "같은 제목의 공고 " + (b.dups.length + 1) + "건을 합쳤습니다 (정정·재공고일 수 있습니다): " + [{ posted: b.posted, url: b.url }, ...b.dups].map(y => /^https?:\/\//.test(y.url) ? `<a href="${esc(y.url)}" target="_blank" rel="noopener">${esc(y.posted)} ↗</a>` : esc(y.posted)).join(" · ");
     $("#hdL").href = b.url;
     $("#hdWin").hidden = !(x && x.w);
+    try { history.replaceState(snap(), ""); history.pushState(Object.assign(snap(), { modal: 1 }), "", "#hist"); } catch (e) {}
     $("#hdov").classList.add("on"); $("#hdx").focus();
   }
-  function closeH() { if (!$("#hdov").classList.contains("on")) return; $("#hdov").classList.remove("on"); if (hFocus && hFocus.focus) hFocus.focus(); }
-  const goQ = q => { closeH(); H.q = q; $("#hQ").value = q; H.page = 1; render(); $("#hTable").scrollIntoView({ block: "start" }); };
+  const hideH = () => { $("#hdov").classList.remove("on"); if (hFocus && hFocus.focus) hFocus.focus(); };
+  /* 닫기: 요약 창을 열 때 쌓은 기록이 있으면 뒤로가기로 닫아 기록을 맞춥니다 */
+  function closeH() { if (!$("#hdov").classList.contains("on")) return; if (history.state && history.state.modal) history.back(); else hideH(); }
+  const goQ = q => {
+    const run = () => go(() => { H.q = q; $("#hQ").value = q; H.page = 1; render(); $("#hTable").scrollIntoView({ block: "start" }); });
+    if ($("#hdov").classList.contains("on") && history.state && history.state.modal) { after = run; history.back(); } else { hideH(); run(); }
+  };
   $("#hdx").addEventListener("click", closeH);
   $("#hdov").addEventListener("click", e => { if (e.target.id === "hdov") closeH(); });
   $("#hdOrg").addEventListener("click", () => hCur && goQ(hCur.org));
@@ -1539,14 +1553,25 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
   document.addEventListener("keydown", e => { if (e.key === "Escape") closeH(); });
   $("#hRows").addEventListener("click", e => { if (e.target.closest("a,button[data-o]")) return; const tr = e.target.closest("tr[data-r]"); if (tr) openH(H.rows[+tr.dataset.r]); });
   $("#hRows").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches("tr[data-r]")) openH(H.rows[+e.target.dataset.r]); });
-  function show(v) {
+  function applyView(v) {
     const h = v === "hist";
     vNow.hidden = h; vHist.hidden = !h;
     document.querySelectorAll(".side .nav").forEach(n => n.classList.toggle("on", n.dataset.view === v));
-    try { history.replaceState(null, "", h ? "#hist" : location.pathname + location.search); } catch (e) {}
     if (h) load();
+  }
+  function show(v) {
+    if ((v === "hist") === !vHist.hidden) { window.scrollTo(0, 0); return; }
+    try { history.replaceState(snap(), ""); } catch (e) {}
+    applyView(v);
+    try { history.pushState(snap(), "", v === "hist" ? "#hist" : location.pathname + location.search); } catch (e) {}
     window.scrollTo(0, 0);
   }
+  window.addEventListener("popstate", e => {
+    hideH();
+    const x = e.state;
+    if (x && x.hv === "hist") { applyView("hist"); applySnap(x); render(); } else applyView("now");
+    if (after) { const f = after; after = null; f(); }
+  });
   document.querySelectorAll(".side .nav").forEach(n => n.addEventListener("click", () => show(n.dataset.view)));
   $("#hCats").addEventListener("click", e => { const b = e.target.closest("button[data-c]"); if (!b) return; H.cat = b.dataset.c; H.page = 1; render(); });
   $("#hQ").addEventListener("input", e => { H.q = e.target.value; H.page = 1; render(); });
@@ -1556,7 +1581,7 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
   $("#hWon").addEventListener("click", e => { H.won = !H.won; e.currentTarget.setAttribute("aria-pressed", H.won); H.page = 1; render(); });
   $("#hSort").addEventListener("change", e => { H.sort = e.target.value; H.page = 1; render(); });
   $("#hPager").addEventListener("click", e => { const b = e.target.closest("button[data-p]"); if (!b || b.disabled) return; H.page = +b.dataset.p; render(); $("#hTable").scrollIntoView({ block: "start" }); });
-  const byOrg = e => { const b = e.target.closest("button[data-o]"); if (!b) return; H.q = b.dataset.o; $("#hQ").value = H.q; H.page = 1; render(); };
+  const byOrg = e => { const b = e.target.closest("button[data-o]"); if (!b) return; go(() => { H.q = b.dataset.o; $("#hQ").value = H.q; H.page = 1; render(); }); };
   $("#hTop").addEventListener("click", byOrg); $("#hWin").addEventListener("click", byOrg); $("#hRows").addEventListener("click", byOrg);
   $("#hUp").addEventListener("click", () => $("#hFile").click());
   $("#hFile").addEventListener("change", async e => {
@@ -1565,7 +1590,8 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
     e.target.value = "";
   });
   window.__hist = { show, H };
-  if (location.hash === "#hist") show("hist");
+  if (location.hash === "#hist") applyView("hist");
+  try { history.replaceState(snap(), ""); } catch (e) {}
 })();
 </script>
 </body>
