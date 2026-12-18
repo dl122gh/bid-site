@@ -19,9 +19,12 @@ button,input,select{font:inherit;color:inherit}
 .app{display:flex;min-height:100vh}
 .side{width:68px;flex:none;background:var(--navy);display:flex;flex-direction:column;align-items:center;padding:16px 0;gap:8px;position:sticky;top:0;height:100vh}
 .logo{width:36px;height:36px;border-radius:10px;letter-spacing:-.02em;background:#3d2a6b;color:#cdb8f5;display:grid;place-items:center;font-weight:800;font-size:13px;margin-bottom:12px}
-.nav{display:flex;flex-direction:column;align-items:center;gap:4px;color:#b3a3d6;font-size:11px;font-weight:600;padding:6px 0;width:100%}
-.nav .ic{width:38px;height:38px;border-radius:50%;background:var(--blue);display:grid;place-items:center;color:#fff}
-.nav span{color:#fff}
+.nav{display:flex;flex-direction:column;align-items:center;gap:4px;color:#b3a3d6;font-size:11px;font-weight:600;padding:6px 0;width:100%;background:none;border:0;cursor:pointer}
+.nav .ic{width:38px;height:38px;border-radius:50%;background:#3d2a6b;display:grid;place-items:center;color:#cdb8f5}
+.nav span{color:#b3a3d6;white-space:nowrap}
+.nav.on .ic{background:var(--blue);color:#fff}
+.nav.on span{color:#fff}
+.nav:hover .ic{background:#5b3fa0}
 .main{flex:1;min-width:0}
 header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 32px;background:#fff;border-bottom:1px solid var(--line)}
 .ttl{font-weight:800;font-size:16px}
@@ -32,14 +35,15 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:12p
 </style>
 <div class="app">
   <aside class="side" aria-label="메뉴">
-        <div class="nav"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></div><span>공고</span></div>
+        <button class="nav on" type="button" data-view="now" aria-label="공고"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></div><span>공고</span></button>
+        <button class="nav" type="button" data-view="hist" aria-label="과거 발주"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><span>과거 발주</span></button>
   </aside>
   <div class="main">
     <header class="top">
       <div class="ttl">교육 입찰 공고<small>공공기관·지자체 교육 용역 모음</small></div>
       <span><button class="link" id="lockBtn" type="button" hidden>잠금</button><button class="link" id="guideBtn" type="button">수집 안내</button></span>
     </header>
-    <div class="wrap">
+    <div class="wrap" id="viewNow">
 <style>
 .hero{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:22px}
 .eyebrow{display:inline-block;color:var(--blue);background:var(--blue-soft);font-weight:700;font-size:12px;letter-spacing:.04em;padding:4px 10px;border-radius:999px}
@@ -174,6 +178,67 @@ tr.urgent .dd{background:var(--red);color:#fff}
       </section>
       <p class="src" id="src"></p>
       <p class="src" id="bk">관심·확인·메모는 이 브라우저에만 저장됩니다. <button type="button" id="bkOut">내보내기</button>·<button type="button" id="bkIn">가져오기</button><input type="file" id="bkFile" accept=".json,application/json" hidden></p>
+    </div>
+
+    <div class="wrap" id="viewHist" hidden>
+<style>
+.hh h1{margin:0 0 4px;font-size:30px;line-height:1.25;letter-spacing:-.02em;font-weight:800}
+.hh p{margin:0;color:var(--mute)}
+.hh{margin-bottom:20px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px;margin-bottom:18px}
+@media(max-width:1000px){.hgrid{grid-template-columns:1fr}}
+.hbox{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px;min-width:0}
+.hbox h3{margin:0 0 2px;font-size:15px}
+.hbox .hs{color:var(--mute);font-size:12.5px;margin-bottom:12px}
+.hbars{display:flex;align-items:flex-end;gap:6px;height:230px}
+.hbar{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:11px;color:var(--mute)}
+.hbar i{display:block;width:100%;background:#d8c8f7;border-radius:6px 6px 0 0;min-height:2px}
+.hbar.pk i{background:var(--blue)}
+.hbar b{font-size:11px;color:var(--ink);font-weight:600;margin-bottom:2px;font-variant-numeric:tabular-nums}
+.hbar span{margin-top:4px;white-space:nowrap}
+.htop{list-style:none;margin:0;padding:0;font-size:13px}
+.htop li{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid #f0f1f4}
+.htop li:last-child{border-bottom:0}
+.htop button{background:none;border:0;padding:0;color:var(--ink);cursor:pointer;text-align:left;font-weight:500;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.htop button:hover{color:var(--blue);text-decoration:underline}
+.htop em{font-style:normal;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.hsum{display:flex;gap:28px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute)}
+.hsum b{color:var(--ink);font-size:15px}
+#hTable td.nm a{color:inherit;text-decoration:none}
+#hTable td.nm a:hover{color:var(--blue);text-decoration:underline}
+.horg{background:none;border:0;padding:0;color:inherit;cursor:pointer;font:inherit}
+.horg:hover{color:var(--blue);text-decoration:underline}
+</style>
+      <section class="hh">
+        <span class="eyebrow">과거 발주</span>
+        <h1 style="margin-top:8px">지난 1년간 어떤 공고가 나왔는지 봅니다.</h1>
+        <p id="hNote">공공데이터포털(나라장터) 기준 · 제외 단어는 이미 걸러져 있습니다</p>
+      </section>
+      <section class="hgrid">
+        <div class="hbox"><h3>월별 공고 건수</h3><div class="hs" id="hBarSub">현재 조건에 맞는 공고의 공고일 기준</div><div class="hbars" id="hBars"></div></div>
+        <div class="hbox"><h3>발주 기관 TOP 10</h3><div class="hs">누르면 그 기관 공고만 봅니다</div><ol class="htop" id="hTop"></ol></div>
+      </section>
+      <section class="panel" aria-label="과거 공고 목록">
+        <div class="cats" id="hCats" role="group" aria-label="분야"></div>
+        <div class="tools">
+          <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="hQ" type="search" placeholder="공고명·기관 검색 (띄어쓰기로 여러 단어)" autocomplete="off"></label>
+          <select id="hType" aria-label="발주기관 유형"></select>
+          <select id="hPer" aria-label="기간"><option value="0">기간 전체</option><option value="30">최근 1개월</option><option value="90">최근 3개월</option><option value="180">최근 6개월</option></select>
+          <select id="hMin" aria-label="추정가격"><option value="0">금액 전체</option><option value="10000000">1천만원 이상</option><option value="50000000">5천만원 이상</option><option value="100000000">1억원 이상</option><option value="500000000">5억원 이상</option></select>
+          <select id="hSort" aria-label="정렬"><option value="posted">공고일 최신순</option><option value="price">추정가격 높은순</option><option value="name">공고명 가나다순</option><option value="org">발주기관 가나다순</option></select>
+          <button class="chip" id="hUp" type="button" hidden>📂 history_*.json 불러오기</button>
+          <input type="file" id="hFile" accept=".json,application/json" multiple hidden>
+        </div>
+        <div class="hsum" id="hSum"></div>
+        <div class="tw">
+          <table id="hTable">
+            <thead><tr><th>공고명</th><th>발주기관</th><th>공고일</th><th class="pr">추정가격</th><th>원문</th></tr></thead>
+            <tbody id="hRows"></tbody>
+          </table>
+        </div>
+        <div class="pager" id="hPager"></div>
+      </section>
+      <p class="src" id="hSrc"></p>
     </div>
   </div>
 </div>
@@ -1326,6 +1391,117 @@ else {
   });
 }
 $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("bidAuth"); sessionStorage.removeItem("bidAuthS"); } catch (e) {} location.reload(); });
+
+/* ===== 과거 발주 탭 ===== */
+(() => {
+  const H = { raw: null, items: [], key: "", cat: "", q: "", type: "", per: 0, min: 0, sort: "posted", page: 1, loading: false, fail: "" };
+  const HPER = 30;
+  const vNow = $("#viewNow"), vHist = $("#viewHist");
+  const all = () => {
+    const k = (H.raw ? H.raw.length : 0) + "|" + BIDS.length + "|" + source;
+    if (k === H.key) return H.items;
+    H.key = k;
+    const hist = H.raw ? (normalize(H.raw) || { items: [] }).items : [];
+    const ids = new Set(hist.map(b => b.id));
+    const cur = source === "sample" ? [] : BIDS.filter(b => !ids.has(b.id));
+    H.items = hist.concat(cur).filter(b => !isEx(b));
+    return H.items;
+  };
+  const isRel = b => { const c = catsOf(b); return !(c.length === 1 && c[0] === OTHER); };
+  const catOk = b => H.cat === "" ? isRel(b) : H.cat === "*" ? true : catsOf(b).includes(H.cat);
+  const base = () => {
+    const ws = H.q.trim().split(/\s+/).filter(Boolean).map(nz);
+    const from = H.per ? d2n(TODAY) - H.per * DAY : 0;
+    return all().filter(b => {
+      if (H.type && b.type !== H.type) return false;
+      if (from && d2n(b.posted) < from) return false;
+      if (H.min && !(b.price >= H.min)) return false;
+      if (ws.length) { const t = nz(b.title + " " + b.org); if (!ws.every(w => t.includes(w))) return false; }
+      return true;
+    });
+  };
+  const sorters = {
+    posted: (a, b) => d2n(b.posted) - d2n(a.posted) || String(b.id).localeCompare(String(a.id)),
+    price: (a, b) => (b.price || 0) - (a.price || 0),
+    name: (a, b) => a.title.localeCompare(b.title, "ko"),
+    org: (a, b) => a.org.localeCompare(b.org, "ko") || d2n(b.posted) - d2n(a.posted)
+  };
+  function chips(list) {
+    const cnt = {}; let rel = 0;
+    list.forEach(b => { if (isRel(b)) rel++; catsOf(b).forEach(c => cnt[c] = (cnt[c] || 0) + 1); });
+    const chip = (v, n, lb) => `<button type="button" class="cat ${n ? "" : "zero"}" data-c="${esc(v)}" aria-pressed="${H.cat === v}">${esc(lb)}<small>${n}</small></button>`;
+    $("#hCats").innerHTML = chip("", rel, "관련 전체") + CATS.map(c => chip(c[0], cnt[c[0]] || 0, c[0])).join("") + chip(OTHER, cnt[OTHER] || 0, OTHER) + chip("*", list.length, "모두");
+  }
+  function bars(list) {
+    const m = {}; list.forEach(b => { const k = b.posted.slice(0, 7); m[k] = (m[k] || 0) + 1; });
+    const ks = Object.keys(m).sort(); const mx = Math.max(1, ...ks.map(k => m[k]));
+    $("#hBars").innerHTML = ks.length ? ks.map(k => `<div class="hbar ${m[k] === mx ? "pk" : ""}" title="${k} ${m[k]}건"><b>${m[k]}</b><i style="height:${Math.max(2, Math.round(m[k] / mx * 170))}px"></i><span>${+k.slice(5)}월</span></div>`).join("") : '<div class="empty" style="width:100%;padding:30px 0">조건에 맞는 공고가 없습니다.</div>';
+  }
+  function top(list) {
+    const m = {}; list.forEach(b => m[b.org] = (m[b.org] || 0) + 1);
+    const t = Object.entries(m).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ko")).slice(0, 10);
+    $("#hTop").innerHTML = t.map(([o, n]) => `<li><button type="button" data-o="${esc(o)}" title="${esc(o)}">${esc(o)}</button><em>${n}건</em></li>`).join("") || '<li style="color:var(--mute)">-</li>';
+  }
+  function render() {
+    const g = $("#hRows"), a = all();
+    if (H.loading) { g.innerHTML = '<tr><td colspan="5" class="empty">과거 데이터를 불러오는 중입니다…</td></tr>'; return; }
+    if (!H.raw) { g.innerHTML = `<tr><td colspan="5" class="empty">${H.fail ? esc(H.fail) : "과거 데이터가 아직 없습니다."}</td></tr>`; $("#hPager").innerHTML = ""; return; }
+    const pre = base();
+    const types = [...new Set(a.map(b => b.type))].sort((x, y) => String(x).localeCompare(y, "ko"));
+    const ts = $("#hType"); if (ts.dataset.n !== String(types.length)) { ts.innerHTML = '<option value="">기관 유형 전체</option>' + types.map(t => `<option>${esc(t)}</option>`).join(""); ts.dataset.n = String(types.length); ts.value = H.type; }
+    chips(pre);
+    const list = pre.filter(catOk).sort(sorters[H.sort]);
+    bars(list); top(list);
+    const sum = list.reduce((s, b) => s + (b.price || 0), 0), withP = list.filter(b => b.price).length;
+    $("#hSum").innerHTML = `<span>조건에 맞는 공고 <b>${list.length.toLocaleString()}</b>건 <span style="color:var(--faint)">/ 전체 ${a.length.toLocaleString()}건</span></span><span>추정가격 합계 <b>${sum ? won(sum) : "-"}</b></span><span>건당 평균 <b>${withP ? won(Math.round(sum / withP)) : "-"}</b></span>`;
+    const pages = Math.max(1, Math.ceil(list.length / HPER)); if (H.page > pages) H.page = pages;
+    const rows = list.slice((H.page - 1) * HPER, H.page * HPER);
+    g.innerHTML = rows.map(b => { const n = (b.dups || []).length;
+      return `<tr><td class="nm" style="text-align:left"><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.title)}</a>${n ? `<span class="dpn" title="같은 공고의 정정·재공고를 묶었습니다">${n + 1}건</span>` : ""}${(() => { const cs = catsOf(b).filter(c => c !== OTHER), ks = b.kw || []; return cs.length || ks.length ? `<span class="kts">${cs.map(c => `<span class="ct">${esc(c)}</span>`).join("")}${ks.map(k => `<span class="kt">${esc(k)}</span>`).join("")}</span>` : ""; })()}</td><td class="org"><button class="horg" type="button" data-o="${esc(b.org)}" title="이 기관 공고만 보기">${esc(b.org)}</button></td><td class="dt">${b.posted}</td><td class="pr">${b.price ? won(b.price) : "-"}</td><td><a class="ext" href="${esc(b.url)}" target="_blank" rel="noopener">보기 ↗</a></td></tr>`; }).join("") || '<tr><td colspan="5" class="empty">조건에 맞는 공고가 없습니다.</td></tr>';
+    const pg = []; for (let i = Math.max(1, H.page - 3); i <= Math.min(pages, H.page + 3); i++) pg.push(`<button type="button" data-p="${i}" ${i === H.page ? 'aria-current="true"' : ""}>${i}</button>`);
+    $("#hPager").innerHTML = pages > 1 ? `<button type="button" data-p="${H.page - 1}" ${H.page <= 1 ? "disabled" : ""}>‹</button>${pg.join("")}<button type="button" data-p="${H.page + 1}" ${H.page >= pages ? "disabled" : ""}>›</button>` : "";
+    const ds = a.map(b => b.posted).sort();
+    $("#hSrc").textContent = a.length ? `수집된 과거 공고 ${ds[0]} ~ ${ds[ds.length - 1]} · 정정·재공고(3일 이내 같은 제목·기관)는 한 건으로 묶었습니다.` : "";
+  }
+  async function load() {
+    if (H.raw || H.loading) { render(); return; }
+    if (!AUTO_FETCH) { $("#hUp").hidden = false; H.fail = "이 화면(미리보기)에서는 자동으로 불러오지 않습니다. 위 「history_*.json 불러오기」로 파일을 선택하세요."; render(); return; }
+    H.loading = true; render();
+    const y = +kst().slice(0, 4); let raw = [], ok = 0;
+    for (const yr of [y - 1, y]) {
+      try { const r = await fetch(`history_${yr}.json?t=${Date.now()}`, { cache: "no-store" }); if (r.ok) { raw = raw.concat(await r.json()); ok++; } } catch (e) {}
+    }
+    H.loading = false;
+    if (ok) H.raw = raw; else H.fail = "과거 데이터 파일(history_연도.json)을 찾지 못했습니다. 저장소에 올렸는지 확인하세요.";
+    render();
+  }
+  function show(v) {
+    const h = v === "hist";
+    vNow.hidden = h; vHist.hidden = !h;
+    document.querySelectorAll(".side .nav").forEach(n => n.classList.toggle("on", n.dataset.view === v));
+    try { history.replaceState(null, "", h ? "#hist" : location.pathname + location.search); } catch (e) {}
+    if (h) load();
+    window.scrollTo(0, 0);
+  }
+  document.querySelectorAll(".side .nav").forEach(n => n.addEventListener("click", () => show(n.dataset.view)));
+  $("#hCats").addEventListener("click", e => { const b = e.target.closest("button[data-c]"); if (!b) return; H.cat = b.dataset.c; H.page = 1; render(); });
+  $("#hQ").addEventListener("input", e => { H.q = e.target.value; H.page = 1; render(); });
+  $("#hType").addEventListener("change", e => { H.type = e.target.value; H.page = 1; render(); });
+  $("#hPer").addEventListener("change", e => { H.per = +e.target.value; H.page = 1; render(); });
+  $("#hMin").addEventListener("change", e => { H.min = +e.target.value; H.page = 1; render(); });
+  $("#hSort").addEventListener("change", e => { H.sort = e.target.value; H.page = 1; render(); });
+  $("#hPager").addEventListener("click", e => { const b = e.target.closest("button[data-p]"); if (!b || b.disabled) return; H.page = +b.dataset.p; render(); $("#hTable").scrollIntoView({ block: "start" }); });
+  const byOrg = e => { const b = e.target.closest("button[data-o]"); if (!b) return; H.q = b.dataset.o; $("#hQ").value = H.q; H.page = 1; render(); };
+  $("#hTop").addEventListener("click", byOrg); $("#hRows").addEventListener("click", byOrg);
+  $("#hUp").addEventListener("click", () => $("#hFile").click());
+  $("#hFile").addEventListener("change", async e => {
+    let raw = []; for (const f of e.target.files) { try { const j = JSON.parse(await f.text()); if (Array.isArray(j)) raw = raw.concat(j); } catch (x) {} }
+    if (raw.length) { H.raw = raw; H.fail = ""; render(); } else { H.fail = "읽을 수 있는 history 파일이 아닙니다."; render(); }
+    e.target.value = "";
+  });
+  window.__hist = { show, H };
+  if (location.hash === "#hist") show("hist");
+})();
 </script>
 </body>
 </html>
