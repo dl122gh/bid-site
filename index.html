@@ -85,7 +85,7 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:12p
 @media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
       <section class="cards" aria-label="요약">
-        <button class="card kc" id="kToday" type="button" aria-pressed="false" title="누르면 오늘 등록 공고만 봅니다"><div class="lb">오늘 등록된 관련 공고</div><div class="num"><span id="cToday">0</span><small>건</small></div></button>
+        <button class="card kc" id="kToday" type="button" aria-pressed="false" title="누르면 오늘 처음 수집된 공고만 봅니다"><div class="lb">오늘 새로 수집된 공고</div><div class="num"><span id="cToday">0</span><small>건</small></div></button>
         <button class="card kc soon" id="kSoon" type="button" aria-pressed="false" title="누르면 마감 3일 이내 공고만 봅니다"><div class="lb">마감 임박 · 3일 이내</div><div class="num"><span id="cSoon">0</span><small>건</small></div><div class="sub">마감 전 전체 <b id="cOpen">0</b>건</div></button>
         <button class="card kc fav" id="kFav" type="button" aria-pressed="false" title="누르면 관심 공고만 봅니다"><div class="lb">내 관심 공고</div><div class="num"><span id="cFav">0</span><small>건</small></div></button>
         <div class="card"><div class="lb">최근 수집 현황</div><div class="t">하루 2회 수집 · 09:10, 14:10</div><div class="sub">최근 수집 일시 <b id="cLast">-</b></div></div>
@@ -159,7 +159,7 @@ tr.urgent .dd{background:var(--red);color:#fff}
           </select>
           <button class="chip" id="hideEx" type="button" aria-pressed="false">🚫 제외 단어 숨기기</button>
           <button class="chip" id="exView" type="button">제외 단어 보기</button>
-          <button class="chip" id="todayOnly" type="button" aria-pressed="false">🆕 오늘 등록만</button>
+          <button class="chip" id="todayOnly" type="button" aria-pressed="false">🆕 오늘 새 공고만</button>
           <button class="chip" id="urgent" type="button" aria-pressed="false">⏰ 마감 임박순</button>
           <button class="chip" id="onlyFav" type="button" aria-pressed="false">★ 관심 공고만</button>
         </div>
@@ -881,6 +881,7 @@ const DAY = 864e5;
 const d2n = s => Date.parse(s + "T00:00:00Z");
 const isEx = b => EXCLUDE.some(w => b.title.includes(w));
 const vis = b => !st.hide || !isEx(b);
+const isNew = b => (b.seen || b.posted) === TODAY; /* 오늘 처음 수집된 공고 (수집일 기록이 없으면 공고일로 대신함) */
 const dleft = b => b.deadline ? Math.round((d2n(b.deadline) - d2n(TODAY)) / DAY) : 999;
 const dtime = b => b.deadline ? d2n(b.deadline) : 4e12;
 const status = b => { const d = dleft(b); return d < 0 ? "end" : d <= 3 ? "soon" : "run"; };
@@ -908,7 +909,7 @@ function buildTypes() {
 }
 
 function summary() {
-  $("#cToday").textContent = BIDS.filter(b => vis(b) && b.posted === TODAY && dleft(b) >= 0).length;
+  $("#cToday").textContent = BIDS.filter(b => vis(b) && isNew(b) && dleft(b) >= 0).length;
   $("#cSoon").textContent = BIDS.filter(b => vis(b) && dleft(b) >= 0 && dleft(b) <= 3).length;
   $("#cOpen").textContent = BIDS.filter(b => vis(b) && dleft(b) >= 0).length;
   const hc = BIDS.filter(isEx).length; $("#hideEx").textContent = `🚫 제외 단어 숨기기 (${hc}건)`; $("#hideEx").setAttribute("aria-pressed", st.hide);
@@ -924,7 +925,7 @@ function list(skipCat) {
     (skipCat || !st.cat || catsOf(b).includes(st.cat)) &&
     (!st.stf || status(b) === st.stf) &&
     (!st.onlyFav || favs.has(String(b.id))) &&
-    (!st.todayOnly || b.posted === TODAY) &&
+    (!st.todayOnly || isNew(b)) &&
     (!st.urgent || dleft(b) >= 0));
   const s = st.urgent ? "deadline" : st.sort;
   r.sort((a, b) =>
@@ -951,7 +952,7 @@ function render() {
     const dd = d < 0 || d > 900 ? "" : `<span class="dd">${d === 0 ? "오늘 마감" : "D-" + d}</span>`;
     const nt = note(b.id);
     return `<tr data-id="${esc(b.id)}" tabindex="0" class="${s === "soon" ? "urgent" : ""} ${s === "end" ? "closed" : ""}">
-      <td class="nm">${b.posted === TODAY ? '<span class="nw">NEW</span>' : ""}${sbadges(b)}${isChg(b) ? '<span class="chg" title="이전에 본 내용과 달라졌습니다">변경됨</span>' : ""}${esc(b.title)}${b.dups && b.dups.length ? `<span class="dpn" title="같은 제목의 정정·재공고를 하나로 합쳤습니다">${b.dups.length + 1}건</span>` : ""}${(() => { const cs = catsOf(b).filter(c => c !== OTHER), ks = b.kw || []; return cs.length || ks.length ? `<span class="kts">${cs.map(c => `<span class="ct">${esc(c)}</span>`).join("")}${ks.map(k => `<span class="kt">${esc(k)}</span>`).join("")}</span>` : ""; })()}${nt.memo ? '<span class="mk" title="메모 있음">📝</span>' : ""}${nt.checked ? '<span class="mk ok" title="확인함">✓ 확인</span>' : ""}</td>
+      <td class="nm">${isNew(b) ? '<span class="nw" title="오늘 처음 수집된 공고">NEW</span>' : ""}${sbadges(b)}${isChg(b) ? '<span class="chg" title="이전에 본 내용과 달라졌습니다">변경됨</span>' : ""}${esc(b.title)}${b.dups && b.dups.length ? `<span class="dpn" title="같은 제목의 정정·재공고를 하나로 합쳤습니다">${b.dups.length + 1}건</span>` : ""}${(() => { const cs = catsOf(b).filter(c => c !== OTHER), ks = b.kw || []; return cs.length || ks.length ? `<span class="kts">${cs.map(c => `<span class="ct">${esc(c)}</span>`).join("")}${ks.map(k => `<span class="kt">${esc(k)}</span>`).join("")}</span>` : ""; })()}${nt.memo ? '<span class="mk" title="메모 있음">📝</span>' : ""}${nt.checked ? '<span class="mk ok" title="확인함">✓ 확인</span>' : ""}</td>
       <td class="org" data-l="발주기관">${esc(b.org)}<small>${esc(b.type)}</small></td>
       <td class="dt" data-l="공고일">${b.posted}</td>
       <td class="dt" data-l="마감일">${b.deadline || "미정"}${dd}</td>
@@ -1103,7 +1104,7 @@ function normalize(raw) {
     const a = uniq[i]; if (a.source !== "알리오") continue;
     const m = (g2b[tkey(a.title)] || []).find(x => !x.src2 && Math.abs(d2n(x.posted) - d2n(a.posted)) <= DAY);
     if (!m) continue;
-    m.src2 = "알리오"; m.kw = [...new Set([...(m.kw || []), ...(a.kw || [])])]; uniq.splice(i, 1); merged++;
+    m.src2 = "알리오"; if (a.seen && (!m.seen || a.seen < m.seen)) m.seen = a.seen; m.kw = [...new Set([...(m.kw || []), ...(a.kw || [])])]; uniq.splice(i, 1); merged++;
   }
   uniq.forEach(b => { if (b.source === "알리오" && !/^https:\/\/www\.alio\.go\.kr\/occasional\/bidDtl\.do\?seq=\d+/.test(b.url)) b.url = ALIO_LIST; });
   return { items: uniq, skip, at, merged, same };
