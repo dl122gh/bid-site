@@ -205,6 +205,9 @@ tr.urgent .dd{background:var(--red);color:#fff}
 .htop em{font-style:normal;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
 .hsum{display:flex;gap:28px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute)}
 .hsum b{color:var(--ink);font-size:15px}
+.hbn{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 16px 0;padding:10px 14px;border-radius:10px;background:var(--blue-soft);color:var(--blue);font-size:13px;font-weight:600}
+.hbn[hidden]{display:none}
+.hbn button{background:#fff;border:1px solid #d2bdf7;color:var(--blue);border-radius:8px;padding:4px 12px;font-weight:700;cursor:pointer}
 .htl{background:none;border:0;padding:0;font:inherit;font-weight:600;color:inherit;cursor:pointer;text-align:left}
 .htl:hover{color:var(--blue);text-decoration:underline}
 #hTable tbody tr[data-r]{cursor:pointer}
@@ -224,6 +227,7 @@ tr.urgent .dd{background:var(--red);color:#fff}
       </section>
       <section class="panel" aria-label="과거 공고 목록">
         <div class="cats" id="hCats" role="group" aria-label="분야"></div>
+        <div class="hbn" id="hBn" hidden><span id="hBnT"></span><button type="button" id="hBnX">처음 목록으로</button></div>
         <div class="tools">
           <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="hQ" type="search" placeholder="공고명·기관 검색 (띄어쓰기로 여러 단어)" autocomplete="off"></label>
           <select id="hType" aria-label="발주기관 유형"></select>
@@ -1464,12 +1468,13 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
   function winners(list) {
     const m = {}; list.forEach(b => { const x = awardOf(b); if (x && x.w) m[x.w] = (m[x.w] || 0) + 1; });
     const t = Object.entries(m).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "ko")).slice(0, 10);
-    $("#hWin").innerHTML = t.map(([o, n]) => `<li><button type="button" data-o="${esc(o)}" title="${esc(o)}">${esc(o)}</button><em>${n}건</em></li>`).join("") || '<li style="color:var(--mute)">낙찰 결과가 있는 공고가 없습니다.</li>';
+    $("#hWin").innerHTML = t.map(([o, n]) => `<li><button type="button" data-o="${esc(o)}" data-w="1" title="${esc(o)}">${esc(o)}</button><em>${n}건</em></li>`).join("") || '<li style="color:var(--mute)">낙찰 결과가 있는 공고가 없습니다.</li>';
   }
   function render() {
     const g = $("#hRows"), a = all();
     if (H.loading) { g.innerHTML = '<tr><td colspan="8" class="empty">과거 데이터를 불러오는 중입니다…</td></tr>'; return; }
     if (!H.raw) { g.innerHTML = `<tr><td colspan="8" class="empty">${H.fail ? esc(H.fail) : "과거 데이터가 아직 없습니다."}</td></tr>`; $("#hPager").innerHTML = ""; return; }
+    const bn = $("#hBn"); bn.hidden = !(H.drill && H.q); if (!bn.hidden) $("#hBnT").textContent = `「${H.q}」 ${H.drill === "업체" ? "낙찰" : "발주"} 공고만 보는 중 · 분야·기간·금액 조건은 풀고 전체를 보여 드립니다`;
     const pre = base();
     const types = [...new Set(a.map(b => b.type))].sort((x, y) => String(x).localeCompare(y, "ko"));
     const ts = $("#hType"); if (ts.dataset.n !== String(types.length)) { ts.innerHTML = '<option value="">기관 유형 전체</option>' + types.map(t => `<option>${esc(t)}</option>`).join(""); ts.dataset.n = String(types.length); ts.value = H.type; }
@@ -1481,7 +1486,7 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
     const pages = Math.max(1, Math.ceil(list.length / HPER)); if (H.page > pages) H.page = pages;
     const rows = H.rows = list.slice((H.page - 1) * HPER, H.page * HPER);
     g.innerHTML = rows.map(b => { const n = (b.dups || []).length;
-      return `<tr data-r="${rows.indexOf(b)}" tabindex="0"><td class="nm" style="text-align:left"><button class="htl" type="button" title="요약 보기">${esc(b.title)}</button>${n ? `<span class="dpn" title="같은 공고의 정정·재공고를 묶었습니다">${n + 1}건</span>` : ""}${(() => { const cs = catsOf(b).filter(c => c !== OTHER), ks = b.kw || []; return cs.length || ks.length ? `<span class="kts">${cs.map(c => `<span class="ct">${esc(c)}</span>`).join("")}${ks.map(k => `<span class="kt">${esc(k)}</span>`).join("")}</span>` : ""; })()}</td><td class="org"><button class="horg" type="button" data-o="${esc(b.org)}" title="이 기관 공고만 보기">${esc(b.org)}</button></td><td class="dt">${b.posted}</td><td class="pr">${b.price ? won(b.price) : "-"}</td>${(() => { const x = awardOf(b); return x ? `<td class="org"><button class="horg" type="button" data-o="${esc(x.w)}" title="이 업체 공고만 보기${x.n ? " · 참가 " + x.n + "개사" : ""}">${esc(x.w)}</button>${x.n ? `<small>참가 ${x.n}개사</small>` : ""}</td><td class="pr">${x.a ? won(x.a) : "-"}</td><td class="pr">${x.r != null ? x.r.toFixed(1) + "%" : "-"}</td>` : '<td style="color:var(--faint)">-</td><td class="pr" style="color:var(--faint)">-</td><td class="pr" style="color:var(--faint)">-</td>'; })()}<td><a class="ext" href="${esc(b.url)}" target="_blank" rel="noopener">보기 ↗</a></td></tr>`; }).join("") || '<tr><td colspan="8" class="empty">조건에 맞는 공고가 없습니다.</td></tr>';
+      return `<tr data-r="${rows.indexOf(b)}" tabindex="0"><td class="nm" style="text-align:left"><button class="htl" type="button" title="요약 보기">${esc(b.title)}</button>${n ? `<span class="dpn" title="같은 공고의 정정·재공고를 묶었습니다">${n + 1}건</span>` : ""}${(() => { const cs = catsOf(b).filter(c => c !== OTHER), ks = b.kw || []; return cs.length || ks.length ? `<span class="kts">${cs.map(c => `<span class="ct">${esc(c)}</span>`).join("")}${ks.map(k => `<span class="kt">${esc(k)}</span>`).join("")}</span>` : ""; })()}</td><td class="org"><button class="horg" type="button" data-o="${esc(b.org)}" title="이 기관 공고만 보기">${esc(b.org)}</button></td><td class="dt">${b.posted}</td><td class="pr">${b.price ? won(b.price) : "-"}</td>${(() => { const x = awardOf(b); return x ? `<td class="org"><button class="horg" type="button" data-o="${esc(x.w)}" data-w="1" title="이 업체 공고만 보기${x.n ? " · 참가 " + x.n + "개사" : ""}">${esc(x.w)}</button>${x.n ? `<small>참가 ${x.n}개사</small>` : ""}</td><td class="pr">${x.a ? won(x.a) : "-"}</td><td class="pr">${x.r != null ? x.r.toFixed(1) + "%" : "-"}</td>` : '<td style="color:var(--faint)">-</td><td class="pr" style="color:var(--faint)">-</td><td class="pr" style="color:var(--faint)">-</td>'; })()}<td><a class="ext" href="${esc(b.url)}" target="_blank" rel="noopener">보기 ↗</a></td></tr>`; }).join("") || '<tr><td colspan="8" class="empty">조건에 맞는 공고가 없습니다.</td></tr>';
     const pg = []; for (let i = Math.max(1, H.page - 3); i <= Math.min(pages, H.page + 3); i++) pg.push(`<button type="button" data-p="${i}" ${i === H.page ? 'aria-current="true"' : ""}>${i}</button>`);
     $("#hPager").innerHTML = pages > 1 ? `<button type="button" data-p="${H.page - 1}" ${H.page <= 1 ? "disabled" : ""}>‹</button>${pg.join("")}<button type="button" data-p="${H.page + 1}" ${H.page >= pages ? "disabled" : ""}>›</button>` : "";
     const ds = a.map(b => b.posted).sort();
@@ -1502,11 +1507,13 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
   }
   /* 뒤로가기: 기관·업체를 눌러 목록을 좁히거나 요약 창을 열 때마다 기록을 남겨, 뒤로가기가 직전 화면으로 되돌아가게 합니다 */
   let after = null;
-  const snap = () => ({ hv: vHist.hidden ? "now" : "hist", q: H.q, cat: H.cat, type: H.type, per: H.per, min: H.min, sort: H.sort, won: H.won, page: H.page });
+  const snap = () => ({ hv: vHist.hidden ? "now" : "hist", q: H.q, cat: H.cat, type: H.type, per: H.per, min: H.min, sort: H.sort, won: H.won, page: H.page, drill: H.drill || "" });
   const applySnap = x => {
-    H.q = x.q || ""; H.cat = x.cat || ""; H.type = x.type || ""; H.per = x.per || 0; H.min = x.min || 0; H.sort = x.sort || "posted"; H.won = !!x.won; H.page = x.page || 1;
+    H.q = x.q || ""; H.cat = x.cat || ""; H.type = x.type || ""; H.per = x.per || 0; H.min = x.min || 0; H.sort = x.sort || "posted"; H.won = !!x.won; H.page = x.page || 1; H.drill = x.drill || "";
     $("#hQ").value = H.q; $("#hPer").value = String(H.per); $("#hMin").value = String(H.min); $("#hSort").value = H.sort; $("#hType").value = H.type; $("#hWon").setAttribute("aria-pressed", H.won);
   };
+  /* 기관·업체를 눌러 들어갈 때는 분야·기간·금액 조건을 풀어 그 기관(업체)의 전체를 보여 줍니다 */
+  const drillTo = (q, win) => { applySnap(Object.assign(snap(), { q, cat: "*", type: "", per: 0, min: 0, won: !!win, page: 1, drill: win ? "업체" : "기관" })); render(); $("#hTable").scrollIntoView({ block: "start" }); };
   const go = fn => { try { history.replaceState(snap(), ""); } catch (e) {} fn(); try { history.pushState(snap(), "", "#hist"); } catch (e) {} };
   let hCur = null, hFocus = null;
   function openH(b) {
@@ -1542,14 +1549,14 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
   const hideH = () => { $("#hdov").classList.remove("on"); if (hFocus && hFocus.focus) hFocus.focus(); };
   /* 닫기: 요약 창을 열 때 쌓은 기록이 있으면 뒤로가기로 닫아 기록을 맞춥니다 */
   function closeH() { if (!$("#hdov").classList.contains("on")) return; if (history.state && history.state.modal) history.back(); else hideH(); }
-  const goQ = q => {
-    const run = () => go(() => { H.q = q; $("#hQ").value = q; H.page = 1; render(); $("#hTable").scrollIntoView({ block: "start" }); });
+  const goQ = (q, win) => {
+    const run = () => go(() => drillTo(q, win));
     if ($("#hdov").classList.contains("on") && history.state && history.state.modal) { after = run; history.back(); } else { hideH(); run(); }
   };
   $("#hdx").addEventListener("click", closeH);
   $("#hdov").addEventListener("click", e => { if (e.target.id === "hdov") closeH(); });
-  $("#hdOrg").addEventListener("click", () => hCur && goQ(hCur.org));
-  $("#hdWin").addEventListener("click", () => { const x = hCur && awardOf(hCur); if (x) goQ(x.w); });
+  $("#hdOrg").addEventListener("click", () => hCur && goQ(hCur.org, false));
+  $("#hdWin").addEventListener("click", () => { const x = hCur && awardOf(hCur); if (x) goQ(x.w, true); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") closeH(); });
   $("#hRows").addEventListener("click", e => { if (e.target.closest("a,button[data-o]")) return; const tr = e.target.closest("tr[data-r]"); if (tr) openH(H.rows[+tr.dataset.r]); });
   $("#hRows").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches("tr[data-r]")) openH(H.rows[+e.target.dataset.r]); });
@@ -1573,16 +1580,17 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
     if (after) { const f = after; after = null; f(); }
   });
   document.querySelectorAll(".side .nav").forEach(n => n.addEventListener("click", () => show(n.dataset.view)));
-  $("#hCats").addEventListener("click", e => { const b = e.target.closest("button[data-c]"); if (!b) return; H.cat = b.dataset.c; H.page = 1; render(); });
-  $("#hQ").addEventListener("input", e => { H.q = e.target.value; H.page = 1; render(); });
+  $("#hCats").addEventListener("click", e => { const b = e.target.closest("button[data-c]"); if (!b) return; H.cat = b.dataset.c; H.drill = ""; H.page = 1; render(); });
+  $("#hQ").addEventListener("input", e => { H.q = e.target.value; H.drill = ""; H.page = 1; render(); });
   $("#hType").addEventListener("change", e => { H.type = e.target.value; H.page = 1; render(); });
   $("#hPer").addEventListener("change", e => { H.per = +e.target.value; H.page = 1; render(); });
   $("#hMin").addEventListener("change", e => { H.min = +e.target.value; H.page = 1; render(); });
   $("#hWon").addEventListener("click", e => { H.won = !H.won; e.currentTarget.setAttribute("aria-pressed", H.won); H.page = 1; render(); });
   $("#hSort").addEventListener("change", e => { H.sort = e.target.value; H.page = 1; render(); });
   $("#hPager").addEventListener("click", e => { const b = e.target.closest("button[data-p]"); if (!b || b.disabled) return; H.page = +b.dataset.p; render(); $("#hTable").scrollIntoView({ block: "start" }); });
-  const byOrg = e => { const b = e.target.closest("button[data-o]"); if (!b) return; go(() => { H.q = b.dataset.o; $("#hQ").value = H.q; H.page = 1; render(); }); };
+  const byOrg = e => { const b = e.target.closest("button[data-o]"); if (!b) return; go(() => drillTo(b.dataset.o, !!b.dataset.w)); };
   $("#hTop").addEventListener("click", byOrg); $("#hWin").addEventListener("click", byOrg); $("#hRows").addEventListener("click", byOrg);
+  $("#hBnX").addEventListener("click", () => go(() => applySnap(Object.assign(snap(), { q: "", cat: "", type: "", per: 0, min: 0, won: false, page: 1, drill: "" })) || render()));
   $("#hUp").addEventListener("click", () => $("#hFile").click());
   $("#hFile").addEventListener("change", async e => {
     let raw = []; for (const f of e.target.files) { try { const j = JSON.parse(await f.text()); if (Array.isArray(j)) raw = raw.concat(j); else if (j && typeof j === "object") { H.aw = Object.assign({}, H.aw, j); H.key = ""; } } catch (x) {} }
