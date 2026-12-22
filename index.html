@@ -241,7 +241,7 @@ tr.urgent .dd{background:var(--red);color:#fff}
         <div class="hsum" id="hSum"></div>
         <div class="tw">
           <table id="hTable">
-            <thead><tr><th>공고명</th><th>발주기관</th><th>공고일</th><th class="pr" title="공고에 적힌 배정예산(없으면 추정가격)">예산·추정가</th><th>낙찰업체</th><th class="pr" title="실제로 낙찰된 금액">낙찰금액</th><th class="pr" title="예정가격 대비 낙찰금액 비율(%)">낙찰률</th><th>원문</th></tr></thead>
+            <thead><tr><th>공고명</th><th>발주기관</th><th>공고일</th><th class="pr" title="공고문의 배정예산, 없으면 추정가격입니다. 실제 낙찰금액은 아닙니다."><span class="tip">예산·추정가</span></th><th>낙찰업체</th><th class="pr" title="실제로 낙찰된 금액">낙찰금액</th><th class="pr" title="예정가격 대비 낙찰금액 비율(%)">낙찰률</th><th>원문</th></tr></thead>
             <tbody id="hRows"></tbody>
           </table>
         </div>
@@ -255,6 +255,8 @@ tr.urgent .dd{background:var(--red);color:#fff}
 tbody tr[data-id]{cursor:pointer}
 tbody tr[data-id]:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
 .mk{margin-left:6px;font-size:12px}.mk.ok{color:var(--green);font-weight:800}
+#hUp[hidden]{display:none}
+.tip{border-bottom:1px dotted var(--faint);cursor:help}
 .dov{position:fixed;inset:0;background:rgba(15,27,51,.5);display:none;justify-content:center;padding:24px 16px;z-index:55;overflow:auto}
 .dov.on{display:flex}
 .dm{background:#fff;border-radius:18px;max-width:780px;width:100%;padding:26px 28px;box-shadow:0 24px 70px rgba(0,0,0,.28);position:relative;margin:auto}
@@ -1104,7 +1106,7 @@ function openD(id) {
   $("#dG").innerHTML =
     cell("발주 기관", esc(b.org)) + cell("공고 등록일", esc(b.posted)) +
     cell("마감일 · 시각", known ? `${esc(b.deadline)} · ${tm || "시각 미확인"}` : "미확인 · 시각 미확인") +
-    cell("목록의 예산", b.price != null ? won(b.price) : "미확인", b.price != null ? "부가세 기준은 원문에서 확인" : b.source === "알리오" ? "알리오 목록에는 금액이 없습니다" : "원문에서 확인") +
+    cell('<span class="tip" title="공고문의 배정예산, 없으면 추정가격입니다. 실제 낙찰금액은 아닙니다.">목록의 예산</span>', b.price != null ? won(b.price) : "미확인", b.price != null ? "부가세 기준은 원문에서 확인" : b.source === "알리오" ? "알리오 목록에는 금액이 없습니다" : "원문에서 확인") +
     cell("처음 발견", b.seen ? esc(b.seen) : "-", b.seen ? "이 수집기가 처음 본 날짜" : "") +
     cell("공고 구분", kindOf(b.title), "제목을 기준으로 분류") +
     cell("일치 키워드", b.kw && b.kw.length ? b.kw.map(esc).join(", ") : "-", "분야: " + esc(catsOf(b).join(", "))) +
@@ -1119,6 +1121,10 @@ function openD(id) {
   $("#dC").checked = !!n.checked; $("#dM").value = n.memo || "";
   $("#dN").textContent = n.at ? "마지막 저장 " + n.at : "";
   $("#dov").classList.add("on"); $("#dx").focus();
+  if (window.bidAward) window.bidAward(b).then(x => {
+    if (!x || curId !== String(b.id)) return;
+    $("#dG").insertAdjacentHTML("beforeend", cell("낙찰업체", esc(x.w || "-"), x.n ? `참가 ${x.n}개사` : "") + cell("낙찰금액", x.a ? won(x.a) : "-", x.r != null ? `낙찰률 ${x.r.toFixed(1)}% (예정가격 대비)` : "") + cell("낙찰일", x.d ? esc(x.d) : "-", "낙찰 결과는 나라장터 낙찰정보 기준"));
+  });
 }
 function closeD() { if (!$("#dov").classList.contains("on")) return; $("#dov").classList.remove("on"); curId = null; if (chgDirty) { chgDirty = false; render(); } if (lastFocus && lastFocus.focus) lastFocus.focus(); }
 function saveNote() {
@@ -1505,6 +1511,13 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
     if (ok) H.raw = raw; else H.fail = "과거 데이터 파일(history_연도.json)을 찾지 못했습니다. 저장소에 올렸는지 확인하세요.";
     render();
   }
+  /* 공고 탭 상세 창에서 쓰는 낙찰 조회: awards.json을 한 번만 불러온 뒤 공고번호로 찾습니다 */
+  let awP = null;
+  window.bidAward = b => {
+    if (!AUTO_FETCH) return Promise.resolve(null);
+    if (!awP) awP = (Object.keys(H.aw).length ? Promise.resolve() : fetch(`awards.json?t=${Date.now()}`, { cache: "no-store" }).then(r => r.ok ? r.json() : null).then(j => { if (j && !Array.isArray(j)) H.aw = j; })).catch(() => { awP = null; });
+    return awP.then(() => { let r = H.aw[ntc(b.id)]; if (!r) for (const d of b.dups || []) if ((r = H.aw[ntc(d.id)])) break; return r && (r.w || r.a) ? r : null; });
+  };
   /* 뒤로가기: 기관·업체를 눌러 목록을 좁히거나 요약 창을 열 때마다 기록을 남겨, 뒤로가기가 직전 화면으로 되돌아가게 합니다 */
   let after = null;
   const snap = () => ({ hv: vHist.hidden ? "now" : "hist", q: H.q, cat: H.cat, type: H.type, per: H.per, min: H.min, sort: H.sort, won: H.won, page: H.page, drill: H.drill || "" });
@@ -1532,7 +1545,7 @@ $("#lockBtn").addEventListener("click", () => { try { localStorage.removeItem("b
     const cs = catsOf(b).filter(c => c !== OTHER);
     $("#hdG").innerHTML =
       cell("발주 기관", esc(b.org)) + cell("공고 등록일", esc(b.posted)) +
-      cell("마감일", known ? esc(b.deadline) : "미확인") + cell("예산·추정가", b.price != null ? won(b.price) : "미확인", b.price != null ? "공고에 적힌 금액 (부가세 기준은 원문 확인)" : "원문에서 확인") +
+      cell("마감일", known ? esc(b.deadline) : "미확인") + cell('<span class="tip" title="공고문의 배정예산, 없으면 추정가격입니다. 실제 낙찰금액은 아닙니다.">예산·추정가</span>', b.price != null ? won(b.price) : "미확인", b.price != null ? "공고에 적힌 금액 (부가세 기준은 원문 확인)" : "원문에서 확인") +
       cell("낙찰업체", x && x.w ? esc(x.w) : "-", x && x.n ? `참가 ${x.n}개사` : "") +
       cell("낙찰금액", x && x.a ? won(x.a) : "-", x && x.r != null ? `낙찰률 ${x.r.toFixed(1)}% (예정가격 대비)` : x ? "이 공고는 낙찰률이 제공되지 않습니다" : "") +
       cell("낙찰일", x && x.d ? esc(x.d) : "-") + cell("공고 구분", kindOf(b.title), "제목을 기준으로 분류") +
